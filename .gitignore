@@ -1,0 +1,7 @@
+data/dhaka_air.db
+__pycache__/
+.DS_Store
+.venv/
+venv/
+.env
+*.pyc

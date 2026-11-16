@@ -1,0 +1,10 @@
+source,kind,km_from_monitor,compared_with,month,hours,forecast,happened,error_percent,forecast_level,happened_level,levels_apart,forecast_best_start,real_best_start,extra_pollution_percent
+Baridhara monitor,same monitor,0.0,Baridhara,2025-01,744,192,196,2,Very unhealthy,Very unhealthy,0,14,12,1
+Baridhara monitor,same monitor,0.0,Baridhara,2025-02,670,145,144,1,Very unhealthy,Very unhealthy,0,14,14,0
+Baridhara monitor,same monitor,0.0,Baridhara,2025-03,570,102,95,7,Unhealthy,Unhealthy,0,14,13,1
+Uttara sensor,different sensor,8.4,Darus Salam,2025-12,536,166,158,5,Very unhealthy,Very unhealthy,0,15,14,10
+Uttara sensor,different sensor,8.4,Darus Salam,2026-01,744,183,229,20,Very unhealthy,Hazardous,1,15,14,8
+Uttara sensor,different sensor,8.4,Darus Salam,2026-02,672,136,190,28,Very unhealthy,Very unhealthy,0,15,13,10
+Uttara sensor,different sensor,8.4,Darus Salam,2026-03,744,98,83,18,Unhealthy,Unhealthy,0,15,12,8
+Uttara sensor,different sensor,8.4,Darus Salam,2026-04,720,59,55,7,Unhealthy,Unhealthy for sensitive groups,1,12,15,2
+Uttara sensor,different sensor,8.4,Darus Salam,2026-05,744,52,47,12,Unhealthy for sensitive groups,Unhealthy for sensitive groups,0,11,16,4

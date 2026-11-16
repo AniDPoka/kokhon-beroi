@@ -1,0 +1,346 @@
+monitor_id,month,category,days,total_days,percent_of_days
+1,1,Hazardous,48,185,26.0
+1,1,Unhealthy,8,185,4.0
+1,1,Unhealthy for sensitive groups,1,185,1.0
+1,1,Very unhealthy,128,185,69.0
+1,2,Hazardous,24,169,14.0
+1,2,Unhealthy,36,169,21.0
+1,2,Unhealthy for sensitive groups,2,169,1.0
+1,2,Very unhealthy,107,169,63.0
+1,3,Hazardous,5,186,3.0
+1,3,Unhealthy,95,186,51.0
+1,3,Unhealthy for sensitive groups,6,186,3.0
+1,3,Very unhealthy,80,186,43.0
+1,4,Hazardous,1,173,1.0
+1,4,Moderate,11,173,6.0
+1,4,Unhealthy,106,173,61.0
+1,4,Unhealthy for sensitive groups,41,173,24.0
+1,4,Very unhealthy,14,173,8.0
+1,5,Moderate,24,169,14.0
+1,5,Unhealthy,95,169,56.0
+1,5,Unhealthy for sensitive groups,48,169,28.0
+1,5,Very unhealthy,2,169,1.0
+1,6,Moderate,69,180,38.0
+1,6,Unhealthy,47,180,26.0
+1,6,Unhealthy for sensitive groups,64,180,36.0
+1,7,Good,5,174,3.0
+1,7,Moderate,103,174,59.0
+1,7,Unhealthy,6,174,3.0
+1,7,Unhealthy for sensitive groups,60,174,34.0
+1,8,Good,3,183,2.0
+1,8,Moderate,99,183,54.0
+1,8,Unhealthy,16,183,9.0
+1,8,Unhealthy for sensitive groups,64,183,35.0
+1,8,Very unhealthy,1,183,1.0
+1,9,Moderate,73,170,43.0
+1,9,Unhealthy,29,170,17.0
+1,9,Unhealthy for sensitive groups,68,170,40.0
+1,10,Moderate,22,179,12.0
+1,10,Unhealthy,112,179,63.0
+1,10,Unhealthy for sensitive groups,39,179,22.0
+1,10,Very unhealthy,6,179,3.0
+1,11,Hazardous,1,177,1.0
+1,11,Moderate,5,177,3.0
+1,11,Unhealthy,108,177,61.0
+1,11,Unhealthy for sensitive groups,11,177,6.0
+1,11,Very unhealthy,52,177,29.0
+1,12,Hazardous,29,186,16.0
+1,12,Moderate,1,186,1.0
+1,12,Unhealthy,34,186,18.0
+1,12,Unhealthy for sensitive groups,3,186,2.0
+1,12,Very unhealthy,119,186,64.0
+2,1,Hazardous,35,176,20.0
+2,1,Unhealthy,15,176,9.0
+2,1,Unhealthy for sensitive groups,1,176,1.0
+2,1,Very unhealthy,125,176,71.0
+2,2,Hazardous,17,139,12.0
+2,2,Unhealthy,34,139,24.0
+2,2,Unhealthy for sensitive groups,2,139,1.0
+2,2,Very unhealthy,86,139,62.0
+2,3,Hazardous,13,153,8.0
+2,3,Moderate,4,153,3.0
+2,3,Unhealthy,83,153,54.0
+2,3,Unhealthy for sensitive groups,5,153,3.0
+2,3,Very unhealthy,48,153,31.0
+2,4,Hazardous,2,118,2.0
+2,4,Moderate,15,118,13.0
+2,4,Unhealthy,75,118,64.0
+2,4,Unhealthy for sensitive groups,21,118,18.0
+2,4,Very unhealthy,5,118,4.0
+2,5,Good,1,143,1.0
+2,5,Moderate,15,143,10.0
+2,5,Unhealthy,88,143,62.0
+2,5,Unhealthy for sensitive groups,37,143,26.0
+2,5,Very unhealthy,2,143,1.0
+2,6,Good,1,168,1.0
+2,6,Moderate,48,168,29.0
+2,6,Unhealthy,49,168,29.0
+2,6,Unhealthy for sensitive groups,68,168,40.0
+2,6,Very unhealthy,2,168,1.0
+2,7,Good,2,153,1.0
+2,7,Moderate,90,153,59.0
+2,7,Unhealthy,15,153,10.0
+2,7,Unhealthy for sensitive groups,46,153,30.0
+2,8,Good,2,154,1.0
+2,8,Moderate,65,154,42.0
+2,8,Unhealthy,26,154,17.0
+2,8,Unhealthy for sensitive groups,60,154,39.0
+2,8,Very unhealthy,1,154,1.0
+2,9,Moderate,50,150,33.0
+2,9,Unhealthy,47,150,31.0
+2,9,Unhealthy for sensitive groups,51,150,34.0
+2,9,Very unhealthy,2,150,1.0
+2,10,Moderate,18,145,12.0
+2,10,Unhealthy,78,145,54.0
+2,10,Unhealthy for sensitive groups,42,145,29.0
+2,10,Very unhealthy,7,145,5.0
+2,11,Hazardous,1,152,1.0
+2,11,Moderate,3,152,2.0
+2,11,Unhealthy,77,152,51.0
+2,11,Unhealthy for sensitive groups,10,152,7.0
+2,11,Very unhealthy,61,152,40.0
+2,12,Hazardous,14,174,8.0
+2,12,Moderate,4,174,2.0
+2,12,Unhealthy,42,174,24.0
+2,12,Unhealthy for sensitive groups,5,174,3.0
+2,12,Very unhealthy,109,174,63.0
+3,1,Hazardous,36,128,28.0
+3,1,Unhealthy,7,128,5.0
+3,1,Very unhealthy,85,128,66.0
+3,2,Hazardous,11,113,10.0
+3,2,Unhealthy,30,113,27.0
+3,2,Unhealthy for sensitive groups,1,113,1.0
+3,2,Very unhealthy,71,113,63.0
+3,3,Hazardous,4,131,3.0
+3,3,Unhealthy,75,131,57.0
+3,3,Unhealthy for sensitive groups,4,131,3.0
+3,3,Very unhealthy,48,131,37.0
+3,4,Hazardous,1,129,1.0
+3,4,Moderate,5,129,4.0
+3,4,Unhealthy,69,129,53.0
+3,4,Unhealthy for sensitive groups,42,129,33.0
+3,4,Very unhealthy,12,129,9.0
+3,5,Moderate,23,134,17.0
+3,5,Unhealthy,67,134,50.0
+3,5,Unhealthy for sensitive groups,42,134,31.0
+3,5,Very unhealthy,2,134,1.0
+3,6,Moderate,56,110,51.0
+3,6,Unhealthy,17,110,15.0
+3,6,Unhealthy for sensitive groups,37,110,34.0
+3,7,Moderate,121,158,77.0
+3,7,Unhealthy,1,158,1.0
+3,7,Unhealthy for sensitive groups,36,158,23.0
+3,8,Moderate,78,147,53.0
+3,8,Unhealthy,19,147,13.0
+3,8,Unhealthy for sensitive groups,50,147,34.0
+3,9,Moderate,51,131,39.0
+3,9,Unhealthy,31,131,24.0
+3,9,Unhealthy for sensitive groups,47,131,36.0
+3,9,Very unhealthy,2,131,2.0
+3,10,Moderate,25,160,16.0
+3,10,Unhealthy,95,160,59.0
+3,10,Unhealthy for sensitive groups,33,160,21.0
+3,10,Very unhealthy,7,160,4.0
+3,11,Hazardous,1,135,1.0
+3,11,Moderate,3,135,2.0
+3,11,Unhealthy,71,135,53.0
+3,11,Unhealthy for sensitive groups,3,135,2.0
+3,11,Very unhealthy,57,135,42.0
+3,12,Hazardous,27,150,18.0
+3,12,Unhealthy,17,150,11.0
+3,12,Very unhealthy,106,150,71.0
+4,1,Hazardous,9,36,25.0
+4,1,Unhealthy,2,36,6.0
+4,1,Very unhealthy,25,36,69.0
+4,2,Unhealthy,21,50,42.0
+4,2,Unhealthy for sensitive groups,1,50,2.0
+4,2,Very unhealthy,28,50,56.0
+4,3,Hazardous,3,58,5.0
+4,3,Moderate,2,58,3.0
+4,3,Unhealthy,36,58,62.0
+4,3,Unhealthy for sensitive groups,6,58,10.0
+4,3,Very unhealthy,11,58,19.0
+4,4,Moderate,1,50,2.0
+4,4,Unhealthy,25,50,50.0
+4,4,Unhealthy for sensitive groups,23,50,46.0
+4,4,Very unhealthy,1,50,2.0
+4,5,Moderate,8,50,16.0
+4,5,Unhealthy,16,50,32.0
+4,5,Unhealthy for sensitive groups,26,50,52.0
+4,6,Moderate,20,41,49.0
+4,6,Unhealthy,8,41,20.0
+4,6,Unhealthy for sensitive groups,13,41,32.0
+4,7,Moderate,50,51,98.0
+4,7,Unhealthy for sensitive groups,1,51,2.0
+4,8,Moderate,38,50,76.0
+4,8,Unhealthy,5,50,10.0
+4,8,Unhealthy for sensitive groups,7,50,14.0
+4,9,Moderate,32,50,64.0
+4,9,Unhealthy,5,50,10.0
+4,9,Unhealthy for sensitive groups,13,50,26.0
+4,10,Moderate,10,48,21.0
+4,10,Unhealthy,25,48,52.0
+4,10,Unhealthy for sensitive groups,10,48,21.0
+4,10,Very unhealthy,3,48,6.0
+4,11,Moderate,1,37,3.0
+4,11,Unhealthy,24,37,65.0
+4,11,Unhealthy for sensitive groups,7,37,19.0
+4,11,Very unhealthy,5,37,14.0
+4,12,Unhealthy,8,21,38.0
+4,12,Unhealthy for sensitive groups,1,21,5.0
+4,12,Very unhealthy,12,21,57.0
+5,1,Hazardous,14,93,15.0
+5,1,Moderate,2,93,2.0
+5,1,Unhealthy,8,93,9.0
+5,1,Unhealthy for sensitive groups,2,93,2.0
+5,1,Very unhealthy,67,93,72.0
+5,2,Hazardous,2,72,3.0
+5,2,Moderate,8,72,11.0
+5,2,Unhealthy,17,72,24.0
+5,2,Unhealthy for sensitive groups,2,72,3.0
+5,2,Very unhealthy,43,72,60.0
+5,3,Hazardous,2,98,2.0
+5,3,Moderate,8,98,8.0
+5,3,Unhealthy,39,98,40.0
+5,3,Unhealthy for sensitive groups,8,98,8.0
+5,3,Very unhealthy,41,98,42.0
+5,4,Moderate,10,134,7.0
+5,4,Unhealthy,82,134,61.0
+5,4,Unhealthy for sensitive groups,29,134,22.0
+5,4,Very unhealthy,13,134,10.0
+5,5,Moderate,16,113,14.0
+5,5,Unhealthy,66,113,58.0
+5,5,Unhealthy for sensitive groups,28,113,25.0
+5,5,Very unhealthy,3,113,3.0
+5,6,Moderate,28,88,32.0
+5,6,Unhealthy,20,88,23.0
+5,6,Unhealthy for sensitive groups,38,88,43.0
+5,6,Very unhealthy,2,88,2.0
+5,7,Moderate,54,77,70.0
+5,7,Unhealthy,3,77,4.0
+5,7,Unhealthy for sensitive groups,20,77,26.0
+5,8,Moderate,34,93,37.0
+5,8,Unhealthy,22,93,24.0
+5,8,Unhealthy for sensitive groups,36,93,39.0
+5,8,Very unhealthy,1,93,1.0
+5,9,Moderate,34,92,37.0
+5,9,Unhealthy,27,92,29.0
+5,9,Unhealthy for sensitive groups,31,92,34.0
+5,10,Moderate,9,77,12.0
+5,10,Unhealthy,45,77,58.0
+5,10,Unhealthy for sensitive groups,17,77,22.0
+5,10,Very unhealthy,6,77,8.0
+5,11,Hazardous,1,93,1.0
+5,11,Moderate,1,93,1.0
+5,11,Unhealthy,53,93,57.0
+5,11,Unhealthy for sensitive groups,2,93,2.0
+5,11,Very unhealthy,36,93,39.0
+5,12,Hazardous,14,98,14.0
+5,12,Moderate,1,98,1.0
+5,12,Unhealthy,17,98,17.0
+5,12,Very unhealthy,66,98,67.0
+6,1,Hazardous,34,145,23.0
+6,1,Unhealthy,12,145,8.0
+6,1,Very unhealthy,99,145,68.0
+6,2,Hazardous,12,116,10.0
+6,2,Unhealthy,25,116,22.0
+6,2,Unhealthy for sensitive groups,1,116,1.0
+6,2,Very unhealthy,78,116,67.0
+6,3,Hazardous,3,122,2.0
+6,3,Unhealthy,57,122,47.0
+6,3,Unhealthy for sensitive groups,1,122,1.0
+6,3,Very unhealthy,61,122,50.0
+6,4,Moderate,7,105,7.0
+6,4,Unhealthy,62,105,59.0
+6,4,Unhealthy for sensitive groups,24,105,23.0
+6,4,Very unhealthy,12,105,11.0
+6,5,Moderate,19,110,17.0
+6,5,Unhealthy,42,110,38.0
+6,5,Unhealthy for sensitive groups,40,110,36.0
+6,5,Very unhealthy,9,110,8.0
+6,6,Moderate,36,95,38.0
+6,6,Unhealthy,16,95,17.0
+6,6,Unhealthy for sensitive groups,37,95,39.0
+6,6,Very unhealthy,6,95,6.0
+6,7,Good,1,78,1.0
+6,7,Moderate,56,78,72.0
+6,7,Unhealthy,6,78,8.0
+6,7,Unhealthy for sensitive groups,12,78,15.0
+6,7,Very unhealthy,3,78,4.0
+6,8,Moderate,53,100,53.0
+6,8,Unhealthy,19,100,19.0
+6,8,Unhealthy for sensitive groups,26,100,26.0
+6,8,Very unhealthy,2,100,2.0
+6,9,Hazardous,1,86,1.0
+6,9,Moderate,37,86,43.0
+6,9,Unhealthy,22,86,26.0
+6,9,Unhealthy for sensitive groups,24,86,28.0
+6,9,Very unhealthy,2,86,2.0
+6,10,Hazardous,2,108,2.0
+6,10,Moderate,19,108,18.0
+6,10,Unhealthy,65,108,60.0
+6,10,Unhealthy for sensitive groups,20,108,19.0
+6,10,Very unhealthy,2,108,2.0
+6,11,Hazardous,4,131,3.0
+6,11,Moderate,3,131,2.0
+6,11,Unhealthy,69,131,53.0
+6,11,Unhealthy for sensitive groups,5,131,4.0
+6,11,Very unhealthy,50,131,38.0
+6,12,Hazardous,20,122,16.0
+6,12,Moderate,2,122,2.0
+6,12,Unhealthy,17,122,14.0
+6,12,Unhealthy for sensitive groups,1,122,1.0
+6,12,Very unhealthy,82,122,67.0
+7,1,Hazardous,93,161,58.0
+7,1,Unhealthy,3,161,2.0
+7,1,Unhealthy for sensitive groups,1,161,1.0
+7,1,Very unhealthy,64,161,40.0
+7,2,Hazardous,31,125,25.0
+7,2,Unhealthy,22,125,18.0
+7,2,Unhealthy for sensitive groups,2,125,2.0
+7,2,Very unhealthy,70,125,56.0
+7,3,Hazardous,8,148,5.0
+7,3,Moderate,2,148,1.0
+7,3,Unhealthy,54,148,36.0
+7,3,Unhealthy for sensitive groups,9,148,6.0
+7,3,Very unhealthy,75,148,51.0
+7,4,Moderate,10,116,9.0
+7,4,Unhealthy,57,116,49.0
+7,4,Unhealthy for sensitive groups,39,116,34.0
+7,4,Very unhealthy,10,116,9.0
+7,5,Hazardous,2,122,2.0
+7,5,Moderate,32,122,26.0
+7,5,Unhealthy,33,122,27.0
+7,5,Unhealthy for sensitive groups,53,122,43.0
+7,5,Very unhealthy,2,122,2.0
+7,6,Moderate,64,96,67.0
+7,6,Unhealthy,8,96,8.0
+7,6,Unhealthy for sensitive groups,24,96,25.0
+7,7,Good,2,111,2.0
+7,7,Moderate,105,111,95.0
+7,7,Unhealthy,1,111,1.0
+7,7,Unhealthy for sensitive groups,3,111,3.0
+7,8,Good,3,102,3.0
+7,8,Moderate,80,102,78.0
+7,8,Unhealthy,4,102,4.0
+7,8,Unhealthy for sensitive groups,14,102,14.0
+7,8,Very unhealthy,1,102,1.0
+7,9,Hazardous,1,76,1.0
+7,9,Moderate,46,76,61.0
+7,9,Unhealthy,19,76,25.0
+7,9,Unhealthy for sensitive groups,8,76,11.0
+7,9,Very unhealthy,2,76,3.0
+7,10,Good,1,142,1.0
+7,10,Moderate,35,142,25.0
+7,10,Unhealthy,62,142,44.0
+7,10,Unhealthy for sensitive groups,16,142,11.0
+7,10,Very unhealthy,28,142,20.0
+7,11,Hazardous,8,153,5.0
+7,11,Moderate,3,153,2.0
+7,11,Unhealthy,34,153,22.0
+7,11,Unhealthy for sensitive groups,1,153,1.0
+7,11,Very unhealthy,107,153,70.0
+7,12,Hazardous,67,145,46.0
+7,12,Unhealthy,4,145,3.0
+7,12,Unhealthy for sensitive groups,2,145,1.0
+7,12,Very unhealthy,72,145,50.0

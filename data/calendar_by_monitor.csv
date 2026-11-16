@@ -1,0 +1,2017 @@
+monitor_id,monitor,month,hour,number_of_readings,average_pm25,percent_acceptable,median_pm25,enough_data
+1,Baridhara,1,0,185,240.1,0.0,234.0,True
+1,Baridhara,1,1,185,235.3,0.0,217.0,True
+1,Baridhara,1,2,184,223.1,0.0,208.0,True
+1,Baridhara,1,3,185,218.1,1.0,205.0,True
+1,Baridhara,1,4,185,215.8,1.0,202.0,True
+1,Baridhara,1,5,185,208.0,1.0,196.0,True
+1,Baridhara,1,6,185,207.0,0.0,194.0,True
+1,Baridhara,1,7,185,213.4,0.0,207.0,True
+1,Baridhara,1,8,184,216.2,0.0,211.0,True
+1,Baridhara,1,9,183,213.7,0.0,206.0,True
+1,Baridhara,1,10,184,200.1,0.0,190.0,True
+1,Baridhara,1,11,185,176.3,0.0,168.0,True
+1,Baridhara,1,12,185,158.4,0.0,147.0,True
+1,Baridhara,1,13,184,147.0,0.0,142.5,True
+1,Baridhara,1,14,184,139.0,1.0,127.5,True
+1,Baridhara,1,15,183,134.3,1.0,123.0,True
+1,Baridhara,1,16,185,132.2,1.0,124.0,True
+1,Baridhara,1,17,185,140.3,0.0,132.0,True
+1,Baridhara,1,18,184,170.1,0.0,165.5,True
+1,Baridhara,1,19,184,202.4,0.0,192.0,True
+1,Baridhara,1,20,184,231.9,0.0,215.5,True
+1,Baridhara,1,21,184,240.6,0.0,229.0,True
+1,Baridhara,1,22,184,246.4,0.0,232.5,True
+1,Baridhara,1,23,183,242.2,0.0,227.0,True
+1,Baridhara,2,0,169,202.9,1.0,196.0,True
+1,Baridhara,2,1,169,206.2,0.0,192.0,True
+1,Baridhara,2,2,160,204.3,0.0,184.5,True
+1,Baridhara,2,3,169,197.1,0.0,183.0,True
+1,Baridhara,2,4,169,190.7,1.0,170.0,True
+1,Baridhara,2,5,169,188.6,1.0,176.0,True
+1,Baridhara,2,6,169,188.8,0.0,171.0,True
+1,Baridhara,2,7,168,200.2,1.0,177.5,True
+1,Baridhara,2,8,169,198.2,1.0,174.0,True
+1,Baridhara,2,9,167,199.6,1.0,163.0,True
+1,Baridhara,2,10,167,176.0,1.0,151.0,True
+1,Baridhara,2,11,169,143.7,1.0,124.0,True
+1,Baridhara,2,12,168,123.0,0.0,111.0,True
+1,Baridhara,2,13,167,111.1,0.0,101.0,True
+1,Baridhara,2,14,168,103.1,1.0,94.0,True
+1,Baridhara,2,15,169,101.0,2.0,89.0,True
+1,Baridhara,2,16,169,94.4,1.0,90.0,True
+1,Baridhara,2,17,169,98.2,2.0,94.0,True
+1,Baridhara,2,18,169,113.8,1.0,112.0,True
+1,Baridhara,2,19,169,150.8,1.0,145.0,True
+1,Baridhara,2,20,168,173.9,1.0,168.0,True
+1,Baridhara,2,21,169,189.9,1.0,181.0,True
+1,Baridhara,2,22,169,199.7,0.0,196.0,True
+1,Baridhara,2,23,169,200.7,1.0,190.0,True
+1,Baridhara,3,0,187,154.9,0.0,141.0,True
+1,Baridhara,3,1,186,155.9,1.0,140.5,True
+1,Baridhara,3,2,154,140.6,3.0,131.5,True
+1,Baridhara,3,3,185,149.4,5.0,138.0,True
+1,Baridhara,3,4,184,142.9,2.0,122.5,True
+1,Baridhara,3,5,184,147.8,1.0,128.0,True
+1,Baridhara,3,6,186,151.7,2.0,141.5,True
+1,Baridhara,3,7,186,152.8,3.0,142.5,True
+1,Baridhara,3,8,186,153.7,1.0,135.5,True
+1,Baridhara,3,9,184,143.2,2.0,117.0,True
+1,Baridhara,3,10,183,118.5,2.0,101.0,True
+1,Baridhara,3,11,185,103.3,2.0,88.0,True
+1,Baridhara,3,12,185,95.9,2.0,84.0,True
+1,Baridhara,3,13,185,86.3,2.0,78.0,True
+1,Baridhara,3,14,185,79.1,4.0,75.0,True
+1,Baridhara,3,15,185,81.1,3.0,77.0,True
+1,Baridhara,3,16,186,78.6,4.0,76.0,True
+1,Baridhara,3,17,186,82.5,2.0,77.0,True
+1,Baridhara,3,18,186,92.9,2.0,86.0,True
+1,Baridhara,3,19,186,107.4,1.0,106.0,True
+1,Baridhara,3,20,186,127.2,2.0,129.0,True
+1,Baridhara,3,21,186,136.8,1.0,132.5,True
+1,Baridhara,3,22,186,140.0,1.0,137.0,True
+1,Baridhara,3,23,186,147.2,0.0,138.5,True
+1,Baridhara,4,0,171,77.0,13.0,59.0,True
+1,Baridhara,4,1,172,75.0,19.0,57.0,True
+1,Baridhara,4,2,147,71.5,20.0,53.0,True
+1,Baridhara,4,3,173,76.6,20.0,56.0,True
+1,Baridhara,4,4,173,78.5,20.0,59.0,True
+1,Baridhara,4,5,173,83.5,18.0,62.0,True
+1,Baridhara,4,6,173,87.7,17.0,65.0,True
+1,Baridhara,4,7,173,90.9,14.0,68.0,True
+1,Baridhara,4,8,172,86.6,13.0,66.5,True
+1,Baridhara,4,9,173,82.5,13.0,66.0,True
+1,Baridhara,4,10,173,72.3,13.0,65.0,True
+1,Baridhara,4,11,171,68.4,13.0,62.0,True
+1,Baridhara,4,12,173,62.1,16.0,60.0,True
+1,Baridhara,4,13,173,60.9,17.0,57.0,True
+1,Baridhara,4,14,173,61.6,16.0,57.0,True
+1,Baridhara,4,15,172,56.6,15.0,55.0,True
+1,Baridhara,4,16,172,58.4,12.0,56.0,True
+1,Baridhara,4,17,172,58.9,16.0,59.0,True
+1,Baridhara,4,18,172,65.2,12.0,62.0,True
+1,Baridhara,4,19,173,71.3,9.0,65.0,True
+1,Baridhara,4,20,173,80.4,8.0,72.0,True
+1,Baridhara,4,21,173,82.9,8.0,73.0,True
+1,Baridhara,4,22,173,84.2,8.0,67.0,True
+1,Baridhara,4,23,172,85.5,9.0,64.5,True
+1,Baridhara,5,0,168,63.5,24.0,51.5,True
+1,Baridhara,5,1,168,65.3,24.0,51.0,True
+1,Baridhara,5,2,137,61.8,30.0,51.0,True
+1,Baridhara,5,3,169,59.4,32.0,48.0,True
+1,Baridhara,5,4,167,59.3,30.0,49.0,True
+1,Baridhara,5,5,168,64.3,27.0,51.0,True
+1,Baridhara,5,6,168,67.0,26.0,58.0,True
+1,Baridhara,5,7,169,73.5,24.0,62.0,True
+1,Baridhara,5,8,169,66.9,21.0,54.0,True
+1,Baridhara,5,9,169,62.8,25.0,52.0,True
+1,Baridhara,5,10,169,61.1,24.0,49.0,True
+1,Baridhara,5,11,169,56.6,28.0,49.0,True
+1,Baridhara,5,12,169,50.6,28.0,48.0,True
+1,Baridhara,5,13,169,48.6,27.0,47.0,True
+1,Baridhara,5,14,169,46.4,31.0,44.0,True
+1,Baridhara,5,15,169,50.5,28.0,46.0,True
+1,Baridhara,5,16,169,49.4,29.0,47.0,True
+1,Baridhara,5,17,169,47.3,28.0,47.0,True
+1,Baridhara,5,18,169,52.7,21.0,49.0,True
+1,Baridhara,5,19,169,60.3,18.0,54.0,True
+1,Baridhara,5,20,168,64.4,15.0,60.0,True
+1,Baridhara,5,21,167,66.0,19.0,60.0,True
+1,Baridhara,5,22,168,65.4,21.0,59.0,True
+1,Baridhara,5,23,167,64.5,20.0,57.0,True
+1,Baridhara,6,0,179,49.1,40.0,44.0,True
+1,Baridhara,6,1,178,50.1,39.0,44.5,True
+1,Baridhara,6,2,164,44.9,47.0,38.0,True
+1,Baridhara,6,3,165,44.1,51.0,35.0,True
+1,Baridhara,6,4,180,44.4,51.0,34.0,True
+1,Baridhara,6,5,180,45.3,50.0,35.5,True
+1,Baridhara,6,6,180,47.0,43.0,39.5,True
+1,Baridhara,6,7,179,45.9,45.0,37.0,True
+1,Baridhara,6,8,180,44.5,49.0,36.0,True
+1,Baridhara,6,9,178,43.7,44.0,37.0,True
+1,Baridhara,6,10,179,42.4,47.0,38.0,True
+1,Baridhara,6,11,178,40.2,50.0,35.5,True
+1,Baridhara,6,12,178,40.0,52.0,34.0,True
+1,Baridhara,6,13,179,39.9,53.0,35.0,True
+1,Baridhara,6,14,179,38.8,50.0,36.0,True
+1,Baridhara,6,15,180,38.5,51.0,35.0,True
+1,Baridhara,6,16,180,39.2,48.0,36.5,True
+1,Baridhara,6,17,179,39.9,48.0,37.0,True
+1,Baridhara,6,18,180,41.2,48.0,36.0,True
+1,Baridhara,6,19,180,44.8,42.0,40.0,True
+1,Baridhara,6,20,180,46.4,33.0,42.0,True
+1,Baridhara,6,21,180,47.1,39.0,41.0,True
+1,Baridhara,6,22,180,47.6,39.0,41.5,True
+1,Baridhara,6,23,179,48.2,41.0,42.0,True
+1,Baridhara,7,0,174,33.2,66.0,28.0,True
+1,Baridhara,7,1,172,33.9,62.0,29.0,True
+1,Baridhara,7,2,174,35.0,64.0,27.5,True
+1,Baridhara,7,3,143,36.9,65.0,27.0,True
+1,Baridhara,7,4,173,34.6,66.0,27.0,True
+1,Baridhara,7,5,172,30.9,64.0,28.0,True
+1,Baridhara,7,6,172,34.9,65.0,29.0,True
+1,Baridhara,7,7,171,35.2,65.0,28.0,True
+1,Baridhara,7,8,171,33.0,64.0,28.0,True
+1,Baridhara,7,9,170,30.3,69.0,27.0,True
+1,Baridhara,7,10,171,30.4,73.0,27.0,True
+1,Baridhara,7,11,170,28.4,76.0,25.5,True
+1,Baridhara,7,12,171,28.8,77.0,25.0,True
+1,Baridhara,7,13,173,28.7,79.0,26.0,True
+1,Baridhara,7,14,173,28.5,73.0,27.0,True
+1,Baridhara,7,15,172,30.2,73.0,27.0,True
+1,Baridhara,7,16,173,27.3,80.0,26.0,True
+1,Baridhara,7,17,173,29.2,72.0,28.0,True
+1,Baridhara,7,18,173,30.2,69.0,27.0,True
+1,Baridhara,7,19,174,33.1,64.0,31.0,True
+1,Baridhara,7,20,174,36.4,55.0,34.0,True
+1,Baridhara,7,21,174,36.1,57.0,32.5,True
+1,Baridhara,7,22,174,34.5,59.0,33.0,True
+1,Baridhara,7,23,173,34.4,66.0,29.0,True
+1,Baridhara,8,0,183,41.7,55.0,33.0,True
+1,Baridhara,8,1,183,41.4,52.0,34.0,True
+1,Baridhara,8,2,183,40.6,52.0,34.0,True
+1,Baridhara,8,3,152,37.3,57.0,31.0,True
+1,Baridhara,8,4,182,36.4,59.0,30.5,True
+1,Baridhara,8,5,183,35.8,63.0,29.0,True
+1,Baridhara,8,6,182,39.5,56.0,33.0,True
+1,Baridhara,8,7,183,38.8,56.0,32.0,True
+1,Baridhara,8,8,182,35.9,64.0,29.0,True
+1,Baridhara,8,9,179,34.9,60.0,30.0,True
+1,Baridhara,8,10,181,32.9,64.0,28.0,True
+1,Baridhara,8,11,182,34.2,64.0,27.0,True
+1,Baridhara,8,12,183,32.3,69.0,27.0,True
+1,Baridhara,8,13,183,31.4,68.0,27.0,True
+1,Baridhara,8,14,183,31.5,66.0,27.0,True
+1,Baridhara,8,15,182,29.5,73.0,25.5,True
+1,Baridhara,8,16,183,31.2,72.0,27.0,True
+1,Baridhara,8,17,182,32.0,64.0,28.0,True
+1,Baridhara,8,18,183,33.9,62.0,30.0,True
+1,Baridhara,8,19,183,37.9,53.0,34.0,True
+1,Baridhara,8,20,183,42.0,46.0,38.0,True
+1,Baridhara,8,21,181,43.6,47.0,37.0,True
+1,Baridhara,8,22,182,40.5,50.0,35.5,True
+1,Baridhara,8,23,182,43.1,46.0,38.0,True
+1,Baridhara,9,0,170,48.8,44.0,38.5,True
+1,Baridhara,9,1,170,49.7,43.0,40.5,True
+1,Baridhara,9,2,168,48.4,43.0,40.0,True
+1,Baridhara,9,3,148,44.5,47.0,37.0,True
+1,Baridhara,9,4,170,43.2,48.0,38.5,True
+1,Baridhara,9,5,168,41.3,51.0,35.0,True
+1,Baridhara,9,6,168,41.2,56.0,31.5,True
+1,Baridhara,9,7,169,46.0,46.0,39.0,True
+1,Baridhara,9,8,170,41.9,46.0,39.0,True
+1,Baridhara,9,9,170,38.3,54.0,35.0,True
+1,Baridhara,9,10,170,37.7,58.0,32.0,True
+1,Baridhara,9,11,170,33.6,65.0,29.0,True
+1,Baridhara,9,12,169,32.3,65.0,27.0,True
+1,Baridhara,9,13,170,32.7,67.0,28.5,True
+1,Baridhara,9,14,170,32.1,68.0,29.5,True
+1,Baridhara,9,15,170,32.3,64.0,28.0,True
+1,Baridhara,9,16,170,34.6,62.0,30.0,True
+1,Baridhara,9,17,169,35.8,61.0,30.0,True
+1,Baridhara,9,18,169,39.8,54.0,34.0,True
+1,Baridhara,9,19,169,46.4,37.0,41.0,True
+1,Baridhara,9,20,170,50.0,34.0,44.0,True
+1,Baridhara,9,21,169,51.3,40.0,41.0,True
+1,Baridhara,9,22,170,50.6,39.0,42.0,True
+1,Baridhara,9,23,170,52.1,38.0,45.0,True
+1,Baridhara,10,0,178,87.2,15.0,86.5,True
+1,Baridhara,10,1,178,84.2,15.0,80.0,True
+1,Baridhara,10,2,178,83.3,13.0,74.5,True
+1,Baridhara,10,3,178,80.0,17.0,70.0,True
+1,Baridhara,10,4,179,78.2,19.0,72.0,True
+1,Baridhara,10,5,179,72.1,21.0,70.0,True
+1,Baridhara,10,6,179,75.8,20.0,70.0,True
+1,Baridhara,10,7,179,79.6,17.0,73.0,True
+1,Baridhara,10,8,179,72.7,20.0,65.0,True
+1,Baridhara,10,9,178,62.3,27.0,57.0,True
+1,Baridhara,10,10,179,59.8,25.0,51.0,True
+1,Baridhara,10,11,177,54.0,27.0,51.0,True
+1,Baridhara,10,12,177,50.1,32.0,48.0,True
+1,Baridhara,10,13,178,49.1,35.0,43.0,True
+1,Baridhara,10,14,177,49.3,35.0,44.0,True
+1,Baridhara,10,15,179,48.7,32.0,43.0,True
+1,Baridhara,10,16,178,51.1,30.0,47.5,True
+1,Baridhara,10,17,178,54.4,26.0,51.0,True
+1,Baridhara,10,18,178,64.0,15.0,62.5,True
+1,Baridhara,10,19,179,71.7,16.0,71.0,True
+1,Baridhara,10,20,179,76.6,13.0,81.0,True
+1,Baridhara,10,21,179,82.2,10.0,82.0,True
+1,Baridhara,10,22,179,82.9,10.0,81.0,True
+1,Baridhara,10,23,178,84.8,11.0,84.5,True
+1,Baridhara,11,0,176,147.0,4.0,143.5,True
+1,Baridhara,11,1,177,138.4,5.0,135.0,True
+1,Baridhara,11,2,177,134.6,5.0,127.0,True
+1,Baridhara,11,3,177,129.6,7.0,126.0,True
+1,Baridhara,11,4,177,129.9,5.0,126.0,True
+1,Baridhara,11,5,176,125.4,5.0,121.0,True
+1,Baridhara,11,6,177,129.7,5.0,121.0,True
+1,Baridhara,11,7,177,131.6,4.0,124.0,True
+1,Baridhara,11,8,177,121.3,5.0,113.0,True
+1,Baridhara,11,9,176,105.6,6.0,96.0,True
+1,Baridhara,11,10,174,88.1,13.0,77.0,True
+1,Baridhara,11,11,173,73.2,17.0,68.0,True
+1,Baridhara,11,12,175,64.6,18.0,57.0,True
+1,Baridhara,11,13,176,61.0,20.0,57.5,True
+1,Baridhara,11,14,177,60.8,22.0,55.0,True
+1,Baridhara,11,15,177,62.4,19.0,56.0,True
+1,Baridhara,11,16,177,64.6,11.0,58.0,True
+1,Baridhara,11,17,177,75.4,7.0,71.0,True
+1,Baridhara,11,18,177,97.7,4.0,91.0,True
+1,Baridhara,11,19,177,117.7,3.0,112.0,True
+1,Baridhara,11,20,177,128.3,3.0,123.0,True
+1,Baridhara,11,21,177,134.2,3.0,131.0,True
+1,Baridhara,11,22,177,140.3,3.0,141.0,True
+1,Baridhara,11,23,177,147.7,4.0,149.0,True
+1,Baridhara,12,0,185,210.4,2.0,206.0,True
+1,Baridhara,12,1,186,206.3,1.0,199.0,True
+1,Baridhara,12,2,186,198.3,2.0,185.0,True
+1,Baridhara,12,3,186,194.5,1.0,186.5,True
+1,Baridhara,12,4,186,191.4,2.0,180.5,True
+1,Baridhara,12,5,186,184.2,2.0,176.0,True
+1,Baridhara,12,6,186,183.8,2.0,175.0,True
+1,Baridhara,12,7,186,188.0,2.0,181.5,True
+1,Baridhara,12,8,186,187.1,2.0,186.5,True
+1,Baridhara,12,9,185,184.4,2.0,182.0,True
+1,Baridhara,12,10,186,168.7,2.0,157.5,True
+1,Baridhara,12,11,186,142.2,2.0,128.0,True
+1,Baridhara,12,12,186,119.2,3.0,109.0,True
+1,Baridhara,12,13,186,108.6,4.0,95.5,True
+1,Baridhara,12,14,186,103.7,4.0,93.5,True
+1,Baridhara,12,15,186,104.8,5.0,91.5,True
+1,Baridhara,12,16,186,105.2,2.0,95.5,True
+1,Baridhara,12,17,186,123.1,1.0,116.5,True
+1,Baridhara,12,18,185,156.9,1.0,151.0,True
+1,Baridhara,12,19,185,182.2,1.0,178.0,True
+1,Baridhara,12,20,185,199.7,1.0,189.0,True
+1,Baridhara,12,21,186,210.1,1.0,200.0,True
+1,Baridhara,12,22,186,217.6,1.0,209.0,True
+1,Baridhara,12,23,185,219.8,1.0,211.0,True
+2,Farmgate,1,0,176,204.7,1.0,186.1,True
+2,Farmgate,1,1,174,205.1,1.0,181.9,True
+2,Farmgate,1,2,173,204.3,1.0,185.4,True
+2,Farmgate,1,3,174,200.5,1.0,184.8,True
+2,Farmgate,1,4,172,195.7,0.0,178.2,True
+2,Farmgate,1,5,174,192.8,1.0,171.4,True
+2,Farmgate,1,6,176,189.8,2.0,175.8,True
+2,Farmgate,1,7,175,193.0,1.0,175.8,True
+2,Farmgate,1,8,174,195.1,1.0,180.8,True
+2,Farmgate,1,9,173,195.2,2.0,186.6,True
+2,Farmgate,1,10,169,191.3,0.0,181.4,True
+2,Farmgate,1,11,172,184.3,1.0,175.2,True
+2,Farmgate,1,12,167,179.5,1.0,166.3,True
+2,Farmgate,1,13,165,168.1,0.0,154.1,True
+2,Farmgate,1,14,162,156.4,2.0,150.1,True
+2,Farmgate,1,15,162,149.7,2.0,144.5,True
+2,Farmgate,1,16,166,149.5,1.0,144.3,True
+2,Farmgate,1,17,169,153.4,1.0,143.8,True
+2,Farmgate,1,18,172,161.1,1.0,154.0,True
+2,Farmgate,1,19,174,177.2,0.0,160.8,True
+2,Farmgate,1,20,174,191.3,1.0,174.8,True
+2,Farmgate,1,21,174,199.6,1.0,186.3,True
+2,Farmgate,1,22,174,204.0,0.0,190.2,True
+2,Farmgate,1,23,174,206.2,1.0,190.2,True
+2,Farmgate,2,0,139,178.1,1.0,165.9,True
+2,Farmgate,2,1,137,179.7,1.0,164.6,True
+2,Farmgate,2,2,138,174.7,1.0,165.2,True
+2,Farmgate,2,3,138,169.6,0.0,155.7,True
+2,Farmgate,2,4,136,168.8,0.0,157.6,True
+2,Farmgate,2,5,139,166.4,3.0,158.4,True
+2,Farmgate,2,6,139,172.3,1.0,165.0,True
+2,Farmgate,2,7,137,179.3,1.0,170.8,True
+2,Farmgate,2,8,135,181.4,1.0,174.9,True
+2,Farmgate,2,9,136,179.3,1.0,177.2,True
+2,Farmgate,2,10,132,174.2,2.0,169.5,True
+2,Farmgate,2,11,127,157.1,4.0,157.4,True
+2,Farmgate,2,12,121,139.1,4.0,137.8,True
+2,Farmgate,2,13,112,135.2,2.0,130.0,True
+2,Farmgate,2,14,112,127.0,3.0,118.9,True
+2,Farmgate,2,15,111,124.7,2.0,114.8,True
+2,Farmgate,2,16,127,124.4,1.0,116.0,True
+2,Farmgate,2,17,132,123.1,2.0,117.6,True
+2,Farmgate,2,18,136,131.3,1.0,121.2,True
+2,Farmgate,2,19,138,146.8,1.0,134.3,True
+2,Farmgate,2,20,138,154.1,1.0,144.7,True
+2,Farmgate,2,21,138,165.1,1.0,157.5,True
+2,Farmgate,2,22,138,170.8,1.0,161.8,True
+2,Farmgate,2,23,113,178.6,0.0,168.4,True
+2,Farmgate,3,0,145,141.1,2.0,122.5,True
+2,Farmgate,3,1,149,141.6,2.0,125.6,True
+2,Farmgate,3,2,152,139.7,3.0,120.5,True
+2,Farmgate,3,3,147,138.0,4.0,120.4,True
+2,Farmgate,3,4,148,139.3,2.0,119.6,True
+2,Farmgate,3,5,150,133.9,7.0,115.1,True
+2,Farmgate,3,6,146,138.7,6.0,116.7,True
+2,Farmgate,3,7,149,141.1,5.0,119.6,True
+2,Farmgate,3,8,150,144.3,8.0,121.8,True
+2,Farmgate,3,9,145,146.4,4.0,117.7,True
+2,Farmgate,3,10,143,140.4,3.0,115.6,True
+2,Farmgate,3,11,140,129.1,4.0,105.9,True
+2,Farmgate,3,12,140,121.5,4.0,102.4,True
+2,Farmgate,3,13,143,116.9,3.0,101.5,True
+2,Farmgate,3,14,137,112.6,4.0,97.7,True
+2,Farmgate,3,15,141,107.8,4.0,95.8,True
+2,Farmgate,3,16,147,108.3,1.0,96.5,True
+2,Farmgate,3,17,149,105.5,4.0,92.6,True
+2,Farmgate,3,18,145,109.2,3.0,105.5,True
+2,Farmgate,3,19,149,116.9,2.0,108.3,True
+2,Farmgate,3,20,150,121.6,4.0,114.7,True
+2,Farmgate,3,21,144,127.8,5.0,118.9,True
+2,Farmgate,3,22,151,134.7,5.0,123.4,True
+2,Farmgate,3,23,119,136.6,5.0,117.0,True
+2,Farmgate,4,0,116,74.0,18.0,65.9,True
+2,Farmgate,4,1,112,70.7,17.0,59.6,True
+2,Farmgate,4,2,110,68.9,24.0,54.5,True
+2,Farmgate,4,3,109,66.9,20.0,53.6,True
+2,Farmgate,4,4,109,66.8,21.0,50.4,True
+2,Farmgate,4,5,115,66.0,20.0,51.9,True
+2,Farmgate,4,6,115,67.5,20.0,54.2,True
+2,Farmgate,4,7,116,71.3,22.0,54.4,True
+2,Farmgate,4,8,117,75.4,21.0,58.2,True
+2,Farmgate,4,9,116,74.0,18.0,59.2,True
+2,Farmgate,4,10,117,72.8,20.0,62.3,True
+2,Farmgate,4,11,115,68.4,19.0,66.0,True
+2,Farmgate,4,12,112,71.9,15.0,68.7,True
+2,Farmgate,4,13,107,72.9,18.0,69.8,True
+2,Farmgate,4,14,107,70.7,19.0,66.7,True
+2,Farmgate,4,15,111,71.5,16.0,68.7,True
+2,Farmgate,4,16,111,74.0,13.0,72.1,True
+2,Farmgate,4,17,113,69.2,17.0,69.0,True
+2,Farmgate,4,18,114,73.4,18.0,69.7,True
+2,Farmgate,4,19,112,74.9,9.0,72.2,True
+2,Farmgate,4,20,114,78.1,9.0,75.0,True
+2,Farmgate,4,21,116,77.3,15.0,77.9,True
+2,Farmgate,4,22,115,79.5,13.0,74.2,True
+2,Farmgate,4,23,97,79.9,13.0,73.0,True
+2,Farmgate,5,0,138,68.2,20.0,62.7,True
+2,Farmgate,5,1,136,66.6,21.0,57.0,True
+2,Farmgate,5,2,134,61.9,21.0,54.5,True
+2,Farmgate,5,3,141,61.2,24.0,55.4,True
+2,Farmgate,5,4,137,66.0,21.0,56.8,True
+2,Farmgate,5,5,138,63.7,21.0,58.5,True
+2,Farmgate,5,6,139,68.7,21.0,64.7,True
+2,Farmgate,5,7,139,73.6,19.0,63.9,True
+2,Farmgate,5,8,139,74.4,17.0,68.7,True
+2,Farmgate,5,9,136,73.9,18.0,67.8,True
+2,Farmgate,5,10,135,73.4,17.0,65.4,True
+2,Farmgate,5,11,135,69.3,18.0,60.8,True
+2,Farmgate,5,12,138,64.2,19.0,59.2,True
+2,Farmgate,5,13,141,62.0,21.0,61.8,True
+2,Farmgate,5,14,136,60.1,20.0,59.0,True
+2,Farmgate,5,15,138,60.3,21.0,57.6,True
+2,Farmgate,5,16,137,60.4,17.0,58.1,True
+2,Farmgate,5,17,137,57.8,19.0,57.4,True
+2,Farmgate,5,18,137,59.2,15.0,54.9,True
+2,Farmgate,5,19,136,62.0,15.0,60.1,True
+2,Farmgate,5,20,137,64.0,19.0,61.1,True
+2,Farmgate,5,21,137,66.4,17.0,62.0,True
+2,Farmgate,5,22,137,67.8,19.0,64.0,True
+2,Farmgate,5,23,119,66.3,19.0,60.5,True
+2,Farmgate,6,0,164,52.0,35.0,43.8,True
+2,Farmgate,6,1,160,47.2,43.0,38.0,True
+2,Farmgate,6,2,164,46.0,41.0,38.8,True
+2,Farmgate,6,3,162,47.9,46.0,38.1,True
+2,Farmgate,6,4,158,47.5,40.0,39.2,True
+2,Farmgate,6,5,163,47.7,43.0,37.2,True
+2,Farmgate,6,6,166,50.7,36.0,42.4,True
+2,Farmgate,6,7,162,48.8,40.0,43.5,True
+2,Farmgate,6,8,163,45.8,40.0,44.3,True
+2,Farmgate,6,9,164,44.6,43.0,38.2,True
+2,Farmgate,6,10,164,44.6,41.0,40.2,True
+2,Farmgate,6,11,159,43.6,46.0,40.6,True
+2,Farmgate,6,12,163,44.4,39.0,40.8,True
+2,Farmgate,6,13,156,45.7,37.0,40.2,True
+2,Farmgate,6,14,158,44.8,41.0,38.6,True
+2,Farmgate,6,15,161,49.9,38.0,42.7,True
+2,Farmgate,6,16,164,47.4,38.0,43.2,True
+2,Farmgate,6,17,161,50.0,40.0,42.8,True
+2,Farmgate,6,18,160,49.4,37.0,44.4,True
+2,Farmgate,6,19,163,49.4,39.0,44.6,True
+2,Farmgate,6,20,166,49.8,34.0,46.1,True
+2,Farmgate,6,21,164,51.2,34.0,46.3,True
+2,Farmgate,6,22,162,50.5,32.0,48.9,True
+2,Farmgate,6,23,138,47.6,41.0,40.2,True
+2,Farmgate,7,0,149,36.5,60.0,30.9,True
+2,Farmgate,7,1,145,33.5,59.0,28.9,True
+2,Farmgate,7,2,147,31.9,71.0,29.3,True
+2,Farmgate,7,3,145,30.2,72.0,26.6,True
+2,Farmgate,7,4,146,29.6,71.0,24.3,True
+2,Farmgate,7,5,145,29.9,68.0,25.8,True
+2,Farmgate,7,6,141,31.4,65.0,26.6,True
+2,Farmgate,7,7,141,32.6,67.0,27.4,True
+2,Farmgate,7,8,139,34.0,59.0,30.0,True
+2,Farmgate,7,9,139,34.7,59.0,28.5,True
+2,Farmgate,7,10,138,34.6,57.0,30.4,True
+2,Farmgate,7,11,144,37.4,57.0,31.0,True
+2,Farmgate,7,12,142,35.7,62.0,28.8,True
+2,Farmgate,7,13,137,36.4,58.0,31.2,True
+2,Farmgate,7,14,137,36.9,52.0,34.4,True
+2,Farmgate,7,15,146,36.8,53.0,33.8,True
+2,Farmgate,7,16,139,35.7,55.0,31.9,True
+2,Farmgate,7,17,146,36.4,53.0,32.5,True
+2,Farmgate,7,18,145,35.6,61.0,31.0,True
+2,Farmgate,7,19,143,34.4,61.0,30.4,True
+2,Farmgate,7,20,142,32.8,61.0,28.9,True
+2,Farmgate,7,21,144,33.6,64.0,28.3,True
+2,Farmgate,7,22,150,35.0,61.0,29.0,True
+2,Farmgate,7,23,148,35.8,61.0,30.2,True
+2,Farmgate,8,0,151,39.4,50.0,34.3,True
+2,Farmgate,8,1,144,39.0,56.0,32.2,True
+2,Farmgate,8,2,138,36.0,65.0,29.2,True
+2,Farmgate,8,3,147,35.9,62.0,29.8,True
+2,Farmgate,8,4,145,36.7,63.0,29.3,True
+2,Farmgate,8,5,138,36.9,60.0,29.8,True
+2,Farmgate,8,6,147,38.7,52.0,32.8,True
+2,Farmgate,8,7,150,40.8,53.0,34.3,True
+2,Farmgate,8,8,151,41.4,52.0,34.7,True
+2,Farmgate,8,9,146,43.4,47.0,38.6,True
+2,Farmgate,8,10,148,44.0,43.0,40.1,True
+2,Farmgate,8,11,145,40.3,48.0,36.5,True
+2,Farmgate,8,12,144,42.2,45.0,36.8,True
+2,Farmgate,8,13,140,43.3,45.0,38.8,True
+2,Farmgate,8,14,143,41.5,51.0,33.6,True
+2,Farmgate,8,15,143,41.4,50.0,35.8,True
+2,Farmgate,8,16,145,41.3,48.0,36.7,True
+2,Farmgate,8,17,145,39.5,54.0,31.4,True
+2,Farmgate,8,18,144,40.0,51.0,34.5,True
+2,Farmgate,8,19,151,44.4,48.0,37.4,True
+2,Farmgate,8,20,146,41.7,49.0,36.0,True
+2,Farmgate,8,21,149,41.7,47.0,38.6,True
+2,Farmgate,8,22,152,41.7,47.0,36.8,True
+2,Farmgate,8,23,148,40.5,50.0,34.7,True
+2,Farmgate,9,0,145,51.1,39.0,44.7,True
+2,Farmgate,9,1,148,51.0,37.0,43.3,True
+2,Farmgate,9,2,143,49.5,41.0,41.2,True
+2,Farmgate,9,3,143,47.3,45.0,39.1,True
+2,Farmgate,9,4,139,48.6,42.0,39.8,True
+2,Farmgate,9,5,138,47.1,43.0,39.4,True
+2,Farmgate,9,6,138,46.4,46.0,38.3,True
+2,Farmgate,9,7,145,47.3,41.0,42.2,True
+2,Farmgate,9,8,144,51.5,35.0,47.2,True
+2,Farmgate,9,9,139,53.9,32.0,47.9,True
+2,Farmgate,9,10,144,52.9,31.0,48.9,True
+2,Farmgate,9,11,136,54.4,30.0,46.9,True
+2,Farmgate,9,12,146,48.6,40.0,46.0,True
+2,Farmgate,9,13,142,48.1,33.0,46.0,True
+2,Farmgate,9,14,137,49.6,34.0,46.7,True
+2,Farmgate,9,15,139,48.4,35.0,44.2,True
+2,Farmgate,9,16,137,48.0,32.0,44.6,True
+2,Farmgate,9,17,143,47.6,35.0,42.8,True
+2,Farmgate,9,18,144,47.2,35.0,42.3,True
+2,Farmgate,9,19,147,50.7,35.0,44.8,True
+2,Farmgate,9,20,145,53.0,30.0,44.8,True
+2,Farmgate,9,21,148,54.5,31.0,48.0,True
+2,Farmgate,9,22,149,54.1,32.0,48.5,True
+2,Farmgate,9,23,143,56.0,33.0,49.6,True
+2,Farmgate,10,0,142,77.6,18.0,72.8,True
+2,Farmgate,10,1,141,75.6,21.0,71.8,True
+2,Farmgate,10,2,142,74.2,23.0,69.8,True
+2,Farmgate,10,3,137,73.9,25.0,69.6,True
+2,Farmgate,10,4,136,69.1,24.0,62.3,True
+2,Farmgate,10,5,140,65.4,28.0,62.9,True
+2,Farmgate,10,6,139,69.3,22.0,65.3,True
+2,Farmgate,10,7,141,72.6,18.0,68.7,True
+2,Farmgate,10,8,143,73.4,22.0,67.4,True
+2,Farmgate,10,9,138,73.7,19.0,65.6,True
+2,Farmgate,10,10,137,72.1,15.0,65.2,True
+2,Farmgate,10,11,140,67.0,21.0,60.7,True
+2,Farmgate,10,12,137,62.1,20.0,59.2,True
+2,Farmgate,10,13,134,59.5,22.0,53.5,True
+2,Farmgate,10,14,133,56.2,24.0,51.4,True
+2,Farmgate,10,15,136,56.0,25.0,50.5,True
+2,Farmgate,10,16,139,56.2,24.0,50.3,True
+2,Farmgate,10,17,143,58.1,21.0,51.8,True
+2,Farmgate,10,18,145,62.5,17.0,57.2,True
+2,Farmgate,10,19,143,66.4,13.0,59.2,True
+2,Farmgate,10,20,141,68.1,18.0,63.2,True
+2,Farmgate,10,21,141,70.8,17.0,65.1,True
+2,Farmgate,10,22,142,72.0,17.0,69.5,True
+2,Farmgate,10,23,144,74.4,20.0,68.5,True
+2,Farmgate,11,0,151,128.3,2.0,124.9,True
+2,Farmgate,11,1,151,127.4,3.0,121.4,True
+2,Farmgate,11,2,151,132.8,1.0,132.4,True
+2,Farmgate,11,3,151,128.9,2.0,126.3,True
+2,Farmgate,11,4,150,125.6,3.0,121.3,True
+2,Farmgate,11,5,151,125.5,3.0,131.2,True
+2,Farmgate,11,6,148,130.0,3.0,136.2,True
+2,Farmgate,11,7,150,129.6,4.0,129.6,True
+2,Farmgate,11,8,150,131.0,4.0,131.5,True
+2,Farmgate,11,9,150,126.0,3.0,122.7,True
+2,Farmgate,11,10,149,116.6,5.0,114.4,True
+2,Farmgate,11,11,141,108.0,4.0,106.1,True
+2,Farmgate,11,12,139,97.3,10.0,87.5,True
+2,Farmgate,11,13,144,89.2,11.0,84.4,True
+2,Farmgate,11,14,143,87.5,10.0,82.7,True
+2,Farmgate,11,15,149,86.1,5.0,79.3,True
+2,Farmgate,11,16,150,86.1,10.0,82.7,True
+2,Farmgate,11,17,149,91.5,7.0,86.5,True
+2,Farmgate,11,18,150,99.8,7.0,98.0,True
+2,Farmgate,11,19,152,104.9,5.0,101.2,True
+2,Farmgate,11,20,152,113.1,4.0,106.5,True
+2,Farmgate,11,21,152,118.5,3.0,114.3,True
+2,Farmgate,11,22,152,124.6,3.0,121.3,True
+2,Farmgate,11,23,152,126.2,3.0,120.6,True
+2,Farmgate,12,0,172,168.7,3.0,158.6,True
+2,Farmgate,12,1,172,165.4,3.0,159.3,True
+2,Farmgate,12,2,171,164.7,4.0,161.2,True
+2,Farmgate,12,3,173,163.8,3.0,160.4,True
+2,Farmgate,12,4,173,160.7,3.0,152.4,True
+2,Farmgate,12,5,172,159.1,3.0,151.3,True
+2,Farmgate,12,6,173,158.4,3.0,152.9,True
+2,Farmgate,12,7,168,160.8,2.0,154.3,True
+2,Farmgate,12,8,170,166.5,4.0,157.2,True
+2,Farmgate,12,9,172,168.0,3.0,157.2,True
+2,Farmgate,12,10,169,159.2,2.0,154.2,True
+2,Farmgate,12,11,169,149.0,3.0,138.5,True
+2,Farmgate,12,12,161,134.6,5.0,127.2,True
+2,Farmgate,12,13,163,125.1,5.0,119.3,True
+2,Farmgate,12,14,161,118.4,6.0,118.9,True
+2,Farmgate,12,15,165,114.1,5.0,114.7,True
+2,Farmgate,12,16,171,114.2,4.0,110.9,True
+2,Farmgate,12,17,173,117.7,3.0,116.8,True
+2,Farmgate,12,18,173,128.0,3.0,125.6,True
+2,Farmgate,12,19,172,139.1,3.0,135.8,True
+2,Farmgate,12,20,171,150.3,4.0,146.0,True
+2,Farmgate,12,21,171,158.4,3.0,153.5,True
+2,Farmgate,12,22,171,160.8,3.0,156.9,True
+2,Farmgate,12,23,172,167.1,3.0,160.0,True
+3,Darus Salam,1,0,116,235.7,1.0,211.1,True
+3,Darus Salam,1,1,118,220.1,2.0,200.0,True
+3,Darus Salam,1,2,120,217.8,2.0,197.2,True
+3,Darus Salam,1,3,121,215.5,0.0,195.7,True
+3,Darus Salam,1,4,122,212.2,1.0,193.6,True
+3,Darus Salam,1,5,127,222.9,2.0,196.9,True
+3,Darus Salam,1,6,124,219.1,0.0,188.0,True
+3,Darus Salam,1,7,125,214.3,1.0,181.9,True
+3,Darus Salam,1,8,125,220.7,1.0,189.3,True
+3,Darus Salam,1,9,127,208.0,2.0,192.6,True
+3,Darus Salam,1,10,124,200.3,0.0,191.9,True
+3,Darus Salam,1,11,124,183.7,0.0,174.0,True
+3,Darus Salam,1,12,126,172.3,0.0,161.7,True
+3,Darus Salam,1,13,125,158.2,0.0,151.1,True
+3,Darus Salam,1,14,125,135.8,0.0,133.1,True
+3,Darus Salam,1,15,125,128.8,1.0,124.1,True
+3,Darus Salam,1,16,125,130.9,1.0,120.8,True
+3,Darus Salam,1,17,124,145.8,0.0,126.9,True
+3,Darus Salam,1,18,125,171.1,0.0,163.7,True
+3,Darus Salam,1,19,123,210.9,1.0,205.6,True
+3,Darus Salam,1,20,119,231.9,3.0,230.7,True
+3,Darus Salam,1,21,120,248.0,2.0,245.3,True
+3,Darus Salam,1,22,116,249.2,1.0,240.1,True
+3,Darus Salam,1,23,120,244.5,2.0,233.4,True
+3,Darus Salam,2,0,100,187.6,4.0,165.1,True
+3,Darus Salam,2,1,101,181.9,2.0,160.2,True
+3,Darus Salam,2,2,106,191.2,1.0,163.8,True
+3,Darus Salam,2,3,110,192.5,3.0,163.1,True
+3,Darus Salam,2,4,112,195.3,0.0,178.1,True
+3,Darus Salam,2,5,110,198.1,1.0,169.2,True
+3,Darus Salam,2,6,110,195.7,1.0,177.8,True
+3,Darus Salam,2,7,109,190.0,1.0,175.3,True
+3,Darus Salam,2,8,108,198.4,1.0,187.3,True
+3,Darus Salam,2,9,105,179.6,2.0,161.1,True
+3,Darus Salam,2,10,112,160.2,1.0,139.0,True
+3,Darus Salam,2,11,113,136.5,1.0,124.1,True
+3,Darus Salam,2,12,113,119.7,0.0,112.8,True
+3,Darus Salam,2,13,111,108.6,1.0,105.1,True
+3,Darus Salam,2,14,112,100.0,2.0,93.5,True
+3,Darus Salam,2,15,113,92.8,3.0,89.6,True
+3,Darus Salam,2,16,112,90.6,3.0,88.5,True
+3,Darus Salam,2,17,110,94.5,2.0,88.4,True
+3,Darus Salam,2,18,109,111.7,2.0,109.4,True
+3,Darus Salam,2,19,108,147.2,3.0,147.8,True
+3,Darus Salam,2,20,106,179.3,1.0,180.8,True
+3,Darus Salam,2,21,104,188.0,2.0,182.3,True
+3,Darus Salam,2,22,105,190.9,3.0,177.7,True
+3,Darus Salam,2,23,81,208.8,0.0,186.4,True
+3,Darus Salam,3,0,121,141.0,2.0,129.7,True
+3,Darus Salam,3,1,115,157.4,0.0,139.5,True
+3,Darus Salam,3,2,122,162.2,2.0,127.0,True
+3,Darus Salam,3,3,124,162.2,2.0,119.8,True
+3,Darus Salam,3,4,127,151.1,4.0,123.2,True
+3,Darus Salam,3,5,128,159.6,0.0,124.6,True
+3,Darus Salam,3,6,128,152.7,0.0,128.0,True
+3,Darus Salam,3,7,124,151.7,2.0,119.7,True
+3,Darus Salam,3,8,126,159.9,0.0,133.4,True
+3,Darus Salam,3,9,126,135.3,2.0,113.6,True
+3,Darus Salam,3,10,128,117.5,2.0,99.6,True
+3,Darus Salam,3,11,126,98.6,2.0,90.1,True
+3,Darus Salam,3,12,125,92.2,2.0,85.6,True
+3,Darus Salam,3,13,129,87.1,2.0,81.2,True
+3,Darus Salam,3,14,127,75.4,6.0,74.3,True
+3,Darus Salam,3,15,128,74.9,5.0,72.3,True
+3,Darus Salam,3,16,130,70.7,5.0,67.9,True
+3,Darus Salam,3,17,131,75.3,2.0,72.2,True
+3,Darus Salam,3,18,128,87.5,1.0,83.2,True
+3,Darus Salam,3,19,128,116.0,0.0,100.5,True
+3,Darus Salam,3,20,125,124.3,1.0,113.0,True
+3,Darus Salam,3,21,126,132.4,2.0,119.4,True
+3,Darus Salam,3,22,122,143.1,0.0,124.7,True
+3,Darus Salam,3,23,92,138.0,2.0,128.1,True
+3,Darus Salam,4,0,129,84.7,7.0,62.7,True
+3,Darus Salam,4,1,124,80.7,14.0,60.6,True
+3,Darus Salam,4,2,127,75.8,18.0,59.1,True
+3,Darus Salam,4,3,127,87.3,17.0,56.3,True
+3,Darus Salam,4,4,125,84.8,19.0,57.3,True
+3,Darus Salam,4,5,125,84.9,17.0,59.6,True
+3,Darus Salam,4,6,125,80.9,19.0,59.0,True
+3,Darus Salam,4,7,121,82.8,15.0,62.8,True
+3,Darus Salam,4,8,125,86.2,16.0,65.0,True
+3,Darus Salam,4,9,125,74.4,15.0,62.0,True
+3,Darus Salam,4,10,125,67.8,16.0,59.1,True
+3,Darus Salam,4,11,124,60.4,16.0,54.0,True
+3,Darus Salam,4,12,125,57.3,20.0,51.3,True
+3,Darus Salam,4,13,124,58.1,15.0,54.0,True
+3,Darus Salam,4,14,122,58.1,14.0,53.8,True
+3,Darus Salam,4,15,122,56.0,14.0,52.4,True
+3,Darus Salam,4,16,121,57.0,12.0,54.5,True
+3,Darus Salam,4,17,126,57.8,14.0,54.6,True
+3,Darus Salam,4,18,126,62.3,14.0,58.1,True
+3,Darus Salam,4,19,123,68.4,10.0,63.8,True
+3,Darus Salam,4,20,124,75.2,9.0,69.0,True
+3,Darus Salam,4,21,123,82.8,7.0,64.7,True
+3,Darus Salam,4,22,124,88.4,6.0,64.6,True
+3,Darus Salam,4,23,105,89.2,7.0,65.9,True
+3,Darus Salam,5,0,130,64.6,19.0,55.5,True
+3,Darus Salam,5,1,128,64.5,20.0,55.5,True
+3,Darus Salam,5,2,129,62.6,22.0,54.0,True
+3,Darus Salam,5,3,129,63.4,27.0,52.3,True
+3,Darus Salam,5,4,129,69.0,24.0,56.0,True
+3,Darus Salam,5,5,130,68.3,24.0,56.4,True
+3,Darus Salam,5,6,128,71.1,22.0,56.4,True
+3,Darus Salam,5,7,130,72.8,25.0,57.8,True
+3,Darus Salam,5,8,128,66.6,20.0,55.8,True
+3,Darus Salam,5,9,126,61.0,21.0,54.8,True
+3,Darus Salam,5,10,128,58.0,20.0,52.6,True
+3,Darus Salam,5,11,129,52.0,26.0,47.6,True
+3,Darus Salam,5,12,121,48.3,30.0,46.4,True
+3,Darus Salam,5,13,123,50.1,24.0,48.7,True
+3,Darus Salam,5,14,122,50.3,20.0,49.5,True
+3,Darus Salam,5,15,126,50.7,25.0,47.8,True
+3,Darus Salam,5,16,126,47.0,29.0,46.2,True
+3,Darus Salam,5,17,123,47.7,25.0,50.1,True
+3,Darus Salam,5,18,128,52.2,22.0,51.6,True
+3,Darus Salam,5,19,128,58.5,20.0,55.1,True
+3,Darus Salam,5,20,125,60.2,18.0,53.1,True
+3,Darus Salam,5,21,128,60.7,17.0,53.0,True
+3,Darus Salam,5,22,130,63.4,20.0,54.0,True
+3,Darus Salam,5,23,99,65.1,21.0,54.6,True
+3,Darus Salam,6,0,106,43.3,45.0,38.4,True
+3,Darus Salam,6,1,107,45.0,44.0,37.3,True
+3,Darus Salam,6,2,106,44.7,47.0,37.1,True
+3,Darus Salam,6,3,107,41.7,55.0,32.4,True
+3,Darus Salam,6,4,104,39.3,57.0,32.4,True
+3,Darus Salam,6,5,107,42.3,48.0,36.1,True
+3,Darus Salam,6,6,105,42.5,51.0,33.4,True
+3,Darus Salam,6,7,105,39.9,53.0,34.8,True
+3,Darus Salam,6,8,108,38.3,57.0,33.2,True
+3,Darus Salam,6,9,105,37.6,57.0,33.6,True
+3,Darus Salam,6,10,105,35.0,58.0,30.5,True
+3,Darus Salam,6,11,105,34.3,56.0,31.6,True
+3,Darus Salam,6,12,105,36.2,58.0,31.6,True
+3,Darus Salam,6,13,105,36.2,54.0,34.0,True
+3,Darus Salam,6,14,103,37.8,54.0,34.4,True
+3,Darus Salam,6,15,102,37.2,53.0,34.2,True
+3,Darus Salam,6,16,103,35.9,56.0,32.5,True
+3,Darus Salam,6,17,106,38.0,48.0,36.2,True
+3,Darus Salam,6,18,103,37.8,56.0,32.5,True
+3,Darus Salam,6,19,106,37.5,53.0,33.7,True
+3,Darus Salam,6,20,105,42.2,44.0,37.1,True
+3,Darus Salam,6,21,106,42.7,44.0,36.7,True
+3,Darus Salam,6,22,107,41.7,41.0,39.5,True
+3,Darus Salam,6,23,90,43.9,39.0,41.7,True
+3,Darus Salam,7,0,152,30.0,72.0,25.9,True
+3,Darus Salam,7,1,153,29.4,75.0,26.7,True
+3,Darus Salam,7,2,151,29.6,76.0,25.1,True
+3,Darus Salam,7,3,155,29.2,80.0,24.2,True
+3,Darus Salam,7,4,149,31.9,75.0,24.8,True
+3,Darus Salam,7,5,148,32.0,73.0,24.4,True
+3,Darus Salam,7,6,152,30.9,74.0,26.1,True
+3,Darus Salam,7,7,154,31.8,68.0,28.1,True
+3,Darus Salam,7,8,151,30.1,70.0,27.2,True
+3,Darus Salam,7,9,157,30.5,74.0,26.8,True
+3,Darus Salam,7,10,154,27.9,79.0,26.2,True
+3,Darus Salam,7,11,156,30.5,78.0,27.0,True
+3,Darus Salam,7,12,151,30.3,74.0,29.1,True
+3,Darus Salam,7,13,145,29.8,71.0,28.4,True
+3,Darus Salam,7,14,150,30.4,74.0,28.2,True
+3,Darus Salam,7,15,152,28.7,75.0,27.0,True
+3,Darus Salam,7,16,155,27.2,78.0,26.2,True
+3,Darus Salam,7,17,154,26.5,82.0,25.6,True
+3,Darus Salam,7,18,156,26.1,79.0,24.1,True
+3,Darus Salam,7,19,156,27.9,78.0,25.5,True
+3,Darus Salam,7,20,156,29.2,76.0,25.8,True
+3,Darus Salam,7,21,151,28.4,74.0,25.1,True
+3,Darus Salam,7,22,154,29.5,75.0,26.8,True
+3,Darus Salam,7,23,153,29.4,73.0,25.6,True
+3,Darus Salam,8,0,146,41.6,50.0,34.9,True
+3,Darus Salam,8,1,143,42.4,50.0,35.7,True
+3,Darus Salam,8,2,141,41.6,57.0,31.0,True
+3,Darus Salam,8,3,142,38.9,60.0,30.9,True
+3,Darus Salam,8,4,141,38.6,57.0,31.7,True
+3,Darus Salam,8,5,138,38.6,60.0,32.1,True
+3,Darus Salam,8,6,138,39.3,53.0,33.5,True
+3,Darus Salam,8,7,138,41.7,45.0,37.0,True
+3,Darus Salam,8,8,144,39.1,53.0,34.5,True
+3,Darus Salam,8,9,143,37.2,55.0,33.4,True
+3,Darus Salam,8,10,141,36.7,54.0,33.8,True
+3,Darus Salam,8,11,140,38.0,51.0,35.3,True
+3,Darus Salam,8,12,144,36.8,54.0,33.7,True
+3,Darus Salam,8,13,142,37.0,54.0,34.4,True
+3,Darus Salam,8,14,143,36.9,57.0,32.4,True
+3,Darus Salam,8,15,145,35.9,59.0,32.5,True
+3,Darus Salam,8,16,146,34.5,62.0,31.1,True
+3,Darus Salam,8,17,145,33.4,63.0,30.0,True
+3,Darus Salam,8,18,144,34.2,59.0,30.5,True
+3,Darus Salam,8,19,146,38.1,57.0,32.7,True
+3,Darus Salam,8,20,146,39.9,55.0,34.3,True
+3,Darus Salam,8,21,144,41.3,56.0,33.2,True
+3,Darus Salam,8,22,144,42.0,56.0,33.8,True
+3,Darus Salam,8,23,145,41.7,51.0,34.5,True
+3,Darus Salam,9,0,127,54.8,34.0,44.1,True
+3,Darus Salam,9,1,129,52.7,45.0,39.5,True
+3,Darus Salam,9,2,125,55.6,42.0,40.8,True
+3,Darus Salam,9,3,126,50.0,40.0,41.4,True
+3,Darus Salam,9,4,128,46.1,53.0,34.2,True
+3,Darus Salam,9,5,124,49.7,44.0,38.6,True
+3,Darus Salam,9,6,127,51.1,43.0,39.6,True
+3,Darus Salam,9,7,124,48.3,38.0,43.9,True
+3,Darus Salam,9,8,129,47.2,43.0,39.6,True
+3,Darus Salam,9,9,129,43.1,47.0,36.4,True
+3,Darus Salam,9,10,127,39.6,59.0,33.4,True
+3,Darus Salam,9,11,124,39.7,51.0,34.7,True
+3,Darus Salam,9,12,126,37.3,56.0,30.7,True
+3,Darus Salam,9,13,122,38.8,49.0,35.9,True
+3,Darus Salam,9,14,123,39.3,51.0,34.5,True
+3,Darus Salam,9,15,123,39.9,55.0,31.9,True
+3,Darus Salam,9,16,127,35.8,58.0,30.6,True
+3,Darus Salam,9,17,127,36.1,62.0,30.2,True
+3,Darus Salam,9,18,127,41.2,54.0,33.7,True
+3,Darus Salam,9,19,127,48.8,43.0,37.6,True
+3,Darus Salam,9,20,129,52.7,40.0,41.8,True
+3,Darus Salam,9,21,127,53.8,39.0,44.7,True
+3,Darus Salam,9,22,126,52.8,37.0,41.5,True
+3,Darus Salam,9,23,127,53.5,38.0,43.4,True
+3,Darus Salam,10,0,157,86.1,17.0,78.3,True
+3,Darus Salam,10,1,156,88.6,18.0,81.9,True
+3,Darus Salam,10,2,157,87.1,13.0,75.0,True
+3,Darus Salam,10,3,154,83.1,13.0,75.4,True
+3,Darus Salam,10,4,155,76.7,19.0,69.5,True
+3,Darus Salam,10,5,157,74.6,21.0,70.2,True
+3,Darus Salam,10,6,155,72.1,21.0,65.1,True
+3,Darus Salam,10,7,157,79.3,18.0,67.2,True
+3,Darus Salam,10,8,159,73.8,22.0,67.1,True
+3,Darus Salam,10,9,154,73.1,23.0,68.7,True
+3,Darus Salam,10,10,153,65.2,23.0,61.0,True
+3,Darus Salam,10,11,155,57.4,25.0,56.1,True
+3,Darus Salam,10,12,157,58.8,25.0,54.2,True
+3,Darus Salam,10,13,153,56.8,27.0,53.7,True
+3,Darus Salam,10,14,150,55.9,26.0,49.7,True
+3,Darus Salam,10,15,149,52.8,29.0,47.6,True
+3,Darus Salam,10,16,150,51.6,30.0,48.5,True
+3,Darus Salam,10,17,150,53.3,29.0,51.8,True
+3,Darus Salam,10,18,147,62.2,24.0,62.0,True
+3,Darus Salam,10,19,153,71.9,21.0,63.8,True
+3,Darus Salam,10,20,155,79.9,15.0,73.1,True
+3,Darus Salam,10,21,156,81.3,14.0,78.0,True
+3,Darus Salam,10,22,159,83.2,14.0,76.9,True
+3,Darus Salam,10,23,155,81.8,18.0,77.5,True
+3,Darus Salam,11,0,128,147.7,5.0,143.3,True
+3,Darus Salam,11,1,131,143.7,5.0,136.0,True
+3,Darus Salam,11,2,128,148.0,3.0,135.3,True
+3,Darus Salam,11,3,130,151.5,5.0,143.6,True
+3,Darus Salam,11,4,133,145.6,5.0,136.7,True
+3,Darus Salam,11,5,135,146.7,5.0,136.2,True
+3,Darus Salam,11,6,132,147.5,5.0,141.3,True
+3,Darus Salam,11,7,130,152.8,4.0,146.1,True
+3,Darus Salam,11,8,131,148.8,2.0,137.5,True
+3,Darus Salam,11,9,133,133.0,4.0,127.0,True
+3,Darus Salam,11,10,135,118.5,5.0,106.1,True
+3,Darus Salam,11,11,129,99.5,9.0,90.6,True
+3,Darus Salam,11,12,129,81.8,8.0,76.4,True
+3,Darus Salam,11,13,131,75.8,10.0,67.3,True
+3,Darus Salam,11,14,131,73.5,7.0,62.7,True
+3,Darus Salam,11,15,130,69.4,12.0,60.2,True
+3,Darus Salam,11,16,132,70.0,11.0,61.0,True
+3,Darus Salam,11,17,134,77.5,5.0,69.5,True
+3,Darus Salam,11,18,133,97.0,3.0,88.8,True
+3,Darus Salam,11,19,132,119.1,3.0,104.2,True
+3,Darus Salam,11,20,128,133.1,3.0,123.7,True
+3,Darus Salam,11,21,126,144.1,3.0,137.9,True
+3,Darus Salam,11,22,128,155.6,4.0,140.8,True
+3,Darus Salam,11,23,126,155.5,4.0,146.7,True
+3,Darus Salam,12,0,141,219.7,1.0,201.6,True
+3,Darus Salam,12,1,141,211.4,1.0,196.9,True
+3,Darus Salam,12,2,143,214.2,1.0,200.6,True
+3,Darus Salam,12,3,149,205.2,1.0,197.2,True
+3,Darus Salam,12,4,148,204.5,0.0,184.1,True
+3,Darus Salam,12,5,147,201.7,0.0,186.4,True
+3,Darus Salam,12,6,146,198.4,0.0,181.6,True
+3,Darus Salam,12,7,145,200.1,0.0,176.8,True
+3,Darus Salam,12,8,143,206.4,0.0,188.3,True
+3,Darus Salam,12,9,145,203.0,1.0,187.6,True
+3,Darus Salam,12,10,145,191.1,1.0,173.8,True
+3,Darus Salam,12,11,148,163.5,0.0,152.4,True
+3,Darus Salam,12,12,147,141.6,0.0,130.2,True
+3,Darus Salam,12,13,146,129.6,1.0,123.4,True
+3,Darus Salam,12,14,144,117.7,0.0,114.4,True
+3,Darus Salam,12,15,142,109.1,0.0,101.2,True
+3,Darus Salam,12,16,146,109.3,3.0,98.1,True
+3,Darus Salam,12,17,146,119.5,2.0,114.0,True
+3,Darus Salam,12,18,148,151.3,2.0,145.7,True
+3,Darus Salam,12,19,145,185.4,0.0,185.9,True
+3,Darus Salam,12,20,143,206.0,0.0,201.2,True
+3,Darus Salam,12,21,144,216.2,1.0,204.6,True
+3,Darus Salam,12,22,141,217.3,1.0,205.8,True
+3,Darus Salam,12,23,139,219.0,1.0,203.4,True
+4,Agargaon,1,0,34,222.7,0.0,188.3,True
+4,Agargaon,1,1,35,222.8,0.0,185.1,True
+4,Agargaon,1,2,30,231.4,0.0,191.1,True
+4,Agargaon,1,3,19,229.2,0.0,184.6,False
+4,Agargaon,1,4,22,265.2,0.0,212.2,True
+4,Agargaon,1,5,22,215.4,0.0,187.9,True
+4,Agargaon,1,6,22,212.4,0.0,174.9,True
+4,Agargaon,1,7,24,195.2,0.0,171.0,True
+4,Agargaon,1,8,31,192.6,0.0,176.4,True
+4,Agargaon,1,9,34,187.4,0.0,183.9,True
+4,Agargaon,1,10,35,174.5,0.0,163.7,True
+4,Agargaon,1,11,36,175.2,0.0,166.2,True
+4,Agargaon,1,12,36,168.4,0.0,159.6,True
+4,Agargaon,1,13,35,158.4,0.0,154.5,True
+4,Agargaon,1,14,33,152.6,0.0,156.3,True
+4,Agargaon,1,15,34,156.4,0.0,146.8,True
+4,Agargaon,1,16,34,154.4,0.0,147.0,True
+4,Agargaon,1,17,35,171.9,0.0,153.0,True
+4,Agargaon,1,18,34,179.7,0.0,166.8,True
+4,Agargaon,1,19,35,196.0,0.0,182.4,True
+4,Agargaon,1,20,36,214.3,0.0,203.2,True
+4,Agargaon,1,21,36,218.2,0.0,206.1,True
+4,Agargaon,1,22,35,215.8,0.0,202.4,True
+4,Agargaon,1,23,36,231.7,0.0,188.6,True
+4,Agargaon,2,0,49,163.3,0.0,141.8,True
+4,Agargaon,2,1,48,164.2,0.0,145.5,True
+4,Agargaon,2,2,48,164.7,0.0,144.9,True
+4,Agargaon,2,3,45,152.6,0.0,139.4,True
+4,Agargaon,2,4,42,152.7,0.0,142.6,True
+4,Agargaon,2,5,40,158.6,0.0,148.3,True
+4,Agargaon,2,6,39,161.7,0.0,147.6,True
+4,Agargaon,2,7,46,176.7,0.0,140.8,True
+4,Agargaon,2,8,47,184.1,0.0,145.3,True
+4,Agargaon,2,9,49,157.5,0.0,128.4,True
+4,Agargaon,2,10,48,127.1,0.0,112.0,True
+4,Agargaon,2,11,46,111.9,0.0,108.0,True
+4,Agargaon,2,12,47,97.4,4.0,90.2,True
+4,Agargaon,2,13,48,90.3,4.0,88.2,True
+4,Agargaon,2,14,48,84.0,4.0,80.2,True
+4,Agargaon,2,15,50,76.1,2.0,72.8,True
+4,Agargaon,2,16,49,72.6,4.0,72.9,True
+4,Agargaon,2,17,49,76.0,2.0,71.5,True
+4,Agargaon,2,18,47,91.5,0.0,89.6,True
+4,Agargaon,2,19,47,125.1,0.0,124.4,True
+4,Agargaon,2,20,48,138.0,0.0,136.7,True
+4,Agargaon,2,21,49,147.0,0.0,140.3,True
+4,Agargaon,2,22,49,146.1,0.0,131.0,True
+4,Agargaon,2,23,48,160.6,0.0,136.6,True
+4,Agargaon,3,0,58,111.6,7.0,102.6,True
+4,Agargaon,3,1,57,117.3,7.0,110.7,True
+4,Agargaon,3,2,58,117.7,10.0,104.6,True
+4,Agargaon,3,3,55,122.7,9.0,104.6,True
+4,Agargaon,3,4,56,117.1,11.0,100.3,True
+4,Agargaon,3,5,57,113.9,5.0,94.8,True
+4,Agargaon,3,6,58,120.7,3.0,98.8,True
+4,Agargaon,3,7,56,133.1,4.0,108.6,True
+4,Agargaon,3,8,57,139.6,7.0,120.3,True
+4,Agargaon,3,9,56,128.5,5.0,96.9,True
+4,Agargaon,3,10,58,101.1,7.0,84.0,True
+4,Agargaon,3,11,57,83.1,5.0,73.0,True
+4,Agargaon,3,12,54,74.8,7.0,70.1,True
+4,Agargaon,3,13,58,69.6,9.0,65.4,True
+4,Agargaon,3,14,56,60.3,7.0,56.6,True
+4,Agargaon,3,15,57,59.2,7.0,58.2,True
+4,Agargaon,3,16,57,59.7,11.0,54.2,True
+4,Agargaon,3,17,58,62.0,9.0,61.0,True
+4,Agargaon,3,18,55,70.3,4.0,67.6,True
+4,Agargaon,3,19,56,87.7,4.0,78.5,True
+4,Agargaon,3,20,57,98.2,9.0,80.1,True
+4,Agargaon,3,21,58,117.8,3.0,88.9,True
+4,Agargaon,3,22,58,111.0,10.0,86.8,True
+4,Agargaon,3,23,58,110.8,5.0,99.8,True
+4,Agargaon,4,0,50,75.7,20.0,58.7,True
+4,Agargaon,4,1,50,76.2,16.0,62.2,True
+4,Agargaon,4,2,49,74.5,18.0,60.3,True
+4,Agargaon,4,3,48,72.9,10.0,56.6,True
+4,Agargaon,4,4,50,74.2,12.0,50.8,True
+4,Agargaon,4,5,48,86.6,13.0,54.8,True
+4,Agargaon,4,6,49,86.6,6.0,59.7,True
+4,Agargaon,4,7,50,84.8,6.0,58.2,True
+4,Agargaon,4,8,50,75.3,6.0,56.6,True
+4,Agargaon,4,9,48,65.2,2.0,53.5,True
+4,Agargaon,4,10,49,62.2,10.0,51.8,True
+4,Agargaon,4,11,48,59.2,8.0,55.3,True
+4,Agargaon,4,12,50,57.9,6.0,54.3,True
+4,Agargaon,4,13,49,56.4,8.0,53.1,True
+4,Agargaon,4,14,50,56.5,10.0,51.6,True
+4,Agargaon,4,15,47,53.2,9.0,48.3,True
+4,Agargaon,4,16,48,52.7,13.0,48.1,True
+4,Agargaon,4,17,46,52.1,13.0,49.5,True
+4,Agargaon,4,18,48,58.2,2.0,58.1,True
+4,Agargaon,4,19,49,62.3,14.0,60.0,True
+4,Agargaon,4,20,48,71.3,10.0,61.4,True
+4,Agargaon,4,21,48,72.6,6.0,61.4,True
+4,Agargaon,4,22,48,73.1,10.0,57.3,True
+4,Agargaon,4,23,48,73.5,17.0,58.1,True
+4,Agargaon,5,0,48,55.9,33.0,46.0,True
+4,Agargaon,5,1,49,58.5,27.0,43.4,True
+4,Agargaon,5,2,50,59.7,24.0,46.8,True
+4,Agargaon,5,3,50,60.6,24.0,45.7,True
+4,Agargaon,5,4,49,62.9,33.0,50.8,True
+4,Agargaon,5,5,49,57.0,35.0,43.6,True
+4,Agargaon,5,6,50,60.2,30.0,46.7,True
+4,Agargaon,5,7,48,65.7,33.0,49.7,True
+4,Agargaon,5,8,49,61.0,33.0,46.1,True
+4,Agargaon,5,9,49,54.5,33.0,45.6,True
+4,Agargaon,5,10,49,54.6,31.0,40.0,True
+4,Agargaon,5,11,49,44.8,41.0,37.1,True
+4,Agargaon,5,12,50,43.3,40.0,39.4,True
+4,Agargaon,5,13,50,44.2,42.0,39.9,True
+4,Agargaon,5,14,49,42.5,43.0,36.6,True
+4,Agargaon,5,15,48,40.7,48.0,36.9,True
+4,Agargaon,5,16,48,40.1,40.0,38.8,True
+4,Agargaon,5,17,49,37.5,39.0,37.9,True
+4,Agargaon,5,18,49,39.2,41.0,39.5,True
+4,Agargaon,5,19,48,43.2,44.0,38.7,True
+4,Agargaon,5,20,49,51.6,35.0,42.4,True
+4,Agargaon,5,21,48,51.5,35.0,42.0,True
+4,Agargaon,5,22,50,51.8,40.0,44.0,True
+4,Agargaon,5,23,50,53.1,46.0,37.7,True
+4,Agargaon,6,0,39,44.8,49.0,36.0,True
+4,Agargaon,6,1,40,45.9,48.0,37.6,True
+4,Agargaon,6,2,40,43.7,55.0,29.2,True
+4,Agargaon,6,3,41,42.0,59.0,32.2,True
+4,Agargaon,6,4,40,42.2,48.0,40.7,True
+4,Agargaon,6,5,38,43.8,47.0,36.2,True
+4,Agargaon,6,6,38,47.6,39.0,39.2,True
+4,Agargaon,6,7,40,43.6,53.0,32.6,True
+4,Agargaon,6,8,40,38.1,60.0,27.2,True
+4,Agargaon,6,9,40,35.7,65.0,27.1,True
+4,Agargaon,6,10,40,34.2,65.0,25.4,True
+4,Agargaon,6,11,40,36.0,63.0,31.7,True
+4,Agargaon,6,12,38,43.4,58.0,27.2,True
+4,Agargaon,6,13,40,42.1,55.0,28.4,True
+4,Agargaon,6,14,41,38.0,54.0,28.1,True
+4,Agargaon,6,15,41,35.9,59.0,30.6,True
+4,Agargaon,6,16,40,37.3,60.0,28.6,True
+4,Agargaon,6,17,40,36.4,57.0,32.2,True
+4,Agargaon,6,18,39,38.4,49.0,38.2,True
+4,Agargaon,6,19,39,38.2,49.0,36.8,True
+4,Agargaon,6,20,40,37.3,55.0,31.6,True
+4,Agargaon,6,21,41,48.3,49.0,36.5,True
+4,Agargaon,6,22,39,36.3,54.0,34.8,True
+4,Agargaon,6,23,39,38.9,59.0,28.4,True
+4,Agargaon,7,0,47,23.9,81.0,18.6,True
+4,Agargaon,7,1,44,20.2,91.0,17.4,True
+4,Agargaon,7,2,45,20.5,91.0,18.1,True
+4,Agargaon,7,3,47,20.8,87.0,15.5,True
+4,Agargaon,7,4,49,21.0,84.0,17.2,True
+4,Agargaon,7,5,49,24.5,80.0,19.7,True
+4,Agargaon,7,6,51,26.0,78.0,21.5,True
+4,Agargaon,7,7,50,30.1,68.0,28.2,True
+4,Agargaon,7,8,47,26.4,79.0,24.2,True
+4,Agargaon,7,9,46,21.8,89.0,19.6,True
+4,Agargaon,7,10,49,20.7,90.0,17.4,True
+4,Agargaon,7,11,48,20.1,92.0,18.3,True
+4,Agargaon,7,12,49,19.4,94.0,18.2,True
+4,Agargaon,7,13,49,19.2,96.0,18.0,True
+4,Agargaon,7,14,48,20.4,98.0,20.2,True
+4,Agargaon,7,15,50,18.9,96.0,16.7,True
+4,Agargaon,7,16,49,18.0,94.0,16.9,True
+4,Agargaon,7,17,50,19.1,94.0,16.4,True
+4,Agargaon,7,18,48,18.5,96.0,18.9,True
+4,Agargaon,7,19,48,15.8,94.0,13.8,True
+4,Agargaon,7,20,49,15.5,96.0,14.2,True
+4,Agargaon,7,21,50,16.8,96.0,15.2,True
+4,Agargaon,7,22,49,18.8,92.0,15.8,True
+4,Agargaon,7,23,49,19.0,92.0,15.0,True
+4,Agargaon,8,0,48,35.1,73.0,25.8,True
+4,Agargaon,8,1,49,35.3,63.0,28.3,True
+4,Agargaon,8,2,44,33.0,66.0,26.2,True
+4,Agargaon,8,3,44,37.6,70.0,26.8,True
+4,Agargaon,8,4,49,37.4,65.0,26.6,True
+4,Agargaon,8,5,46,34.8,67.0,24.7,True
+4,Agargaon,8,6,46,31.8,72.0,25.8,True
+4,Agargaon,8,7,47,31.4,72.0,25.3,True
+4,Agargaon,8,8,50,31.1,82.0,23.0,True
+4,Agargaon,8,9,45,30.7,78.0,26.6,True
+4,Agargaon,8,10,48,28.2,79.0,25.8,True
+4,Agargaon,8,11,49,31.3,73.0,26.5,True
+4,Agargaon,8,12,49,30.7,65.0,26.3,True
+4,Agargaon,8,13,49,29.7,65.0,25.0,True
+4,Agargaon,8,14,48,30.2,71.0,25.1,True
+4,Agargaon,8,15,48,31.5,65.0,29.9,True
+4,Agargaon,8,16,48,28.5,75.0,24.2,True
+4,Agargaon,8,17,50,27.6,74.0,23.7,True
+4,Agargaon,8,18,48,26.9,73.0,23.0,True
+4,Agargaon,8,19,48,30.5,69.0,28.7,True
+4,Agargaon,8,20,49,30.0,69.0,27.6,True
+4,Agargaon,8,21,48,33.1,69.0,26.1,True
+4,Agargaon,8,22,46,32.9,70.0,25.5,True
+4,Agargaon,8,23,48,32.6,69.0,22.7,True
+4,Agargaon,9,0,45,40.4,58.0,29.8,True
+4,Agargaon,9,1,48,34.0,58.0,30.0,True
+4,Agargaon,9,2,44,35.6,52.0,31.9,True
+4,Agargaon,9,3,45,34.1,67.0,31.9,True
+4,Agargaon,9,4,45,39.3,62.0,28.2,True
+4,Agargaon,9,5,45,31.2,73.0,26.6,True
+4,Agargaon,9,6,47,41.3,55.0,31.3,True
+4,Agargaon,9,7,46,37.0,54.0,33.3,True
+4,Agargaon,9,8,47,32.5,57.0,31.1,True
+4,Agargaon,9,9,50,34.4,64.0,28.8,True
+4,Agargaon,9,10,47,29.7,70.0,23.7,True
+4,Agargaon,9,11,49,29.6,82.0,24.3,True
+4,Agargaon,9,12,49,27.8,73.0,21.5,True
+4,Agargaon,9,13,48,31.7,69.0,25.9,True
+4,Agargaon,9,14,46,29.7,67.0,28.0,True
+4,Agargaon,9,15,49,26.5,78.0,23.5,True
+4,Agargaon,9,16,50,26.8,80.0,24.2,True
+4,Agargaon,9,17,45,28.4,73.0,26.6,True
+4,Agargaon,9,18,48,32.4,65.0,26.7,True
+4,Agargaon,9,19,48,34.5,60.0,31.8,True
+4,Agargaon,9,20,47,36.7,51.0,33.5,True
+4,Agargaon,9,21,48,37.8,48.0,38.5,True
+4,Agargaon,9,22,46,41.0,52.0,34.2,True
+4,Agargaon,9,23,46,39.4,50.0,35.4,True
+4,Agargaon,10,0,47,69.4,23.0,65.0,True
+4,Agargaon,10,1,45,69.7,24.0,64.8,True
+4,Agargaon,10,2,46,76.1,26.0,71.3,True
+4,Agargaon,10,3,43,78.0,33.0,73.9,True
+4,Agargaon,10,4,42,75.5,24.0,69.0,True
+4,Agargaon,10,5,45,71.4,27.0,62.7,True
+4,Agargaon,10,6,46,75.2,28.0,58.2,True
+4,Agargaon,10,7,45,69.9,20.0,59.6,True
+4,Agargaon,10,8,47,75.1,23.0,58.9,True
+4,Agargaon,10,9,48,71.7,23.0,61.0,True
+4,Agargaon,10,10,47,58.4,19.0,55.3,True
+4,Agargaon,10,11,47,53.1,28.0,50.6,True
+4,Agargaon,10,12,46,51.5,28.0,49.9,True
+4,Agargaon,10,13,45,51.4,20.0,48.5,True
+4,Agargaon,10,14,47,48.7,30.0,46.0,True
+4,Agargaon,10,15,47,48.8,30.0,45.4,True
+4,Agargaon,10,16,46,48.5,26.0,47.7,True
+4,Agargaon,10,17,43,50.2,26.0,52.5,True
+4,Agargaon,10,18,46,58.6,22.0,57.1,True
+4,Agargaon,10,19,48,59.9,27.0,61.5,True
+4,Agargaon,10,20,46,69.3,24.0,69.9,True
+4,Agargaon,10,21,46,72.5,22.0,70.4,True
+4,Agargaon,10,22,46,73.0,24.0,74.1,True
+4,Agargaon,10,23,44,75.9,16.0,77.2,True
+4,Agargaon,11,0,36,101.3,6.0,93.8,True
+4,Agargaon,11,1,36,100.5,6.0,92.5,True
+4,Agargaon,11,2,36,90.3,8.0,84.6,True
+4,Agargaon,11,3,35,90.3,9.0,71.9,True
+4,Agargaon,11,4,32,89.7,3.0,73.5,True
+4,Agargaon,11,5,32,88.2,6.0,76.9,True
+4,Agargaon,11,6,33,90.1,3.0,77.6,True
+4,Agargaon,11,7,36,100.7,3.0,79.3,True
+4,Agargaon,11,8,37,100.7,5.0,77.8,True
+4,Agargaon,11,9,37,80.8,16.0,66.0,True
+4,Agargaon,11,10,35,56.8,29.0,53.2,True
+4,Agargaon,11,11,37,53.2,35.0,52.4,True
+4,Agargaon,11,12,37,49.2,38.0,50.5,True
+4,Agargaon,11,13,37,48.0,38.0,45.9,True
+4,Agargaon,11,14,35,47.6,31.0,44.0,True
+4,Agargaon,11,15,35,43.6,46.0,36.6,True
+4,Agargaon,11,16,34,47.6,35.0,39.0,True
+4,Agargaon,11,17,36,50.9,28.0,47.2,True
+4,Agargaon,11,18,36,75.4,11.0,62.0,True
+4,Agargaon,11,19,36,88.8,6.0,73.1,True
+4,Agargaon,11,20,35,91.7,6.0,88.2,True
+4,Agargaon,11,21,34,98.6,6.0,100.0,True
+4,Agargaon,11,22,33,103.9,3.0,98.5,True
+4,Agargaon,11,23,33,97.8,3.0,102.4,True
+4,Agargaon,12,0,20,149.0,0.0,153.8,True
+4,Agargaon,12,1,21,147.7,0.0,147.3,True
+4,Agargaon,12,2,19,147.4,0.0,159.8,False
+4,Agargaon,12,3,14,140.3,0.0,152.5,False
+4,Agargaon,12,4,12,134.0,8.0,146.2,False
+4,Agargaon,12,5,11,125.2,9.0,140.0,False
+4,Agargaon,12,6,11,128.1,0.0,131.6,False
+4,Agargaon,12,7,12,144.3,0.0,147.0,False
+4,Agargaon,12,8,20,144.1,0.0,146.7,True
+4,Agargaon,12,9,20,140.4,0.0,149.0,True
+4,Agargaon,12,10,21,123.0,5.0,119.5,True
+4,Agargaon,12,11,21,108.2,5.0,103.2,True
+4,Agargaon,12,12,21,85.4,5.0,80.4,True
+4,Agargaon,12,13,21,72.4,5.0,69.6,True
+4,Agargaon,12,14,21,70.6,0.0,64.3,True
+4,Agargaon,12,15,21,71.6,5.0,63.5,True
+4,Agargaon,12,16,21,70.8,14.0,64.0,True
+4,Agargaon,12,17,21,83.1,5.0,78.0,True
+4,Agargaon,12,18,21,109.3,0.0,108.6,True
+4,Agargaon,12,19,21,145.6,0.0,141.2,True
+4,Agargaon,12,20,21,144.9,5.0,139.5,True
+4,Agargaon,12,21,21,151.4,5.0,156.0,True
+4,Agargaon,12,22,20,149.6,5.0,160.1,True
+4,Agargaon,12,23,20,152.3,5.0,167.2,True
+5,Savar (AERE),1,0,86,200.6,0.0,194.4,True
+5,Savar (AERE),1,1,84,197.2,1.0,188.6,True
+5,Savar (AERE),1,2,89,201.6,0.0,201.8,True
+5,Savar (AERE),1,3,89,200.8,0.0,193.3,True
+5,Savar (AERE),1,4,88,191.0,2.0,182.9,True
+5,Savar (AERE),1,5,90,184.0,2.0,174.4,True
+5,Savar (AERE),1,6,90,177.8,2.0,171.2,True
+5,Savar (AERE),1,7,92,170.6,2.0,166.3,True
+5,Savar (AERE),1,8,88,191.1,2.0,168.9,True
+5,Savar (AERE),1,9,82,172.4,2.0,166.4,True
+5,Savar (AERE),1,10,88,180.0,2.0,175.4,True
+5,Savar (AERE),1,11,89,169.5,3.0,177.8,True
+5,Savar (AERE),1,12,91,162.1,5.0,163.8,True
+5,Savar (AERE),1,13,89,154.6,4.0,155.6,True
+5,Savar (AERE),1,14,92,145.1,4.0,146.7,True
+5,Savar (AERE),1,15,93,141.4,5.0,147.4,True
+5,Savar (AERE),1,16,93,143.1,5.0,149.6,True
+5,Savar (AERE),1,17,93,145.5,2.0,146.1,True
+5,Savar (AERE),1,18,93,154.2,3.0,155.8,True
+5,Savar (AERE),1,19,93,168.5,2.0,174.1,True
+5,Savar (AERE),1,20,92,186.5,1.0,185.1,True
+5,Savar (AERE),1,21,93,199.6,1.0,199.0,True
+5,Savar (AERE),1,22,93,203.9,1.0,199.2,True
+5,Savar (AERE),1,23,91,206.3,2.0,203.2,True
+5,Savar (AERE),2,0,69,160.4,7.0,171.0,True
+5,Savar (AERE),2,1,67,169.7,10.0,165.7,True
+5,Savar (AERE),2,2,68,164.0,7.0,167.7,True
+5,Savar (AERE),2,3,68,163.3,7.0,171.2,True
+5,Savar (AERE),2,4,69,165.4,7.0,167.1,True
+5,Savar (AERE),2,5,66,165.0,8.0,175.0,True
+5,Savar (AERE),2,6,67,171.5,4.0,172.9,True
+5,Savar (AERE),2,7,69,163.4,7.0,167.6,True
+5,Savar (AERE),2,8,71,166.3,8.0,173.7,True
+5,Savar (AERE),2,9,68,169.3,10.0,173.4,True
+5,Savar (AERE),2,10,69,145.1,9.0,149.4,True
+5,Savar (AERE),2,11,69,128.4,12.0,134.4,True
+5,Savar (AERE),2,12,69,121.5,10.0,126.4,True
+5,Savar (AERE),2,13,71,106.8,13.0,113.0,True
+5,Savar (AERE),2,14,69,100.0,12.0,103.9,True
+5,Savar (AERE),2,15,66,101.1,6.0,104.8,True
+5,Savar (AERE),2,16,72,95.3,14.0,99.1,True
+5,Savar (AERE),2,17,69,93.3,10.0,95.4,True
+5,Savar (AERE),2,18,67,101.0,6.0,103.0,True
+5,Savar (AERE),2,19,71,106.7,14.0,114.2,True
+5,Savar (AERE),2,20,69,120.6,12.0,127.4,True
+5,Savar (AERE),2,21,69,133.4,12.0,141.2,True
+5,Savar (AERE),2,22,68,139.5,12.0,147.4,True
+5,Savar (AERE),2,23,68,143.9,10.0,156.0,True
+5,Savar (AERE),3,0,97,133.1,10.0,140.4,True
+5,Savar (AERE),3,1,96,137.1,10.0,137.8,True
+5,Savar (AERE),3,2,95,141.2,9.0,134.4,True
+5,Savar (AERE),3,3,98,143.7,6.0,126.4,True
+5,Savar (AERE),3,4,98,142.2,7.0,122.6,True
+5,Savar (AERE),3,5,98,142.6,10.0,117.2,True
+5,Savar (AERE),3,6,98,141.0,10.0,125.8,True
+5,Savar (AERE),3,7,98,146.8,9.0,130.8,True
+5,Savar (AERE),3,8,98,147.6,7.0,139.0,True
+5,Savar (AERE),3,9,96,139.6,6.0,126.5,True
+5,Savar (AERE),3,10,96,123.0,5.0,114.8,True
+5,Savar (AERE),3,11,97,112.1,6.0,108.1,True
+5,Savar (AERE),3,12,94,102.2,5.0,99.9,True
+5,Savar (AERE),3,13,93,95.1,4.0,94.2,True
+5,Savar (AERE),3,14,95,89.3,7.0,85.8,True
+5,Savar (AERE),3,15,96,84.4,11.0,80.4,True
+5,Savar (AERE),3,16,97,82.5,10.0,83.1,True
+5,Savar (AERE),3,17,96,81.2,10.0,81.0,True
+5,Savar (AERE),3,18,97,83.0,8.0,82.3,True
+5,Savar (AERE),3,19,96,88.4,11.0,90.9,True
+5,Savar (AERE),3,20,95,101.0,9.0,101.0,True
+5,Savar (AERE),3,21,94,112.5,6.0,120.9,True
+5,Savar (AERE),3,22,94,118.7,9.0,127.4,True
+5,Savar (AERE),3,23,95,124.3,9.0,137.3,True
+5,Savar (AERE),4,0,132,85.2,11.0,68.8,True
+5,Savar (AERE),4,1,133,82.0,13.0,64.2,True
+5,Savar (AERE),4,2,132,79.1,15.0,65.2,True
+5,Savar (AERE),4,3,134,77.6,14.0,63.2,True
+5,Savar (AERE),4,4,134,76.3,14.0,60.0,True
+5,Savar (AERE),4,5,133,77.4,11.0,65.6,True
+5,Savar (AERE),4,6,132,78.7,11.0,63.8,True
+5,Savar (AERE),4,7,132,78.7,14.0,62.6,True
+5,Savar (AERE),4,8,131,79.4,15.0,64.3,True
+5,Savar (AERE),4,9,131,77.1,17.0,64.2,True
+5,Savar (AERE),4,10,132,74.1,14.0,64.6,True
+5,Savar (AERE),4,11,131,71.5,13.0,66.6,True
+5,Savar (AERE),4,12,132,70.4,13.0,66.4,True
+5,Savar (AERE),4,13,134,69.5,10.0,65.2,True
+5,Savar (AERE),4,14,131,68.7,9.0,64.6,True
+5,Savar (AERE),4,15,128,67.4,10.0,61.6,True
+5,Savar (AERE),4,16,131,66.3,10.0,61.7,True
+5,Savar (AERE),4,17,130,65.3,9.0,63.4,True
+5,Savar (AERE),4,18,130,66.4,8.0,64.0,True
+5,Savar (AERE),4,19,131,71.6,7.0,67.6,True
+5,Savar (AERE),4,20,129,78.3,6.0,72.4,True
+5,Savar (AERE),4,21,129,83.3,5.0,77.2,True
+5,Savar (AERE),4,22,129,86.7,6.0,76.3,True
+5,Savar (AERE),4,23,131,86.3,8.0,72.8,True
+5,Savar (AERE),5,0,111,70.0,14.0,65.1,True
+5,Savar (AERE),5,1,112,70.1,14.0,63.8,True
+5,Savar (AERE),5,2,112,68.4,18.0,63.8,True
+5,Savar (AERE),5,3,110,66.9,16.0,62.4,True
+5,Savar (AERE),5,4,111,68.2,14.0,61.2,True
+5,Savar (AERE),5,5,112,67.4,21.0,58.4,True
+5,Savar (AERE),5,6,112,68.1,20.0,58.9,True
+5,Savar (AERE),5,7,111,69.7,17.0,63.4,True
+5,Savar (AERE),5,8,110,70.3,19.0,69.0,True
+5,Savar (AERE),5,9,110,67.2,20.0,65.4,True
+5,Savar (AERE),5,10,111,64.3,18.0,63.7,True
+5,Savar (AERE),5,11,110,60.4,23.0,58.1,True
+5,Savar (AERE),5,12,110,57.4,21.0,55.8,True
+5,Savar (AERE),5,13,113,57.9,19.0,55.2,True
+5,Savar (AERE),5,14,113,55.4,21.0,53.1,True
+5,Savar (AERE),5,15,113,55.6,21.0,52.1,True
+5,Savar (AERE),5,16,112,56.7,19.0,52.0,True
+5,Savar (AERE),5,17,111,55.8,18.0,51.8,True
+5,Savar (AERE),5,18,110,56.4,23.0,54.6,True
+5,Savar (AERE),5,19,112,59.9,17.0,59.0,True
+5,Savar (AERE),5,20,112,62.3,22.0,61.0,True
+5,Savar (AERE),5,21,113,64.8,18.0,65.2,True
+5,Savar (AERE),5,22,113,69.2,18.0,63.0,True
+5,Savar (AERE),5,23,112,70.9,13.0,63.3,True
+5,Savar (AERE),6,0,87,50.7,30.0,42.3,True
+5,Savar (AERE),6,1,87,52.6,30.0,44.3,True
+5,Savar (AERE),6,2,87,53.1,34.0,43.7,True
+5,Savar (AERE),6,3,84,52.8,36.0,43.9,True
+5,Savar (AERE),6,4,85,51.4,38.0,40.2,True
+5,Savar (AERE),6,5,88,51.1,39.0,41.3,True
+5,Savar (AERE),6,6,87,51.4,32.0,42.9,True
+5,Savar (AERE),6,7,86,52.0,37.0,43.4,True
+5,Savar (AERE),6,8,86,51.0,36.0,41.6,True
+5,Savar (AERE),6,9,84,48.1,38.0,40.2,True
+5,Savar (AERE),6,10,84,46.5,43.0,39.4,True
+5,Savar (AERE),6,11,84,45.4,44.0,36.8,True
+5,Savar (AERE),6,12,83,44.7,39.0,38.2,True
+5,Savar (AERE),6,13,83,44.3,40.0,39.3,True
+5,Savar (AERE),6,14,84,44.6,38.0,40.2,True
+5,Savar (AERE),6,15,87,45.1,39.0,39.1,True
+5,Savar (AERE),6,16,84,43.8,44.0,37.6,True
+5,Savar (AERE),6,17,84,42.2,44.0,40.0,True
+5,Savar (AERE),6,18,84,41.6,45.0,37.6,True
+5,Savar (AERE),6,19,86,41.5,48.0,37.0,True
+5,Savar (AERE),6,20,86,42.8,41.0,37.6,True
+5,Savar (AERE),6,21,88,44.3,40.0,37.4,True
+5,Savar (AERE),6,22,88,45.6,47.0,36.7,True
+5,Savar (AERE),6,23,87,47.2,39.0,41.5,True
+5,Savar (AERE),7,0,75,31.5,71.0,28.5,True
+5,Savar (AERE),7,1,76,31.9,71.0,29.2,True
+5,Savar (AERE),7,2,76,32.5,63.0,29.1,True
+5,Savar (AERE),7,3,76,32.7,71.0,29.3,True
+5,Savar (AERE),7,4,77,32.1,77.0,27.4,True
+5,Savar (AERE),7,5,77,33.1,68.0,27.1,True
+5,Savar (AERE),7,6,75,35.7,63.0,30.2,True
+5,Savar (AERE),7,7,75,37.7,67.0,30.6,True
+5,Savar (AERE),7,8,77,36.7,64.0,30.8,True
+5,Savar (AERE),7,9,76,33.6,68.0,29.0,True
+5,Savar (AERE),7,10,76,32.0,72.0,28.8,True
+5,Savar (AERE),7,11,75,31.2,69.0,29.6,True
+5,Savar (AERE),7,12,76,29.5,78.0,28.3,True
+5,Savar (AERE),7,13,76,29.4,79.0,28.2,True
+5,Savar (AERE),7,14,75,29.9,73.0,28.2,True
+5,Savar (AERE),7,15,75,30.1,76.0,28.6,True
+5,Savar (AERE),7,16,77,29.2,71.0,27.6,True
+5,Savar (AERE),7,17,76,28.7,74.0,28.4,True
+5,Savar (AERE),7,18,77,28.7,77.0,28.7,True
+5,Savar (AERE),7,19,77,30.0,73.0,26.1,True
+5,Savar (AERE),7,20,77,30.7,71.0,27.8,True
+5,Savar (AERE),7,21,77,31.5,74.0,28.1,True
+5,Savar (AERE),7,22,77,30.9,70.0,28.0,True
+5,Savar (AERE),7,23,76,30.7,70.0,28.0,True
+5,Savar (AERE),8,0,92,49.5,40.0,42.4,True
+5,Savar (AERE),8,1,90,52.8,40.0,42.6,True
+5,Savar (AERE),8,2,91,53.0,38.0,42.4,True
+5,Savar (AERE),8,3,91,52.9,36.0,44.7,True
+5,Savar (AERE),8,4,92,54.1,37.0,44.4,True
+5,Savar (AERE),8,5,91,56.2,35.0,42.2,True
+5,Savar (AERE),8,6,92,53.9,35.0,42.7,True
+5,Savar (AERE),8,7,91,50.8,40.0,43.1,True
+5,Savar (AERE),8,8,91,50.0,40.0,43.4,True
+5,Savar (AERE),8,9,90,47.9,37.0,42.1,True
+5,Savar (AERE),8,10,91,45.9,42.0,41.6,True
+5,Savar (AERE),8,11,87,44.3,43.0,38.5,True
+5,Savar (AERE),8,12,90,45.2,36.0,39.6,True
+5,Savar (AERE),8,13,90,45.4,43.0,40.8,True
+5,Savar (AERE),8,14,89,44.6,46.0,38.7,True
+5,Savar (AERE),8,15,88,44.2,49.0,39.1,True
+5,Savar (AERE),8,16,91,42.5,52.0,35.2,True
+5,Savar (AERE),8,17,91,41.1,49.0,35.5,True
+5,Savar (AERE),8,18,92,40.3,52.0,33.7,True
+5,Savar (AERE),8,19,91,42.4,46.0,37.3,True
+5,Savar (AERE),8,20,91,43.2,43.0,38.2,True
+5,Savar (AERE),8,21,92,45.6,42.0,38.8,True
+5,Savar (AERE),8,22,93,47.0,41.0,39.9,True
+5,Savar (AERE),8,23,92,47.5,43.0,39.4,True
+5,Savar (AERE),9,0,89,52.7,25.0,43.9,True
+5,Savar (AERE),9,1,86,52.2,31.0,44.6,True
+5,Savar (AERE),9,2,88,51.3,38.0,43.4,True
+5,Savar (AERE),9,3,89,51.3,36.0,42.4,True
+5,Savar (AERE),9,4,90,53.3,38.0,41.8,True
+5,Savar (AERE),9,5,85,55.3,33.0,42.8,True
+5,Savar (AERE),9,6,85,56.9,40.0,42.7,True
+5,Savar (AERE),9,7,89,61.5,39.0,44.7,True
+5,Savar (AERE),9,8,88,56.0,38.0,43.8,True
+5,Savar (AERE),9,9,87,47.4,39.0,42.9,True
+5,Savar (AERE),9,10,87,45.3,41.0,40.8,True
+5,Savar (AERE),9,11,84,42.2,44.0,39.2,True
+5,Savar (AERE),9,12,86,42.5,40.0,38.6,True
+5,Savar (AERE),9,13,89,40.0,46.0,36.9,True
+5,Savar (AERE),9,14,83,38.7,49.0,35.7,True
+5,Savar (AERE),9,15,83,40.0,51.0,35.1,True
+5,Savar (AERE),9,16,89,38.7,54.0,34.2,True
+5,Savar (AERE),9,17,89,37.4,55.0,32.4,True
+5,Savar (AERE),9,18,91,38.8,55.0,34.5,True
+5,Savar (AERE),9,19,91,41.1,43.0,37.7,True
+5,Savar (AERE),9,20,86,43.2,41.0,40.0,True
+5,Savar (AERE),9,21,88,47.4,35.0,42.0,True
+5,Savar (AERE),9,22,89,49.9,36.0,45.4,True
+5,Savar (AERE),9,23,89,50.8,27.0,44.5,True
+5,Savar (AERE),10,0,73,84.1,15.0,88.0,True
+5,Savar (AERE),10,1,75,87.1,12.0,85.5,True
+5,Savar (AERE),10,2,75,88.3,12.0,83.8,True
+5,Savar (AERE),10,3,76,88.1,12.0,82.0,True
+5,Savar (AERE),10,4,75,89.7,15.0,85.3,True
+5,Savar (AERE),10,5,75,89.3,17.0,84.3,True
+5,Savar (AERE),10,6,77,85.0,16.0,74.7,True
+5,Savar (AERE),10,7,76,86.1,14.0,82.6,True
+5,Savar (AERE),10,8,76,84.0,13.0,80.8,True
+5,Savar (AERE),10,9,75,80.8,12.0,78.2,True
+5,Savar (AERE),10,10,76,80.3,14.0,80.8,True
+5,Savar (AERE),10,11,76,70.7,20.0,74.2,True
+5,Savar (AERE),10,12,75,67.4,20.0,69.4,True
+5,Savar (AERE),10,13,77,64.7,22.0,64.9,True
+5,Savar (AERE),10,14,75,62.1,24.0,61.6,True
+5,Savar (AERE),10,15,75,62.2,17.0,65.6,True
+5,Savar (AERE),10,16,74,60.7,18.0,60.3,True
+5,Savar (AERE),10,17,73,62.1,15.0,60.4,True
+5,Savar (AERE),10,18,72,66.2,13.0,64.6,True
+5,Savar (AERE),10,19,73,72.3,14.0,71.9,True
+5,Savar (AERE),10,20,75,76.8,12.0,76.3,True
+5,Savar (AERE),10,21,75,80.5,13.0,81.5,True
+5,Savar (AERE),10,22,74,84.7,12.0,88.8,True
+5,Savar (AERE),10,23,73,87.7,11.0,92.0,True
+5,Savar (AERE),11,0,92,145.8,0.0,139.1,True
+5,Savar (AERE),11,1,93,148.3,1.0,138.8,True
+5,Savar (AERE),11,2,92,148.7,1.0,139.6,True
+5,Savar (AERE),11,3,91,146.1,2.0,137.7,True
+5,Savar (AERE),11,4,93,144.2,2.0,137.2,True
+5,Savar (AERE),11,5,93,142.8,3.0,136.2,True
+5,Savar (AERE),11,6,93,140.1,3.0,139.6,True
+5,Savar (AERE),11,7,92,151.4,3.0,142.4,True
+5,Savar (AERE),11,8,90,148.5,3.0,140.2,True
+5,Savar (AERE),11,9,91,140.9,2.0,131.5,True
+5,Savar (AERE),11,10,87,132.3,2.0,121.3,True
+5,Savar (AERE),11,11,88,113.9,2.0,99.4,True
+5,Savar (AERE),11,12,84,98.9,4.0,91.3,True
+5,Savar (AERE),11,13,87,89.2,7.0,82.6,True
+5,Savar (AERE),11,14,89,82.2,6.0,76.3,True
+5,Savar (AERE),11,15,90,76.2,7.0,69.0,True
+5,Savar (AERE),11,16,90,74.6,6.0,70.0,True
+5,Savar (AERE),11,17,91,76.0,4.0,68.9,True
+5,Savar (AERE),11,18,93,86.0,3.0,80.5,True
+5,Savar (AERE),11,19,93,103.3,1.0,101.8,True
+5,Savar (AERE),11,20,92,120.4,0.0,111.2,True
+5,Savar (AERE),11,21,93,128.5,1.0,124.2,True
+5,Savar (AERE),11,22,93,139.5,1.0,140.8,True
+5,Savar (AERE),11,23,93,143.2,1.0,141.8,True
+5,Savar (AERE),12,0,97,207.3,1.0,202.4,True
+5,Savar (AERE),12,1,96,208.2,1.0,203.2,True
+5,Savar (AERE),12,2,96,207.7,1.0,203.0,True
+5,Savar (AERE),12,3,97,202.8,1.0,194.9,True
+5,Savar (AERE),12,4,98,195.8,1.0,188.0,True
+5,Savar (AERE),12,5,95,197.2,0.0,193.1,True
+5,Savar (AERE),12,6,96,188.0,1.0,182.4,True
+5,Savar (AERE),12,7,94,187.9,1.0,188.8,True
+5,Savar (AERE),12,8,94,196.0,1.0,195.9,True
+5,Savar (AERE),12,9,97,196.2,1.0,197.4,True
+5,Savar (AERE),12,10,95,188.4,1.0,186.9,True
+5,Savar (AERE),12,11,96,173.9,1.0,171.5,True
+5,Savar (AERE),12,12,91,156.7,1.0,151.2,True
+5,Savar (AERE),12,13,94,138.1,1.0,140.6,True
+5,Savar (AERE),12,14,95,127.5,1.0,119.8,True
+5,Savar (AERE),12,15,97,122.5,1.0,114.0,True
+5,Savar (AERE),12,16,97,119.3,2.0,114.6,True
+5,Savar (AERE),12,17,96,126.3,1.0,120.8,True
+5,Savar (AERE),12,18,95,140.0,0.0,132.0,True
+5,Savar (AERE),12,19,94,159.4,0.0,152.4,True
+5,Savar (AERE),12,20,96,177.4,0.0,174.2,True
+5,Savar (AERE),12,21,98,190.5,0.0,186.1,True
+5,Savar (AERE),12,22,98,198.3,0.0,200.8,True
+5,Savar (AERE),12,23,97,207.6,0.0,205.7,True
+6,Gazipur,1,0,138,234.7,0.0,207.3,True
+6,Gazipur,1,1,143,216.6,0.0,194.6,True
+6,Gazipur,1,2,144,200.8,0.0,185.3,True
+6,Gazipur,1,3,143,187.4,0.0,176.8,True
+6,Gazipur,1,4,144,180.6,0.0,165.3,True
+6,Gazipur,1,5,145,173.1,0.0,165.9,True
+6,Gazipur,1,6,143,168.0,0.0,164.0,True
+6,Gazipur,1,7,140,172.4,0.0,161.1,True
+6,Gazipur,1,8,139,179.4,0.0,169.9,True
+6,Gazipur,1,9,132,176.4,0.0,173.6,True
+6,Gazipur,1,10,126,164.5,0.0,158.0,True
+6,Gazipur,1,11,121,146.4,0.0,143.1,True
+6,Gazipur,1,12,124,136.4,0.0,136.1,True
+6,Gazipur,1,13,129,127.1,0.0,124.0,True
+6,Gazipur,1,14,128,122.7,1.0,122.9,True
+6,Gazipur,1,15,131,117.9,0.0,110.7,True
+6,Gazipur,1,16,127,119.1,0.0,116.2,True
+6,Gazipur,1,17,128,128.4,0.0,120.5,True
+6,Gazipur,1,18,133,178.1,0.0,170.5,True
+6,Gazipur,1,19,138,273.7,0.0,258.4,True
+6,Gazipur,1,20,136,289.7,0.0,264.1,True
+6,Gazipur,1,21,133,289.8,0.0,258.1,True
+6,Gazipur,1,22,134,263.6,0.0,231.9,True
+6,Gazipur,1,23,133,250.0,0.0,222.3,True
+6,Gazipur,2,0,115,206.1,0.0,189.0,True
+6,Gazipur,2,1,116,198.0,0.0,185.8,True
+6,Gazipur,2,2,116,187.2,0.0,175.4,True
+6,Gazipur,2,3,116,170.5,0.0,162.2,True
+6,Gazipur,2,4,115,159.3,1.0,156.1,True
+6,Gazipur,2,5,113,154.1,1.0,157.3,True
+6,Gazipur,2,6,112,156.0,1.0,158.3,True
+6,Gazipur,2,7,109,169.8,1.0,172.8,True
+6,Gazipur,2,8,108,177.1,1.0,175.1,True
+6,Gazipur,2,9,105,164.3,0.0,163.2,True
+6,Gazipur,2,10,105,145.1,1.0,138.8,True
+6,Gazipur,2,11,104,136.2,2.0,113.8,True
+6,Gazipur,2,12,104,104.1,1.0,99.6,True
+6,Gazipur,2,13,101,112.9,2.0,95.4,True
+6,Gazipur,2,14,104,95.5,3.0,85.8,True
+6,Gazipur,2,15,108,81.8,5.0,76.4,True
+6,Gazipur,2,16,107,87.2,3.0,72.2,True
+6,Gazipur,2,17,106,98.8,2.0,81.0,True
+6,Gazipur,2,18,106,117.6,0.0,109.7,True
+6,Gazipur,2,19,109,214.4,0.0,199.5,True
+6,Gazipur,2,20,111,238.6,0.0,230.5,True
+6,Gazipur,2,21,114,239.6,0.0,233.9,True
+6,Gazipur,2,22,113,230.0,0.0,206.8,True
+6,Gazipur,2,23,95,213.8,0.0,192.0,True
+6,Gazipur,3,0,118,157.6,1.0,156.4,True
+6,Gazipur,3,1,116,159.0,0.0,157.6,True
+6,Gazipur,3,2,116,158.8,0.0,151.6,True
+6,Gazipur,3,3,118,144.4,2.0,139.4,True
+6,Gazipur,3,4,119,137.9,3.0,132.5,True
+6,Gazipur,3,5,122,131.2,3.0,127.7,True
+6,Gazipur,3,6,119,131.6,2.0,123.5,True
+6,Gazipur,3,7,116,135.7,2.0,121.2,True
+6,Gazipur,3,8,115,141.3,2.0,122.0,True
+6,Gazipur,3,9,113,131.0,2.0,112.3,True
+6,Gazipur,3,10,111,111.3,3.0,93.3,True
+6,Gazipur,3,11,112,97.3,4.0,82.5,True
+6,Gazipur,3,12,111,86.3,3.0,79.0,True
+6,Gazipur,3,13,109,87.5,2.0,77.6,True
+6,Gazipur,3,14,113,92.8,4.0,74.5,True
+6,Gazipur,3,15,112,83.4,5.0,72.0,True
+6,Gazipur,3,16,109,95.6,3.0,74.0,True
+6,Gazipur,3,17,115,102.3,2.0,73.4,True
+6,Gazipur,3,18,115,99.8,0.0,85.9,True
+6,Gazipur,3,19,116,128.9,0.0,124.8,True
+6,Gazipur,3,20,115,176.6,1.0,151.0,True
+6,Gazipur,3,21,116,167.8,1.0,151.8,True
+6,Gazipur,3,22,116,159.7,1.0,149.2,True
+6,Gazipur,3,23,101,164.5,1.0,146.0,True
+6,Gazipur,4,0,91,92.0,11.0,76.5,True
+6,Gazipur,4,1,100,92.6,19.0,68.4,True
+6,Gazipur,4,2,101,83.6,17.0,67.8,True
+6,Gazipur,4,3,101,80.4,17.0,61.0,True
+6,Gazipur,4,4,103,78.6,17.0,59.8,True
+6,Gazipur,4,5,102,79.3,17.0,61.0,True
+6,Gazipur,4,6,99,84.0,11.0,71.1,True
+6,Gazipur,4,7,99,92.4,14.0,72.6,True
+6,Gazipur,4,8,97,87.7,13.0,73.5,True
+6,Gazipur,4,9,95,79.5,19.0,61.9,True
+6,Gazipur,4,10,96,71.3,15.0,64.0,True
+6,Gazipur,4,11,95,61.6,16.0,58.2,True
+6,Gazipur,4,12,94,58.6,14.0,60.8,True
+6,Gazipur,4,13,96,57.4,13.0,56.8,True
+6,Gazipur,4,14,94,61.0,15.0,52.4,True
+6,Gazipur,4,15,98,62.1,11.0,51.4,True
+6,Gazipur,4,16,99,69.4,15.0,51.6,True
+6,Gazipur,4,17,93,55.3,8.0,54.0,True
+6,Gazipur,4,18,94,62.4,4.0,61.0,True
+6,Gazipur,4,19,92,76.6,7.0,69.0,True
+6,Gazipur,4,20,92,95.7,5.0,82.5,True
+6,Gazipur,4,21,96,105.9,9.0,89.6,True
+6,Gazipur,4,22,91,96.4,11.0,89.3,True
+6,Gazipur,4,23,82,93.0,6.0,75.7,True
+6,Gazipur,5,0,102,82.3,22.0,55.6,True
+6,Gazipur,5,1,106,91.4,25.0,53.7,True
+6,Gazipur,5,2,109,67.6,28.0,51.0,True
+6,Gazipur,5,3,110,57.9,24.0,50.3,True
+6,Gazipur,5,4,109,54.3,26.0,49.8,True
+6,Gazipur,5,5,109,55.3,28.0,51.0,True
+6,Gazipur,5,6,109,60.2,21.0,52.6,True
+6,Gazipur,5,7,105,64.9,23.0,55.3,True
+6,Gazipur,5,8,99,63.5,20.0,54.6,True
+6,Gazipur,5,9,100,56.0,26.0,49.5,True
+6,Gazipur,5,10,99,59.9,28.0,47.6,True
+6,Gazipur,5,11,101,63.3,34.0,43.5,True
+6,Gazipur,5,12,103,53.5,35.0,42.6,True
+6,Gazipur,5,13,101,45.0,31.0,44.0,True
+6,Gazipur,5,14,100,51.0,30.0,43.0,True
+6,Gazipur,5,15,103,67.8,34.0,41.5,True
+6,Gazipur,5,16,104,64.1,33.0,41.2,True
+6,Gazipur,5,17,99,42.8,32.0,41.0,True
+6,Gazipur,5,18,102,80.2,28.0,47.1,True
+6,Gazipur,5,19,96,61.7,21.0,50.5,True
+6,Gazipur,5,20,98,69.9,17.0,54.8,True
+6,Gazipur,5,21,97,75.4,20.0,55.6,True
+6,Gazipur,5,22,97,73.2,25.0,58.8,True
+6,Gazipur,5,23,94,82.3,20.0,54.3,True
+6,Gazipur,6,0,82,46.4,35.0,42.8,True
+6,Gazipur,6,1,85,81.9,40.0,41.2,True
+6,Gazipur,6,2,90,53.7,40.0,41.6,True
+6,Gazipur,6,3,91,45.5,35.0,42.9,True
+6,Gazipur,6,4,92,42.9,41.0,39.4,True
+6,Gazipur,6,5,91,43.8,45.0,37.9,True
+6,Gazipur,6,6,88,43.6,51.0,34.8,True
+6,Gazipur,6,7,87,61.4,46.0,38.2,True
+6,Gazipur,6,8,81,54.5,47.0,38.6,True
+6,Gazipur,6,9,81,60.6,46.0,37.5,True
+6,Gazipur,6,10,85,58.4,44.0,37.1,True
+6,Gazipur,6,11,80,46.5,48.0,36.5,True
+6,Gazipur,6,12,81,54.4,56.0,32.1,True
+6,Gazipur,6,13,84,44.1,56.0,33.1,True
+6,Gazipur,6,14,86,37.1,51.0,35.0,True
+6,Gazipur,6,15,87,35.7,61.0,33.6,True
+6,Gazipur,6,16,87,45.7,51.0,35.2,True
+6,Gazipur,6,17,82,35.6,48.0,35.8,True
+6,Gazipur,6,18,77,58.0,51.0,34.8,True
+6,Gazipur,6,19,85,57.4,42.0,37.8,True
+6,Gazipur,6,20,85,62.1,38.0,41.0,True
+6,Gazipur,6,21,85,49.3,34.0,41.4,True
+6,Gazipur,6,22,89,71.7,37.0,40.4,True
+6,Gazipur,6,23,72,42.4,42.0,37.7,True
+6,Gazipur,7,0,68,40.7,65.0,28.7,True
+6,Gazipur,7,1,73,62.5,73.0,23.4,True
+6,Gazipur,7,2,75,27.4,77.0,23.9,True
+6,Gazipur,7,3,73,32.0,68.0,24.4,True
+6,Gazipur,7,4,72,37.5,71.0,20.4,True
+6,Gazipur,7,5,71,26.8,72.0,19.5,True
+6,Gazipur,7,6,68,27.5,71.0,20.3,True
+6,Gazipur,7,7,68,27.5,75.0,19.8,True
+6,Gazipur,7,8,70,26.4,79.0,20.2,True
+6,Gazipur,7,9,71,36.7,77.0,20.3,True
+6,Gazipur,7,10,69,28.4,83.0,19.2,True
+6,Gazipur,7,11,69,34.8,81.0,19.3,True
+6,Gazipur,7,12,68,25.1,79.0,20.8,True
+6,Gazipur,7,13,67,23.5,81.0,20.3,True
+6,Gazipur,7,14,66,26.5,80.0,21.0,True
+6,Gazipur,7,15,69,26.9,81.0,19.9,True
+6,Gazipur,7,16,65,33.7,88.0,18.3,True
+6,Gazipur,7,17,65,46.9,91.0,21.1,True
+6,Gazipur,7,18,71,59.3,79.0,25.4,True
+6,Gazipur,7,19,68,33.3,74.0,27.6,True
+6,Gazipur,7,20,69,31.3,68.0,27.5,True
+6,Gazipur,7,21,71,46.2,68.0,29.0,True
+6,Gazipur,7,22,70,30.9,67.0,31.4,True
+6,Gazipur,7,23,72,40.9,67.0,28.0,True
+6,Gazipur,8,0,84,37.5,54.0,33.6,True
+6,Gazipur,8,1,86,46.5,59.0,31.7,True
+6,Gazipur,8,2,92,78.6,60.0,32.0,True
+6,Gazipur,8,3,94,52.9,56.0,31.5,True
+6,Gazipur,8,4,91,34.7,60.0,30.5,True
+6,Gazipur,8,5,90,35.5,60.0,29.9,True
+6,Gazipur,8,6,93,34.9,63.0,28.6,True
+6,Gazipur,8,7,95,35.7,61.0,27.7,True
+6,Gazipur,8,8,94,33.4,67.0,28.1,True
+6,Gazipur,8,9,93,42.2,60.0,28.5,True
+6,Gazipur,8,10,93,57.8,60.0,26.2,True
+6,Gazipur,8,11,91,40.8,66.0,25.5,True
+6,Gazipur,8,12,88,31.4,72.0,25.5,True
+6,Gazipur,8,13,91,40.0,69.0,24.4,True
+6,Gazipur,8,14,90,29.8,70.0,24.3,True
+6,Gazipur,8,15,91,28.8,73.0,23.5,True
+6,Gazipur,8,16,93,37.3,72.0,24.1,True
+6,Gazipur,8,17,96,47.9,70.0,25.8,True
+6,Gazipur,8,18,91,47.9,67.0,27.8,True
+6,Gazipur,8,19,91,44.0,57.0,30.8,True
+6,Gazipur,8,20,90,39.3,52.0,34.4,True
+6,Gazipur,8,21,90,51.5,46.0,38.2,True
+6,Gazipur,8,22,88,46.2,43.0,36.6,True
+6,Gazipur,8,23,82,41.8,48.0,36.4,True
+6,Gazipur,9,0,80,67.7,48.0,39.2,True
+6,Gazipur,9,1,83,65.7,43.0,40.6,True
+6,Gazipur,9,2,79,46.8,42.0,39.8,True
+6,Gazipur,9,3,80,43.2,49.0,35.7,True
+6,Gazipur,9,4,83,42.8,49.0,35.7,True
+6,Gazipur,9,5,83,43.6,47.0,37.6,True
+6,Gazipur,9,6,83,39.8,52.0,28.6,True
+6,Gazipur,9,7,81,43.0,49.0,35.9,True
+6,Gazipur,9,8,82,65.3,45.0,42.6,True
+6,Gazipur,9,9,77,39.9,48.0,40.7,True
+6,Gazipur,9,10,75,57.7,55.0,30.9,True
+6,Gazipur,9,11,77,35.7,68.0,29.6,True
+6,Gazipur,9,12,77,39.3,75.0,25.1,True
+6,Gazipur,9,13,78,50.8,74.0,26.8,True
+6,Gazipur,9,14,79,39.9,75.0,26.9,True
+6,Gazipur,9,15,79,50.1,77.0,23.1,True
+6,Gazipur,9,16,79,38.7,76.0,23.5,True
+6,Gazipur,9,17,78,29.2,71.0,26.4,True
+6,Gazipur,9,18,78,45.6,53.0,33.8,True
+6,Gazipur,9,19,83,52.3,47.0,37.1,True
+6,Gazipur,9,20,77,49.1,40.0,43.8,True
+6,Gazipur,9,21,78,52.3,37.0,40.1,True
+6,Gazipur,9,22,80,49.3,49.0,36.9,True
+6,Gazipur,9,23,78,48.8,46.0,38.2,True
+6,Gazipur,10,0,101,82.4,17.0,70.5,True
+6,Gazipur,10,1,106,67.1,18.0,65.2,True
+6,Gazipur,10,2,106,72.0,21.0,65.6,True
+6,Gazipur,10,3,105,72.3,22.0,65.8,True
+6,Gazipur,10,4,106,61.5,24.0,61.0,True
+6,Gazipur,10,5,104,62.5,22.0,63.0,True
+6,Gazipur,10,6,103,71.2,23.0,62.6,True
+6,Gazipur,10,7,100,68.7,21.0,67.9,True
+6,Gazipur,10,8,96,72.9,23.0,66.4,True
+6,Gazipur,10,9,99,72.1,23.0,59.7,True
+6,Gazipur,10,10,97,53.2,29.0,50.8,True
+6,Gazipur,10,11,99,48.5,32.0,45.8,True
+6,Gazipur,10,12,99,51.5,34.0,43.4,True
+6,Gazipur,10,13,102,50.3,39.0,42.8,True
+6,Gazipur,10,14,104,49.3,36.0,40.1,True
+6,Gazipur,10,15,99,50.2,37.0,40.3,True
+6,Gazipur,10,16,102,58.7,42.0,38.7,True
+6,Gazipur,10,17,103,50.3,38.0,41.8,True
+6,Gazipur,10,18,100,68.0,23.0,57.3,True
+6,Gazipur,10,19,103,93.6,14.0,73.3,True
+6,Gazipur,10,20,103,107.2,14.0,71.9,True
+6,Gazipur,10,21,104,79.2,17.0,71.6,True
+6,Gazipur,10,22,103,82.0,22.0,63.8,True
+6,Gazipur,10,23,101,69.3,20.0,67.0,True
+6,Gazipur,11,0,129,155.8,3.0,132.2,True
+6,Gazipur,11,1,130,137.2,2.0,119.9,True
+6,Gazipur,11,2,130,125.9,4.0,117.5,True
+6,Gazipur,11,3,131,122.5,4.0,113.6,True
+6,Gazipur,11,4,126,113.0,3.0,103.2,True
+6,Gazipur,11,5,131,109.1,4.0,100.7,True
+6,Gazipur,11,6,127,109.8,3.0,102.1,True
+6,Gazipur,11,7,123,116.6,2.0,104.0,True
+6,Gazipur,11,8,125,126.4,3.0,108.8,True
+6,Gazipur,11,9,119,104.7,3.0,95.9,True
+6,Gazipur,11,10,120,86.4,8.0,79.6,True
+6,Gazipur,11,11,121,76.2,12.0,62.6,True
+6,Gazipur,11,12,126,80.0,18.0,54.2,True
+6,Gazipur,11,13,129,70.7,19.0,50.2,True
+6,Gazipur,11,14,123,63.9,21.0,49.1,True
+6,Gazipur,11,15,116,54.4,21.0,48.4,True
+6,Gazipur,11,16,120,71.7,19.0,53.2,True
+6,Gazipur,11,17,121,71.7,9.0,64.3,True
+6,Gazipur,11,18,126,128.4,0.0,120.2,True
+6,Gazipur,11,19,122,194.3,2.0,177.0,True
+6,Gazipur,11,20,125,207.2,2.0,192.2,True
+6,Gazipur,11,21,121,188.5,3.0,186.2,True
+6,Gazipur,11,22,117,172.7,3.0,158.0,True
+6,Gazipur,11,23,121,160.5,2.0,144.9,True
+6,Gazipur,12,0,122,215.8,2.0,211.5,True
+6,Gazipur,12,1,122,207.0,2.0,186.8,True
+6,Gazipur,12,2,120,190.9,2.0,169.7,True
+6,Gazipur,12,3,121,171.7,2.0,160.3,True
+6,Gazipur,12,4,118,160.4,3.0,150.7,True
+6,Gazipur,12,5,122,160.4,3.0,147.7,True
+6,Gazipur,12,6,121,151.8,3.0,151.5,True
+6,Gazipur,12,7,116,157.5,3.0,152.7,True
+6,Gazipur,12,8,115,163.3,3.0,157.9,True
+6,Gazipur,12,9,112,160.1,2.0,152.0,True
+6,Gazipur,12,10,110,150.2,3.0,134.1,True
+6,Gazipur,12,11,114,129.4,3.0,116.2,True
+6,Gazipur,12,12,110,107.8,4.0,92.7,True
+6,Gazipur,12,13,112,96.0,7.0,80.3,True
+6,Gazipur,12,14,109,87.1,8.0,77.6,True
+6,Gazipur,12,15,118,107.5,8.0,81.2,True
+6,Gazipur,12,16,112,91.1,8.0,76.0,True
+6,Gazipur,12,17,112,112.7,5.0,102.2,True
+6,Gazipur,12,18,117,175.8,3.0,163.2,True
+6,Gazipur,12,19,114,241.7,1.0,230.3,True
+6,Gazipur,12,20,114,278.0,1.0,256.6,True
+6,Gazipur,12,21,114,281.1,1.0,257.5,True
+6,Gazipur,12,22,117,260.0,2.0,249.8,True
+6,Gazipur,12,23,118,242.9,2.0,232.5,True
+7,Narayanganj,1,0,155,290.1,1.0,282.6,True
+7,Narayanganj,1,1,159,276.9,1.0,269.7,True
+7,Narayanganj,1,2,154,270.9,1.0,269.3,True
+7,Narayanganj,1,3,156,260.7,1.0,263.2,True
+7,Narayanganj,1,4,157,254.4,1.0,251.3,True
+7,Narayanganj,1,5,159,257.4,1.0,251.8,True
+7,Narayanganj,1,6,157,256.1,0.0,247.6,True
+7,Narayanganj,1,7,158,260.5,0.0,239.0,True
+7,Narayanganj,1,8,156,268.9,0.0,247.3,True
+7,Narayanganj,1,9,155,266.8,0.0,251.8,True
+7,Narayanganj,1,10,152,248.2,0.0,239.9,True
+7,Narayanganj,1,11,150,225.0,0.0,213.3,True
+7,Narayanganj,1,12,152,201.2,0.0,184.4,True
+7,Narayanganj,1,13,146,174.6,1.0,159.4,True
+7,Narayanganj,1,14,146,162.8,1.0,144.3,True
+7,Narayanganj,1,15,149,147.3,1.0,135.8,True
+7,Narayanganj,1,16,156,142.7,0.0,136.1,True
+7,Narayanganj,1,17,157,147.3,1.0,134.8,True
+7,Narayanganj,1,18,156,184.4,1.0,182.0,True
+7,Narayanganj,1,19,153,235.8,1.0,230.4,True
+7,Narayanganj,1,20,153,251.9,0.0,245.5,True
+7,Narayanganj,1,21,154,270.5,0.0,266.8,True
+7,Narayanganj,1,22,153,286.8,0.0,278.4,True
+7,Narayanganj,1,23,155,287.9,0.0,271.8,True
+7,Narayanganj,2,0,117,226.6,1.0,231.9,True
+7,Narayanganj,2,1,122,227.5,1.0,223.3,True
+7,Narayanganj,2,2,121,228.3,1.0,228.4,True
+7,Narayanganj,2,3,124,227.7,1.0,223.8,True
+7,Narayanganj,2,4,125,230.6,0.0,228.3,True
+7,Narayanganj,2,5,122,231.0,0.0,218.4,True
+7,Narayanganj,2,6,121,218.1,1.0,214.0,True
+7,Narayanganj,2,7,121,220.8,1.0,200.9,True
+7,Narayanganj,2,8,118,232.7,0.0,214.1,True
+7,Narayanganj,2,9,118,207.0,1.0,183.4,True
+7,Narayanganj,2,10,115,165.2,0.0,144.3,True
+7,Narayanganj,2,11,112,136.6,0.0,127.7,True
+7,Narayanganj,2,12,112,117.2,0.0,111.4,True
+7,Narayanganj,2,13,114,101.4,0.0,97.6,True
+7,Narayanganj,2,14,119,101.1,1.0,94.0,True
+7,Narayanganj,2,15,117,96.5,2.0,94.4,True
+7,Narayanganj,2,16,117,96.6,1.0,87.3,True
+7,Narayanganj,2,17,117,94.1,3.0,87.5,True
+7,Narayanganj,2,18,117,115.4,1.0,109.8,True
+7,Narayanganj,2,19,119,175.3,0.0,170.0,True
+7,Narayanganj,2,20,123,195.3,0.0,189.5,True
+7,Narayanganj,2,21,123,207.9,0.0,203.3,True
+7,Narayanganj,2,22,122,219.0,1.0,216.4,True
+7,Narayanganj,2,23,96,220.6,0.0,233.0,True
+7,Narayanganj,3,0,147,169.9,3.0,162.9,True
+7,Narayanganj,3,1,147,172.9,5.0,155.9,True
+7,Narayanganj,3,2,147,175.7,3.0,151.8,True
+7,Narayanganj,3,3,145,173.9,4.0,174.0,True
+7,Narayanganj,3,4,147,175.5,3.0,155.8,True
+7,Narayanganj,3,5,144,176.9,3.0,165.4,True
+7,Narayanganj,3,6,144,173.7,3.0,166.4,True
+7,Narayanganj,3,7,144,184.5,3.0,170.9,True
+7,Narayanganj,3,8,136,174.3,3.0,158.9,True
+7,Narayanganj,3,9,142,147.7,2.0,128.5,True
+7,Narayanganj,3,10,140,119.0,3.0,102.8,True
+7,Narayanganj,3,11,137,100.1,3.0,90.3,True
+7,Narayanganj,3,12,137,87.1,4.0,85.5,True
+7,Narayanganj,3,13,140,85.4,4.0,84.0,True
+7,Narayanganj,3,14,142,83.9,4.0,77.1,True
+7,Narayanganj,3,15,142,75.1,4.0,73.3,True
+7,Narayanganj,3,16,143,75.6,1.0,71.4,True
+7,Narayanganj,3,17,143,75.4,2.0,74.1,True
+7,Narayanganj,3,18,145,91.9,1.0,81.8,True
+7,Narayanganj,3,19,141,126.8,1.0,117.2,True
+7,Narayanganj,3,20,142,155.1,1.0,147.7,True
+7,Narayanganj,3,21,142,164.4,2.0,161.4,True
+7,Narayanganj,3,22,142,162.2,4.0,158.3,True
+7,Narayanganj,3,23,134,158.6,4.0,147.2,True
+7,Narayanganj,4,0,111,76.0,23.0,56.8,True
+7,Narayanganj,4,1,111,73.9,17.0,56.1,True
+7,Narayanganj,4,2,113,73.1,18.0,53.8,True
+7,Narayanganj,4,3,115,71.1,26.0,55.3,True
+7,Narayanganj,4,4,116,72.3,28.0,49.0,True
+7,Narayanganj,4,5,116,76.0,31.0,50.2,True
+7,Narayanganj,4,6,116,73.8,34.0,49.3,True
+7,Narayanganj,4,7,115,76.6,28.0,51.1,True
+7,Narayanganj,4,8,115,74.5,27.0,52.4,True
+7,Narayanganj,4,9,115,70.9,23.0,54.7,True
+7,Narayanganj,4,10,116,63.4,20.0,54.0,True
+7,Narayanganj,4,11,113,59.0,17.0,59.9,True
+7,Narayanganj,4,12,113,57.3,13.0,56.2,True
+7,Narayanganj,4,13,112,62.6,12.0,56.2,True
+7,Narayanganj,4,14,116,58.0,10.0,52.8,True
+7,Narayanganj,4,15,113,56.8,8.0,56.6,True
+7,Narayanganj,4,16,112,56.6,15.0,53.9,True
+7,Narayanganj,4,17,110,57.2,10.0,53.3,True
+7,Narayanganj,4,18,111,60.1,13.0,56.6,True
+7,Narayanganj,4,19,110,71.4,6.0,66.3,True
+7,Narayanganj,4,20,107,81.5,7.0,71.8,True
+7,Narayanganj,4,21,107,85.3,9.0,76.4,True
+7,Narayanganj,4,22,106,83.3,11.0,69.8,True
+7,Narayanganj,4,23,94,77.7,13.0,60.7,True
+7,Narayanganj,5,0,120,57.0,39.0,43.6,True
+7,Narayanganj,5,1,117,57.7,42.0,40.6,True
+7,Narayanganj,5,2,119,54.8,48.0,37.2,True
+7,Narayanganj,5,3,118,53.7,48.0,35.9,True
+7,Narayanganj,5,4,119,58.9,47.0,36.9,True
+7,Narayanganj,5,5,117,56.9,48.0,38.0,True
+7,Narayanganj,5,6,117,63.0,39.0,41.8,True
+7,Narayanganj,5,7,118,66.1,32.0,46.6,True
+7,Narayanganj,5,8,116,65.5,31.0,46.7,True
+7,Narayanganj,5,9,117,55.0,21.0,47.8,True
+7,Narayanganj,5,10,114,48.8,31.0,42.3,True
+7,Narayanganj,5,11,113,44.3,30.0,42.2,True
+7,Narayanganj,5,12,117,45.0,36.0,41.3,True
+7,Narayanganj,5,13,116,44.6,33.0,41.9,True
+7,Narayanganj,5,14,114,44.7,28.0,43.1,True
+7,Narayanganj,5,15,117,50.4,33.0,43.1,True
+7,Narayanganj,5,16,116,44.4,30.0,43.6,True
+7,Narayanganj,5,17,115,42.7,36.0,40.4,True
+7,Narayanganj,5,18,116,45.4,35.0,41.7,True
+7,Narayanganj,5,19,118,49.3,26.0,47.3,True
+7,Narayanganj,5,20,120,55.1,23.0,50.0,True
+7,Narayanganj,5,21,116,56.8,28.0,48.2,True
+7,Narayanganj,5,22,114,55.8,32.0,47.4,True
+7,Narayanganj,5,23,90,57.3,40.0,43.3,True
+7,Narayanganj,6,0,91,32.9,63.0,31.0,True
+7,Narayanganj,6,1,90,29.5,72.0,28.7,True
+7,Narayanganj,6,2,93,28.0,75.0,27.7,True
+7,Narayanganj,6,3,93,26.9,80.0,25.1,True
+7,Narayanganj,6,4,94,28.2,81.0,24.8,True
+7,Narayanganj,6,5,93,28.5,73.0,26.0,True
+7,Narayanganj,6,6,92,30.8,75.0,26.7,True
+7,Narayanganj,6,7,94,31.5,67.0,28.1,True
+7,Narayanganj,6,8,93,31.9,70.0,29.7,True
+7,Narayanganj,6,9,93,33.5,68.0,30.5,True
+7,Narayanganj,6,10,91,33.4,63.0,31.2,True
+7,Narayanganj,6,11,89,35.0,67.0,31.8,True
+7,Narayanganj,6,12,90,38.0,59.0,33.5,True
+7,Narayanganj,6,13,91,36.3,57.0,34.0,True
+7,Narayanganj,6,14,91,36.4,49.0,35.4,True
+7,Narayanganj,6,15,90,35.5,59.0,33.0,True
+7,Narayanganj,6,16,89,35.8,58.0,34.7,True
+7,Narayanganj,6,17,87,37.1,61.0,32.6,True
+7,Narayanganj,6,18,90,35.6,56.0,33.3,True
+7,Narayanganj,6,19,90,40.4,52.0,34.6,True
+7,Narayanganj,6,20,89,38.9,49.0,35.6,True
+7,Narayanganj,6,21,87,39.1,47.0,36.1,True
+7,Narayanganj,6,22,89,44.1,57.0,34.1,True
+7,Narayanganj,6,23,69,33.3,64.0,28.4,True
+7,Narayanganj,7,0,99,16.6,96.0,15.0,True
+7,Narayanganj,7,1,98,16.3,96.0,13.3,True
+7,Narayanganj,7,2,97,18.8,96.0,14.3,True
+7,Narayanganj,7,3,103,16.3,94.0,13.4,True
+7,Narayanganj,7,4,101,16.0,97.0,14.1,True
+7,Narayanganj,7,5,105,16.5,95.0,13.2,True
+7,Narayanganj,7,6,105,17.2,98.0,16.0,True
+7,Narayanganj,7,7,108,23.4,97.0,15.7,True
+7,Narayanganj,7,8,108,19.4,95.0,18.7,True
+7,Narayanganj,7,9,106,19.9,96.0,19.0,True
+7,Narayanganj,7,10,108,20.5,95.0,18.3,True
+7,Narayanganj,7,11,108,21.3,93.0,20.4,True
+7,Narayanganj,7,12,108,21.5,89.0,20.1,True
+7,Narayanganj,7,13,108,22.9,86.0,20.3,True
+7,Narayanganj,7,14,107,24.3,87.0,22.0,True
+7,Narayanganj,7,15,108,22.7,90.0,20.8,True
+7,Narayanganj,7,16,107,21.6,90.0,19.3,True
+7,Narayanganj,7,17,109,21.1,91.0,19.9,True
+7,Narayanganj,7,18,110,20.2,91.0,19.3,True
+7,Narayanganj,7,19,108,21.3,91.0,19.5,True
+7,Narayanganj,7,20,106,20.9,89.0,18.9,True
+7,Narayanganj,7,21,102,21.4,88.0,17.8,True
+7,Narayanganj,7,22,104,19.5,93.0,17.0,True
+7,Narayanganj,7,23,107,17.1,95.0,15.1,True
+7,Narayanganj,8,0,91,24.8,88.0,15.5,True
+7,Narayanganj,8,1,93,25.3,90.0,12.8,True
+7,Narayanganj,8,2,96,21.5,90.0,12.7,True
+7,Narayanganj,8,3,93,23.9,90.0,13.7,True
+7,Narayanganj,8,4,96,22.6,91.0,15.4,True
+7,Narayanganj,8,5,96,22.1,91.0,16.3,True
+7,Narayanganj,8,6,94,23.5,88.0,16.6,True
+7,Narayanganj,8,7,95,23.8,92.0,17.8,True
+7,Narayanganj,8,8,99,24.1,86.0,18.8,True
+7,Narayanganj,8,9,99,23.4,85.0,19.7,True
+7,Narayanganj,8,10,99,23.9,84.0,19.1,True
+7,Narayanganj,8,11,98,26.4,78.0,21.3,True
+7,Narayanganj,8,12,96,26.4,78.0,22.4,True
+7,Narayanganj,8,13,96,35.7,74.0,23.5,True
+7,Narayanganj,8,14,97,28.5,75.0,23.1,True
+7,Narayanganj,8,15,100,28.7,76.0,22.9,True
+7,Narayanganj,8,16,99,26.1,79.0,20.7,True
+7,Narayanganj,8,17,92,27.1,82.0,20.6,True
+7,Narayanganj,8,18,95,26.8,77.0,19.9,True
+7,Narayanganj,8,19,95,28.8,76.0,22.6,True
+7,Narayanganj,8,20,96,30.4,78.0,23.5,True
+7,Narayanganj,8,21,96,30.3,75.0,24.9,True
+7,Narayanganj,8,22,95,27.9,80.0,20.4,True
+7,Narayanganj,8,23,93,26.4,83.0,18.1,True
+7,Narayanganj,9,0,70,34.2,70.0,22.3,True
+7,Narayanganj,9,1,69,30.4,75.0,18.3,True
+7,Narayanganj,9,2,72,32.1,72.0,17.0,True
+7,Narayanganj,9,3,70,28.5,76.0,17.9,True
+7,Narayanganj,9,4,68,56.5,75.0,19.1,True
+7,Narayanganj,9,5,68,43.0,76.0,18.2,True
+7,Narayanganj,9,6,67,55.3,75.0,18.1,True
+7,Narayanganj,9,7,66,67.2,67.0,23.4,True
+7,Narayanganj,9,8,67,55.3,70.0,23.6,True
+7,Narayanganj,9,9,70,44.2,71.0,24.7,True
+7,Narayanganj,9,10,70,44.4,70.0,23.6,True
+7,Narayanganj,9,11,74,52.0,69.0,24.9,True
+7,Narayanganj,9,12,75,59.0,72.0,23.4,True
+7,Narayanganj,9,13,74,46.6,74.0,25.5,True
+7,Narayanganj,9,14,71,32.6,66.0,24.6,True
+7,Narayanganj,9,15,72,30.8,75.0,24.3,True
+7,Narayanganj,9,16,73,45.8,71.0,24.5,True
+7,Narayanganj,9,17,71,35.4,69.0,23.1,True
+7,Narayanganj,9,18,71,56.0,70.0,23.4,True
+7,Narayanganj,9,19,72,40.8,61.0,29.4,True
+7,Narayanganj,9,20,71,36.0,65.0,28.9,True
+7,Narayanganj,9,21,72,35.1,65.0,25.6,True
+7,Narayanganj,9,22,74,32.4,69.0,25.7,True
+7,Narayanganj,9,23,74,41.3,72.0,21.4,True
+7,Narayanganj,10,0,141,91.8,31.0,82.5,True
+7,Narayanganj,10,1,138,89.1,29.0,81.5,True
+7,Narayanganj,10,2,136,88.4,29.0,76.0,True
+7,Narayanganj,10,3,135,93.5,29.0,77.7,True
+7,Narayanganj,10,4,134,86.8,31.0,76.8,True
+7,Narayanganj,10,5,135,93.6,39.0,67.0,True
+7,Narayanganj,10,6,134,82.1,35.0,60.6,True
+7,Narayanganj,10,7,135,90.3,32.0,66.9,True
+7,Narayanganj,10,8,133,92.0,32.0,68.2,True
+7,Narayanganj,10,9,130,80.4,37.0,69.7,True
+7,Narayanganj,10,10,138,67.7,36.0,61.3,True
+7,Narayanganj,10,11,141,57.5,37.0,53.1,True
+7,Narayanganj,10,12,140,56.7,34.0,49.8,True
+7,Narayanganj,10,13,136,60.4,34.0,49.2,True
+7,Narayanganj,10,14,134,53.1,34.0,50.0,True
+7,Narayanganj,10,15,131,50.7,37.0,47.2,True
+7,Narayanganj,10,16,133,52.1,35.0,45.0,True
+7,Narayanganj,10,17,136,54.8,37.0,50.9,True
+7,Narayanganj,10,18,136,68.0,26.0,63.5,True
+7,Narayanganj,10,19,137,83.5,22.0,77.0,True
+7,Narayanganj,10,20,137,89.9,22.0,85.0,True
+7,Narayanganj,10,21,137,96.3,19.0,85.1,True
+7,Narayanganj,10,22,133,94.2,23.0,86.3,True
+7,Narayanganj,10,23,135,94.7,28.0,88.4,True
+7,Narayanganj,11,0,148,203.7,3.0,205.8,True
+7,Narayanganj,11,1,152,209.4,3.0,202.0,True
+7,Narayanganj,11,2,150,202.9,3.0,207.9,True
+7,Narayanganj,11,3,150,191.7,3.0,188.5,True
+7,Narayanganj,11,4,151,190.4,3.0,182.3,True
+7,Narayanganj,11,5,151,198.5,2.0,183.1,True
+7,Narayanganj,11,6,151,200.4,3.0,180.2,True
+7,Narayanganj,11,7,148,208.4,3.0,196.8,True
+7,Narayanganj,11,8,150,217.2,3.0,198.8,True
+7,Narayanganj,11,9,148,184.4,3.0,168.2,True
+7,Narayanganj,11,10,151,142.1,3.0,127.4,True
+7,Narayanganj,11,11,151,101.8,5.0,91.4,True
+7,Narayanganj,11,12,148,82.3,7.0,78.5,True
+7,Narayanganj,11,13,146,76.9,10.0,71.8,True
+7,Narayanganj,11,14,148,77.2,9.0,69.3,True
+7,Narayanganj,11,15,146,75.1,7.0,69.9,True
+7,Narayanganj,11,16,150,73.2,7.0,70.1,True
+7,Narayanganj,11,17,151,85.3,6.0,80.7,True
+7,Narayanganj,11,18,150,126.7,2.0,116.0,True
+7,Narayanganj,11,19,149,151.9,1.0,143.3,True
+7,Narayanganj,11,20,151,172.9,2.0,170.2,True
+7,Narayanganj,11,21,152,188.0,3.0,189.1,True
+7,Narayanganj,11,22,150,203.1,1.0,204.2,True
+7,Narayanganj,11,23,146,212.7,3.0,206.9,True
+7,Narayanganj,12,0,140,274.2,0.0,277.0,True
+7,Narayanganj,12,1,140,269.8,1.0,267.7,True
+7,Narayanganj,12,2,139,267.5,1.0,260.2,True
+7,Narayanganj,12,3,141,275.6,1.0,274.2,True
+7,Narayanganj,12,4,138,279.6,1.0,272.7,True
+7,Narayanganj,12,5,142,268.6,1.0,259.3,True
+7,Narayanganj,12,6,144,262.0,1.0,252.8,True
+7,Narayanganj,12,7,142,263.6,1.0,255.8,True
+7,Narayanganj,12,8,138,273.9,1.0,260.3,True
+7,Narayanganj,12,9,140,260.4,0.0,242.4,True
+7,Narayanganj,12,10,137,214.7,1.0,198.5,True
+7,Narayanganj,12,11,132,176.0,1.0,156.1,True
+7,Narayanganj,12,12,129,151.5,2.0,129.4,True
+7,Narayanganj,12,13,132,133.1,1.0,117.5,True
+7,Narayanganj,12,14,131,124.0,1.0,106.0,True
+7,Narayanganj,12,15,132,120.0,2.0,105.7,True
+7,Narayanganj,12,16,140,119.7,1.0,102.1,True
+7,Narayanganj,12,17,140,129.3,0.0,116.9,True
+7,Narayanganj,12,18,144,171.2,0.0,162.5,True
+7,Narayanganj,12,19,142,213.4,0.0,206.6,True
+7,Narayanganj,12,20,141,238.2,0.0,228.3,True
+7,Narayanganj,12,21,141,262.3,0.0,256.9,True
+7,Narayanganj,12,22,137,269.8,0.0,263.4,True
+7,Narayanganj,12,23,136,270.4,0.0,268.4,True
