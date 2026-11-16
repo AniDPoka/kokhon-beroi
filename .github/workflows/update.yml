@@ -9,6 +9,8 @@ on:
   schedule:
     - cron: "30 0 * * *"      # every day at 00:30 UTC = 6:30am in Dhaka
   workflow_dispatch:           # also lets you press "Run workflow" by hand
+  push:                        # and republishes whenever you push a change
+    branches: [main]
 
 permissions:
   contents: write
