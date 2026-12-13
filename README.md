@@ -1,6 +1,6 @@
 # Kokhon Beroi? (কখন বেরোই?)
 
-**Dhaka Clean Air Hours** — when is the air cleanest to step outside in Dhaka?
+Dhaka Clean Air Hours: the cleanest time of day to go outside in each part of Dhaka, by month.
 
 **Live site:** https://AniDPoka.github.io/kokhon-beroi/
 

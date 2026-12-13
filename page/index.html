@@ -285,7 +285,7 @@ footer { font-size: 13px; color: var(--ink-2); display: flex; flex-direction: co
 
     <section class="card">
       <h2>How sure is this?</h2>
-      <p>It shows what a month is usually like, not what tomorrow will be. Check a live reading before spending long outside.</p>
+      <p>This is a seasonal outlook for a typical day in each month. It can't predict a particular date, so check a live reading before a long time outside.</p>
       <p id="sure-text"></p>
     </section>
 
@@ -357,13 +357,13 @@ footer { font-size: 13px; color: var(--ink-2); display: flex; flex-direction: co
 
     <section class="card">
       <h3 class="step">Cleaning and analysis</h3>
-      <p>Readings outside 0 to 900 µg/m³ were dropped, along with days missing more than 6 hours and month-hours with fewer than 20 readings. Medians are used instead of averages so a few extreme hours can't skew the result.</p>
+      <p>The SQL step drops readings outside 0 to 900 µg/m³, days missing more than 6 hours, and month-hours with fewer than 20 readings. The analysis uses medians because a few extreme hours can pull an average far up.</p>
       <p id="findings"></p>
     </section>
 
     <section class="card">
       <h3 class="step">Testing</h3>
-      <p>Each year from 2022 to 2024 was forecast using only the years before it, then compared with what happened.</p>
+      <p>The test forecasts each year from 2022 to 2024 using only the years before it, then compares the forecast with what happened.</p>
       <div class="scroll num" id="m-backtest"></div>
       <p class="sub" id="m-read"></p>
       <div class="scroll num" id="m-more"></div>
@@ -390,7 +390,7 @@ footer { font-size: 13px; color: var(--ink-2); display: flex; flex-direction: co
 
     <section class="card">
       <h3 class="step">Limits</h3>
-      <p>It describes a typical day in a month, not a specific date, and the data stops at December 2024. Each area borrows its nearest monitor, often a few kilometres away. Farmgate is the weakest: its late-2023 readings dropped sharply, possibly after the monitor was moved.</p>
+      <p>The forecast describes a typical day in each month and can't predict a particular date. The data stops at December 2024. Each area uses its nearest monitor, often a few kilometres away. Farmgate is the least reliable: its readings in late 2023 fell far below every earlier year, and the monitor may have been changed or moved.</p>
     </section>
   </div>
 
@@ -539,8 +539,8 @@ function setup() {
 
   const W = FC.winter, A = FC.all, F = DATA.findings;
   const S = SC.summary, L = MORE.leave_one_year_out;
-  $("sure-text").innerHTML = "In " + L.tests + " tests on past years it picked the right level " + L.right_level + "% of the time (" + W.same_category_percent + "% for November to January) and was never more than one level off. Ignoring the seasons gets " + L.flat_right_level + "%.";
-  $("score-sub").textContent = "The model only knows 2019 to 2024. These are later months it never saw.";
+  $("sure-text").innerHTML = "In " + L.tests + " tests on past years it picked the right level " + L.right_level + "% of the time (" + W.same_category_percent + "% for November to January) and was never more than one level off. A forecast that ignores the seasons gets " + L.flat_right_level + "%.";
+  $("score-sub").textContent = "The model was built on 2019 to 2024. These months came later, so it never saw them.";
   $("score-list").innerHTML = SC.rows.slice().reverse().map(r => {
     const d = new Date(r.month + "-01"), ok = r.levels_apart === 0;
     return '<div class="srow"><b>' + MONTHS[d.getMonth()] + " " + d.getFullYear() + '</b><span class="badge ' + (ok ? "ok" : "near") + '">' + (ok ? "Right level" : r.levels_apart + " level off") + "</span>" +
@@ -549,7 +549,7 @@ function setup() {
   $("score-note").textContent = "Right level in " + S.right_level + " of " + S.checks + " months, never more than one level off. Uttara uses a different sensor several kilometres away, so some gap is expected.";
   $("updated").textContent = "Updated " + S.updated + ". Latest reading checked: " + S.newest_reading + ".";
   if (SC.recent) { $("recent").hidden = false; $("recent").innerHTML = "Over the two weeks to " + SC.recent.until + ", live sensors read " + Math.abs(SC.recent.percent_vs_usual) + "% " + (SC.recent.percent_vs_usual >= 0 ? "dirtier" : "cleaner") + " than usual for this month."; }
-  $("findings").textContent = "The cleanest daytime hour started between " + hr(F.cleanest_first) + " and " + hr(F.cleanest_last) + " every year. In November, 2pm to 5pm beat 6am to 9am on " + F.nov_low + " to " + F.nov_high + "% of days, so morning walks are the wrong call in the dry season. In January even the best three hours average " + F.jan_low + " to " + F.jan_high + " µg/m³. From June to August the time of day barely matters.";
+  $("findings").textContent = "The cleanest daytime hour started between " + hr(F.cleanest_first) + " and " + hr(F.cleanest_last) + " every year. In November, 2pm to 5pm beat 6am to 9am on " + F.nov_low + " to " + F.nov_high + "% of days, so in the dry season an afternoon walk beats a morning one. In January even the best three hours average " + F.jan_low + " to " + F.jan_high + " µg/m³. From June to August the time of day barely matters.";
 
   const total = DATA.monitors.reduce((x, m) => x + m.total_hours, 0);
   $("m-stats").innerHTML =
@@ -663,7 +663,7 @@ function renderBestTime() {
       (list.length > 1 && cut >= 3
         ? '<p class="note">That is ' + cut + "% less pollution than " + span(bad.start, state.dur) + ", the dirtiest slot in your free time (" + Math.round(bad.pm) + " µg/m³).</p>"
         : '<p class="note">Timing makes little difference within your free time this month.</p>') +
-      (pick.pm > 55.4 ? '<p class="warn">Even the cleanest slot is usually unhealthy this month. Picking the hour lowers what you breathe in. It does not make the air safe.</p>' : "");
+      (pick.pm > 55.4 ? '<p class="warn">Even the cleanest slot is usually unhealthy this month. Going out then means breathing in less pollution, but the air is still unhealthy.</p>' : "");
   }
   drawDay(a, m, pick);
   drawYear(a, m);
