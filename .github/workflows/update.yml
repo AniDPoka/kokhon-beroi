@@ -23,8 +23,8 @@ jobs:
     environment:
       name: github-pages
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
       - run: pip install pandas requests
@@ -33,7 +33,11 @@ jobs:
       - run: python 4_analysis.py
       - run: python 5_forecast.py
       - run: python 8_more_tests.py
-      - run: python 9_update.py
+      - run: |
+          if [ -z "$OPENAQ_API_KEY" ]; then
+            echo "::warning::OPENAQ_API_KEY secret is not set, so no new sensor readings were downloaded. Add it in Settings > Secrets and variables > Actions."
+          fi
+          python 9_update.py
         env:
           OPENAQ_API_KEY: ${{ secrets.OPENAQ_API_KEY }}
       - run: python 6_build_page.py
@@ -47,7 +51,7 @@ jobs:
           git push
 
       # Publish page/index.html as the website.
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: page
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
