@@ -6,251 +6,252 @@
 <title>Kokhon Beroi? (কখন বেরোই?)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* Design plan
-   Look: calm, precise product UI in the spirit of modern dev tools. Near-black canvas, hairline
-   borders, tight type, muted secondary text. No gradients anywhere.
-   Glass: panels and the sticky top bar are frosted (translucent fill + backdrop blur + a flat 1px
-   highlight on the top edge). A faint dot grid on the canvas gives the glass something to blur.
-   Layout: sticky glass top bar (brand + segmented tabs), a large headline, then cards in one column.
-   Type: Inter, three weights. Air-quality colours are the only saturated colour on the page. */
+   Idea: the page background is the air itself. Its colour follows the air quality of the chosen
+   area this month (clear blue when clean, amber and mauve haze when polluted). Everything else is
+   glass floating over that sky. Flat colours only: no gradients anywhere.
+   Layout: one left-aligned column, a floating pill tab bar, large glass panels with smaller glass tiles inside.
+   Type: the system face (San Francisco on Apple devices), Figtree elsewhere. One family, three weights. */
 @property --sky-1 { syntax: "<color>"; inherits: true; initial-value: #e0b48c; }
+@property --sky-2 { syntax: "<color>"; inherits: true; initial-value: #ee9a7c; }
+@property --sky-3 { syntax: "<color>"; inherits: true; initial-value: #eadbd0; }
 :root {
-  color-scheme: dark;
-  --bg: #08090a;
-  --ink: #f7f8f8;
-  --ink-2: #8a8f98;
-  --ink-3: #62666d;
-  --line: rgba(255, 255, 255, 0.08);
-  --line-2: rgba(255, 255, 255, 0.14);
-  --glass: rgba(20, 21, 23, 0.62);
-  --glass-thin: rgba(255, 255, 255, 0.035);
-  --glass-hover: rgba(255, 255, 255, 0.06);
-  --glass-edge: rgba(255, 255, 255, 0.08);
-  --glass-shine: rgba(255, 255, 255, 0.07);
-  --glass-shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 16px 40px rgba(0, 0, 0, 0.35);
-  --dot: rgba(255, 255, 255, 0.07);
-  --accent: #8b93ff;
+  --sky-base: #e9eef3;
+  --veil: rgba(255, 255, 255, 0);
+  --ink: #0e1720;
+  --ink-2: #364350;
+  --line: rgba(14, 23, 32, 0.14);
+  --surface: #ffffff;
+  --glass: rgba(255, 255, 255, 0.62);
+  --glass-thin: rgba(255, 255, 255, 0.42);
+  --glass-edge: rgba(255, 255, 255, 0.8);
+  --glass-shine: rgba(255, 255, 255, 0.7);
+  --glass-shadow: 0 12px 32px rgba(30, 40, 60, 0.14);
+  --lens: rgba(255, 255, 255, 0.9);
+  --accent: #0b63ce;
   --accent-ink: #ffffff;
-  --c-good: #4cb782;
-  --c-mod: #f2c94c;
-  --c-usg: #f2994a;
-  --c-unh: #eb5757;
-  --c-very: #a66cdc;
-  --c-haz: #b23a5c;
-  --font: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", sans-serif;
-  --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --c-good: #1f9d55;
+  --c-mod: #d9a400;
+  --c-usg: #e8791d;
+  --c-unh: #d93a3a;
+  --c-very: #8b45b5;
+  --c-haz: #7a1535;
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Figtree", system-ui, "Segoe UI", sans-serif;
+  transition: --sky-1 0.7s ease, --sky-2 0.7s ease, --sky-3 0.7s ease;
 }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    color-scheme: light;
-    --bg: #f7f8f8; --ink: #0d0e10; --ink-2: #5e636b; --ink-3: #8a8f98;
-    --line: rgba(0, 0, 0, 0.08); --line-2: rgba(0, 0, 0, 0.14);
-    --glass: rgba(255, 255, 255, 0.7); --glass-thin: rgba(0, 0, 0, 0.025); --glass-hover: rgba(0, 0, 0, 0.045);
-    --glass-edge: rgba(0, 0, 0, 0.08); --glass-shine: rgba(255, 255, 255, 0.9);
-    --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px rgba(0, 0, 0, 0.06);
-    --dot: rgba(0, 0, 0, 0.08); --accent: #5e6ad2;
-    --c-good: #2f9e6a; --c-mod: #d4a20f; --c-usg: #e07a1f; --c-unh: #d94141; --c-very: #8b45b5; --c-haz: #7a1535;
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --sky-base: #0c1016; --veil: rgba(6, 9, 14, 0.62);
+    --ink: #f1f4f7; --ink-2: #b9c3cd; --line: rgba(255, 255, 255, 0.16); --surface: #1c2229;
+    --glass: rgba(26, 31, 38, 0.6); --glass-thin: rgba(255, 255, 255, 0.07); --glass-edge: rgba(255, 255, 255, 0.16);
+    --glass-shine: rgba(255, 255, 255, 0.12); --glass-shadow: 0 12px 32px rgba(0, 0, 0, 0.35); --lens: rgba(255, 255, 255, 0.16);
+    --accent: #7ab8ff; --accent-ink: #06213f;
+    --c-good: #3dbb60; --c-mod: #e8c02a; --c-usg: #f39a3d; --c-unh: #ee5a5a; --c-very: #b072d6; --c-haz: #b23a5c;
   }
 }
-:root[data-theme="light"] {
-  color-scheme: light;
-  --bg: #f7f8f8; --ink: #0d0e10; --ink-2: #5e636b; --ink-3: #8a8f98;
-  --line: rgba(0, 0, 0, 0.08); --line-2: rgba(0, 0, 0, 0.14);
-  --glass: rgba(255, 255, 255, 0.7); --glass-thin: rgba(0, 0, 0, 0.025); --glass-hover: rgba(0, 0, 0, 0.045);
-  --glass-edge: rgba(0, 0, 0, 0.08); --glass-shine: rgba(255, 255, 255, 0.9);
-  --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px rgba(0, 0, 0, 0.06);
-  --dot: rgba(0, 0, 0, 0.08); --accent: #5e6ad2;
-  --c-good: #2f9e6a; --c-mod: #d4a20f; --c-usg: #e07a1f; --c-unh: #d94141; --c-very: #8b45b5; --c-haz: #7a1535;
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --sky-base: #0c1016; --veil: rgba(6, 9, 14, 0.62);
+  --ink: #f1f4f7; --ink-2: #b9c3cd; --line: rgba(255, 255, 255, 0.16); --surface: #1c2229;
+  --glass: rgba(26, 31, 38, 0.6); --glass-thin: rgba(255, 255, 255, 0.07); --glass-edge: rgba(255, 255, 255, 0.16);
+  --glass-shine: rgba(255, 255, 255, 0.12); --glass-shadow: 0 12px 32px rgba(0, 0, 0, 0.35); --lens: rgba(255, 255, 255, 0.16);
+  --accent: #7ab8ff; --accent-ink: #06213f;
+  --c-good: #3dbb60; --c-mod: #e8c02a; --c-usg: #f39a3d; --c-unh: #ee5a5a; --c-very: #b072d6; --c-haz: #b23a5c;
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  :root { --glass: #141517; }
-  :root[data-theme="light"] { --glass: #ffffff; }
+  :root { --glass: rgba(255, 255, 255, 0.92); --glass-thin: rgba(255, 255, 255, 0.8); }
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background-color: var(--bg); color: var(--ink); font-family: var(--font); font-size: 15px; line-height: 1.55;
-  -webkit-font-smoothing: antialiased; font-feature-settings: "cv01", "ss03"; }
+body { margin: 0; background: var(--sky-base); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
 
-/* the canvas: a faint dot grid (an SVG pattern, not a gradient) for the glass to frost */
-.sky { position: fixed; inset: 0; z-index: -1; background-color: var(--bg); }
-.sky::before { content: ""; position: absolute; inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='1' cy='1' r='1' fill='%23ffffff'/%3E%3C/svg%3E"); opacity: 0.06; }
-@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .sky::before {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='1' cy='1' r='1' fill='%23000000'/%3E%3C/svg%3E"); opacity: 0.08; } }
-:root[data-theme="light"] .sky::before {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Ccircle cx='1' cy='1' r='1' fill='%23000000'/%3E%3C/svg%3E"); opacity: 0.08; }
+/* the sky */
+.sky { position: fixed; inset: 0; z-index: -1; overflow: hidden; background-color: color-mix(in srgb, var(--sky-3) 70%, var(--sky-base)); }
+/* three crisp flat shapes of air; only the glass panels blur them */
+.sky::before, .sky::after, .sky i { content: ""; position: absolute; border-radius: 50%; transition: background-color 0.7s ease; }
+.sky::before { width: 70vmax; height: 55vmax; left: -22vmax; top: -24vmax; background-color: var(--sky-1); }
+.sky::after { width: 55vmax; height: 45vmax; right: -20vmax; top: 8vmax; background-color: var(--sky-2); }
+.sky i { width: 80vmax; height: 50vmax; left: 0; bottom: -30vmax; background-color: var(--sky-3); }
+.veil { position: fixed; inset: 0; z-index: -1; background-color: var(--veil); pointer-events: none; }
 
-/* sticky glass top bar */
-.topbar { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--line);
-  background: var(--glass); -webkit-backdrop-filter: blur(20px) saturate(160%); backdrop-filter: blur(20px) saturate(160%); }
-.topbar-in { max-width: 880px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.brand { display: inline-flex; align-items: center; gap: 9px; font-size: 14px; font-weight: 600; color: var(--ink); letter-spacing: -0.01em; white-space: nowrap; }
-.brand .mark { width: 18px; height: 18px; border-radius: 5px; background: var(--sky-1); box-shadow: inset 0 0 0 1px var(--line-2); transition: background 0.6s var(--ease); }
-.brand .bn { color: var(--ink-2); font-weight: 500; }
-
-main { max-width: 880px; margin: 0 auto; padding: 48px 16px 64px; display: flex; flex-direction: column; gap: 16px; }
-h1, h2, h3 { margin: 0; text-wrap: balance; }
-h1 { font-size: clamp(32px, 6.4vw, 56px); font-weight: 600; line-height: 1.05; letter-spacing: -0.035em; }
-h2 { font-size: 20px; font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; }
-h3.step { font-size: 17px; font-weight: 600; line-height: 1.25; letter-spacing: -0.015em; }
+main { max-width: 720px; margin: 0 auto; padding: 18px 16px 56px; display: flex; flex-direction: column; gap: 18px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; letter-spacing: -0.02em; }
+h1 { font-size: clamp(28px, 7.4vw, 44px); font-weight: 700; line-height: 1.08; }
+h2 { font-size: 22px; font-weight: 700; line-height: 1.15; }
+h3.step { font-size: 19px; font-weight: 700; line-height: 1.2; }
 p { margin: 0; }
 .sub { color: var(--ink-2); font-size: 14px; }
 .num { font-variant-numeric: tabular-nums; }
 
-/* hero: no box, just type on the canvas */
-.hero { display: flex; flex-direction: column; gap: 16px; padding: 8px 0 24px; }
-.eyebrow-chip { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; color: var(--ink-2);
-  padding: 4px 10px 4px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass-thin);
-  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-.eyebrow-chip i { width: 7px; height: 7px; border-radius: 50%; background: var(--sky-1); }
-.hero-sub { font-size: clamp(16px, 2.4vw, 19px); color: var(--ink-2); max-width: 46ch; letter-spacing: -0.01em; }
-.where { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; max-width: 360px; }
-
 /* glass: one material for panels, a thinner one for the pieces inside them */
-.card, .banner {
+.card, .hero, .tabs, .banner {
   background: var(--glass);
-  -webkit-backdrop-filter: blur(24px) saturate(150%);
-  backdrop-filter: blur(24px) saturate(150%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  backdrop-filter: blur(24px) saturate(170%);
   border: 1px solid var(--glass-edge);
   box-shadow: var(--glass-shadow), inset 0 1px 0 var(--glass-shine);
 }
-.card { border-radius: 14px; padding: 24px; display: flex; flex-direction: column; gap: 14px; transition: border-color 0.2s var(--ease); }
-.card.lit { border-color: var(--line-2); }
-.banner { border-radius: 10px; padding: 12px 16px; font-size: 14px; }
+.card { border-radius: 26px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.hero { border-radius: 32px; padding: 24px 22px 22px; display: flex; flex-direction: column; gap: 14px; }
+.brand { font-size: 15px; font-weight: 600; color: var(--ink-2); }
+.hero-sub { font-size: 18px; color: var(--ink); }
+.where { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
+.banner { border-radius: 18px; padding: 12px 16px; font-size: 15px; }
 
 /* controls */
 .field { display: flex; flex-direction: column; gap: 6px; }
-.field > label, .where > label { font-weight: 500; font-size: 13px; color: var(--ink-2); }
+.field > label, .where > label { font-weight: 600; font-size: 14px; }
 .row { display: flex; flex-wrap: wrap; gap: 12px; }
-.row .field { flex: 1 1 140px; }
+.row .field { flex: 1 1 130px; }
 select {
-  font: inherit; font-size: 14px; font-weight: 500; width: 100%; padding: 8px 34px 8px 12px; border-radius: 8px; color: var(--ink);
-  border: 1px solid var(--line-2); background-color: var(--glass-thin);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%238a8f98' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: right 12px center;
-  -webkit-appearance: none; appearance: none; cursor: pointer; transition: background-color 0.15s var(--ease), border-color 0.15s var(--ease);
+  font: inherit; width: 100%; padding: 11px 38px 11px 14px; border-radius: 14px; color: var(--ink);
+  border: 1px solid var(--glass-edge); background-color: var(--glass-thin);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%237b8794' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 14px center;
+  -webkit-appearance: none; appearance: none; box-shadow: inset 0 1px 0 var(--glass-shine);
 }
-select:hover { background-color: var(--glass-hover); }
-select option { color: #0d0e10; background: #ffffff; }
-.sel { display: block; }
-button:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+select option { color: #0e1720; background: #ffffff; }
+button:focus-visible, select:focus-visible, summary:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
-/* segmented tabs inside the top bar; a glass lens slides under the chosen one */
-.tabs { position: relative; display: flex; gap: 2px; padding: 3px; border-radius: 9px; border: 1px solid var(--line); background: var(--glass-thin); max-width: 100%; overflow-x: auto; scrollbar-width: none; }
-.tab { position: relative; z-index: 1; font: inherit; font-weight: 500; font-size: 13px; padding: 5px 12px; border: 0; border-radius: 6px; background: transparent; color: var(--ink-2); cursor: pointer; white-space: nowrap; transition: color 0.15s var(--ease); }
-.tab:hover { color: var(--ink); }
-.tab[aria-selected="true"] { color: var(--ink); }
-.lens { position: absolute; top: 3px; left: 0; height: calc(100% - 6px); width: 80px; border-radius: 6px; pointer-events: none;
-  background: var(--glass-hover); border: 1px solid var(--line-2); box-shadow: inset 0 1px 0 var(--glass-shine), 0 1px 2px rgba(0, 0, 0, 0.25);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  transition: transform 0.35s cubic-bezier(0.3, 1.2, 0.4, 1), width 0.35s cubic-bezier(0.3, 1.2, 0.4, 1); }
-.panel { display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 76px; }
+/* floating tab bar */
+.tabs { position: sticky; top: 10px; z-index: 5; display: flex; gap: 2px; padding: 5px; border-radius: 999px; align-self: flex-start; max-width: 100%; }
+.tab { font: inherit; font-weight: 600; font-size: 14px; padding: 9px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); cursor: pointer; white-space: nowrap; transition: background 0.2s ease, color 0.2s ease; }
+.tab[aria-selected="true"] { background: var(--lens); color: var(--ink); box-shadow: 0 1px 5px rgba(20, 30, 50, 0.16), inset 0 1px 0 var(--glass-shine); }
+.panel { display: flex; flex-direction: column; gap: 18px; scroll-margin-top: 76px; }
 .panel[hidden] { display: none; }
 
 /* outlook */
-.months { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-.mcard { --lvl: var(--line); position: relative; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
-  background: var(--glass-thin); border: 1px solid var(--line); transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease); }
-.mcard h3 { font-size: 13px; font-weight: 500; color: var(--ink-2); letter-spacing: 0; }
-.verdict { font-size: 22px; font-weight: 600; line-height: 1.15; letter-spacing: -0.025em; display: flex; align-items: center; gap: 10px; }
-.mcard .verdict::before { content: ""; flex: none; width: 12px; height: 12px; border-radius: 4px; background: var(--lvl); box-shadow: 0 0 0 3px color-mix(in srgb, var(--lvl) 22%, transparent); }
-.ten { display: flex; gap: 3px; }
-.ten i { flex: 1; height: 12px; border-radius: 3px; }
-.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 14px; }
+.months { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+.mcard { --lvl: var(--line); border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+  background: color-mix(in srgb, var(--lvl) 15%, var(--glass-thin)); border: 1px solid color-mix(in srgb, var(--lvl) 38%, var(--glass-edge)); }
+.mcard h3 { font-size: 15px; font-weight: 600; color: var(--ink-2); letter-spacing: 0; }
+.verdict { font-size: 26px; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
+.ten { display: flex; gap: 4px; }
+.ten i { flex: 1; height: 16px; border-radius: 6px; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 15px; }
 .kv span { color: var(--ink-2); }
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
-.tile { background: var(--glass-thin); border: 1px solid var(--line); border-radius: 8px; padding: 10px; display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 1.3; color: var(--ink-2); transition: border-color 0.15s var(--ease), background-color 0.15s var(--ease); }
-.tile b { font-size: 13px; font-weight: 600; color: var(--ink); }
-.tile i { height: 4px; border-radius: 2px; }
-.scale { display: grid; grid-template-columns: auto 1fr; gap: 10px 12px; font-size: 14px; align-items: start; }
-.scale .dot { margin-top: 5px; }
-.dot { width: 10px; height: 10px; border-radius: 3px; flex: none; }
-.scorelist { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-.srow { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 11px 14px; border-bottom: 1px solid var(--line); font-size: 14px; background: var(--glass-thin); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; }
+.tile { background: var(--glass-thin); border: 1px solid var(--glass-edge); border-radius: 14px; padding: 9px; display: flex; flex-direction: column; gap: 5px; font-size: 12px; line-height: 1.25; }
+.tile b { font-size: 14px; }
+.tile i { height: 8px; border-radius: 4px; }
+.scale { display: grid; grid-template-columns: auto 1fr; gap: 10px; font-size: 14px; align-items: start; }
+.scale .dot { margin-top: 4px; }
+.dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+.scorelist { display: flex; flex-direction: column; }
+.srow { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
 .srow:last-child { border-bottom: 0; }
 .srow .who { color: var(--ink-2); font-size: 13px; grid-column: 1 / -1; }
-.badge { font-size: 12px; font-weight: 500; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line-2); white-space: nowrap; align-self: start; color: var(--ink); }
-.badge.ok { border-color: color-mix(in srgb, var(--c-good) 55%, transparent); color: var(--c-good); }
-.badge.near { border-color: color-mix(in srgb, var(--c-mod) 55%, transparent); color: var(--c-mod); }
+.badge { font-size: 13px; font-weight: 600; padding: 2px 10px; border-radius: 999px; border: 1px solid var(--glass-edge); white-space: nowrap; align-self: start; }
+.badge.ok { background: color-mix(in srgb, var(--c-good) 22%, var(--glass-thin)); }
+.badge.near { background: color-mix(in srgb, var(--c-mod) 28%, var(--glass-thin)); }
 
 /* best time */
-.answer { --lvl: transparent; border-color: color-mix(in srgb, var(--lvl) 40%, var(--glass-edge)); }
-.answer .eyebrow { font-size: 13px; color: var(--ink-2); font-weight: 500; }
-.answer .time { font-size: clamp(34px, 8vw, 48px); font-weight: 600; line-height: 1.05; letter-spacing: -0.035em; }
-.pill { display: inline-flex; align-items: center; gap: 8px; padding: 3px 10px 3px 8px; border-radius: 999px; background: var(--glass-thin); border: 1px solid var(--line-2); font-weight: 500; font-size: 13px; width: fit-content; }
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-.stat { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: var(--bg); }
-.stat b { font-size: 24px; font-weight: 600; line-height: 1.1; letter-spacing: -0.03em; }
+.answer { --lvl: transparent; background: color-mix(in srgb, var(--lvl) 14%, var(--glass)); }
+.answer .eyebrow { font-size: 14px; color: var(--ink-2); font-weight: 600; }
+.answer .time { font-size: clamp(32px, 9vw, 44px); font-weight: 700; line-height: 1.05; letter-spacing: -0.02em; }
+.pill { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px 5px 9px; border-radius: 999px; background: var(--glass-thin); border: 1px solid var(--glass-edge); font-weight: 600; font-size: 14px; width: fit-content; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.stat { display: flex; flex-direction: column; gap: 2px; }
+.stat b { font-size: 24px; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
 .stat span { font-size: 13px; color: var(--ink-2); }
-.note { font-size: 14px; color: var(--ink-2); }
-.warn { background: color-mix(in srgb, var(--c-unh) 10%, transparent); border: 1px solid color-mix(in srgb, var(--c-unh) 35%, transparent); border-radius: 8px; padding: 10px 14px; font-size: 14px; }
+.note { font-size: 15px; }
+.warn { background: color-mix(in srgb, var(--c-unh) 14%, var(--glass-thin)); border: 1px solid color-mix(in srgb, var(--c-unh) 40%, var(--glass-edge)); border-radius: 14px; padding: 11px 14px; font-size: 15px; }
 
 /* charts and tables */
 svg { display: block; width: 100%; height: auto; }
-svg text { font-family: var(--font); fill: var(--ink-2); font-size: 11px; }
-.readout { min-height: 40px; font-size: 13px; color: var(--ink-2); background: var(--glass-thin); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; }
-.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--ink-2); }
+svg text { font-family: var(--font); fill: var(--ink-2); font-size: 12px; }
+.readout { min-height: 44px; font-size: 14px; background: var(--glass-thin); border: 1px solid var(--glass-edge); border-radius: 14px; padding: 9px 12px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--ink-2); }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .scroll { overflow-x: auto; }
-table { border-collapse: collapse; width: 100%; font-size: 13px; }
-th, td { text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: right; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
 th:first-child, td:first-child { text-align: left; }
-th { color: var(--ink-3); font-weight: 500; font-size: 12px; }
-tbody tr:hover td { background: var(--glass-thin); }
-details summary { cursor: pointer; font-weight: 500; font-size: 13px; color: var(--ink-2); }
-details summary:hover { color: var(--ink); }
-ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; color: var(--ink-2); }
-ul li::marker { color: var(--ink-3); }
-.card > p:not(.sub) { color: var(--ink); }
-a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
-a:hover { text-decoration-color: var(--ink); }
-footer { font-size: 12px; color: var(--ink-3); display: flex; flex-direction: column; gap: 6px; padding: 24px 2px 0; border-top: 1px solid var(--line); margin-top: 16px; }
+th { color: var(--ink-2); font-weight: 600; }
+details summary { cursor: pointer; font-weight: 600; font-size: 14px; color: var(--accent); }
+ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+a { color: var(--accent); }
+footer { font-size: 13px; color: var(--ink-2); display: flex; flex-direction: column; gap: 6px; padding: 0 6px; }
+@media (prefers-reduced-motion: reduce) { :root, .tab { transition: none; } }
 
-/* motion: quick and quiet */
-@media (hover: hover) { .mcard:hover, .tile:hover { border-color: var(--line-2); background-color: var(--glass-hover); } }
-.pop { animation: press 0.25s var(--ease); }
-@keyframes press { 0% { transform: scale(0.98); } 100% { transform: scale(1); } }
-.panel:not([hidden]) > * { animation: arrive 0.4s var(--ease) both; }
-.panel:not([hidden]) > :nth-child(2) { animation-delay: 0.04s; }
-.panel:not([hidden]) > :nth-child(3) { animation-delay: 0.08s; }
-.panel:not([hidden]) > :nth-child(n+4) { animation-delay: 0.12s; }
-@keyframes arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-.swap { animation: swap 0.35s var(--ease); }
-@keyframes swap { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
-.ten i { animation: drop 0.35s var(--ease) both; animation-delay: calc(var(--i) * 30ms); }
-@keyframes drop { from { opacity: 0; } to { opacity: 1; } }
-.bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 0.5s var(--ease) both; animation-delay: calc(var(--i) * 12ms); }
+/* ---------- thick, live glass for the controls ---------- */
+:root {
+  --btn-top: rgba(255, 255, 255, 0.28); --btn-bot: rgba(255, 255, 255, 0.82);
+  --btn-inner: rgba(30, 40, 60, 0.22); --btn-drop: rgba(30, 40, 60, 0.2);
+  --rim-hi: rgba(255, 255, 255, 1); --rim-lo: rgba(255, 255, 255, 0.12); --label-shadow: rgba(20, 30, 50, 0.22);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --btn-top: rgba(255, 255, 255, 0.03); --btn-bot: rgba(255, 255, 255, 0.16); --btn-inner: rgba(0, 0, 0, 0.55); --btn-drop: rgba(0, 0, 0, 0.45); --rim-hi: rgba(255, 255, 255, 0.75); --rim-lo: rgba(255, 255, 255, 0.05); --label-shadow: rgba(0, 0, 0, 0.5); }
+}
+:root[data-theme="dark"] { --btn-top: rgba(255, 255, 255, 0.03); --btn-bot: rgba(255, 255, 255, 0.16); --btn-inner: rgba(0, 0, 0, 0.55); --btn-drop: rgba(0, 0, 0, 0.45); --rim-hi: rgba(255, 255, 255, 0.75); --rim-lo: rgba(255, 255, 255, 0.05); --label-shadow: rgba(0, 0, 0, 0.5); }
+
+/* the capsule: darker at the top inside, bright at the bottom, like a thick lens */
+.lens, .sel, .pill, .badge {
+  background-color: var(--btn-bot);
+  box-shadow: inset 0 9px 12px -8px var(--btn-inner), inset 0 -7px 10px -7px var(--rim-hi), 0 7px 16px -4px var(--btn-drop);
+  border: 0;
+}
+/* a bright rim of light round the edge that slowly breathes */
+.lens::before, .sel::before, .tabs::before, .hero::before, .pill::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  border: 1.5px solid var(--rim-hi); border-bottom-color: var(--rim-lo);
+  animation: rim 6s ease-in-out infinite;
+}
+.hero::before { animation-duration: 9s; }
+.tabs::before { animation-duration: 7.5s; }
+@keyframes rim { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+.hero, .pill { position: relative; }
+
+/* tab bar: a lens that slides to the chosen tab and keeps breathing */
+.tabs { border: 0; }
+.tab { position: relative; z-index: 1; text-shadow: 0 4px 5px var(--label-shadow); transition: color 0.25s ease, transform 0.2s ease; }
+.tab[aria-selected="true"] { background: transparent; box-shadow: none; }
+.lens { position: absolute; top: 5px; left: 0; height: calc(100% - 10px); width: 80px; border-radius: 999px; pointer-events: none;
+  transition: transform 0.6s cubic-bezier(0.3, 1.45, 0.45, 1), width 0.6s cubic-bezier(0.3, 1.45, 0.45, 1); animation: breathe 3.6s ease-in-out infinite; }
+@keyframes breathe { 0%, 100% { scale: 1; } 50% { scale: 1.035 1.06; } }
+
+/* selects sit inside a capsule so they get the same glass */
+.sel { position: relative; display: block; border-radius: 16px; transition: transform 0.2s ease; }
+.sel select { background-color: transparent; border: 0; box-shadow: none; border-radius: 16px; text-shadow: 0 4px 5px var(--label-shadow); font-weight: 600; }
+
+/* press: squash like something soft, then spring back */
+.tab:active, .sel:active, .tile:active, .mcard:active { transform: scale(0.95, 0.92); }
+.pop { animation: jelly 0.55s cubic-bezier(0.3, 1.4, 0.5, 1); }
+@keyframes jelly { 0% { transform: scale(0.95, 0.92); } 40% { transform: scale(1.06, 1.04); } 70% { transform: scale(0.985, 0.99); } 100% { transform: scale(1); } }
+.tile, .mcard { transition: transform 0.2s ease; }
+@media (hover: hover) { .sel:hover, .tile:hover { transform: scale(1.03); } .tab:hover { transform: scale(1.05); } }
+
+/* the panel under the finger or pointer catches a little more light at its edge */
+.card, .hero { position: relative; transition: border-color 0.3s ease, background-color 0.3s ease; }
+.card.lit { border-color: var(--rim-hi); }
+
+/* things that arrive: a panel when you switch tab, the answer when it changes, bars and day squares */
+.panel:not([hidden]) > * { animation: arrive 0.5s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+.panel:not([hidden]) > :nth-child(2) { animation-delay: 0.06s; }
+.panel:not([hidden]) > :nth-child(3) { animation-delay: 0.12s; }
+.panel:not([hidden]) > :nth-child(n+4) { animation-delay: 0.18s; }
+@keyframes arrive { from { opacity: 0; transform: translateY(14px) scale(0.98); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+.swap { animation: swap 0.5s cubic-bezier(0.2, 0.9, 0.3, 1); }
+@keyframes swap { from { opacity: 0; transform: translateY(8px); filter: blur(5px); } to { opacity: 1; transform: none; filter: none; } }
+.ten i { animation: drop 0.5s cubic-bezier(0.3, 1.5, 0.5, 1) both; animation-delay: calc(var(--i) * 45ms); }
+@keyframes drop { from { opacity: 0; transform: scale(0.3); } to { opacity: 1; transform: scale(1); } }
+.bar { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 0.6s cubic-bezier(0.3, 1.3, 0.5, 1) both; animation-delay: calc(var(--i) * 14ms); }
 @keyframes grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
 
-@media (max-width: 560px) {
-  main { padding-top: 28px; }
-  .card { padding: 18px; }
-  .topbar-in { padding: 8px 12px; }
-  .brand .bn { display: none; }
-}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 </style>
 </head>
 <body>
-<div class="sky" aria-hidden="true"></div>
-<header class="topbar">
-  <div class="topbar-in">
-    <span class="brand"><span class="mark" aria-hidden="true"></span>Kokhon Beroi? <span class="bn">কখন বেরোই?</span></span>
-    <nav class="tabs" role="tablist" aria-label="Sections">
-      <span class="lens" aria-hidden="true"></span>
-      <button class="tab" role="tab" id="tab-outlook" aria-controls="outlook" type="button">Outlook</button>
-      <button class="tab" role="tab" id="tab-best-time" aria-controls="best-time" type="button">Best time</button>
-      <button class="tab" role="tab" id="tab-method" aria-controls="method" type="button">How it was done</button>
-    </nav>
-  </div>
-</header>
+<div class="sky" aria-hidden="true"><i></i></div>
+<div class="veil" aria-hidden="true"></div>
 <main>
-  <section class="hero">
-    <span class="eyebrow-chip"><i aria-hidden="true"></i>Dhaka air · seasonal outlook</span>
+  <header class="hero">
+    <p class="brand">Kokhon Beroi? · কখন বেরোই?</p>
     <h1 id="hero-line"></h1>
     <p class="hero-sub" id="hero-sub"></p>
     <div class="where">
@@ -258,28 +259,34 @@ footer { font-size: 12px; color: var(--ink-3); display: flex; flex-direction: co
       <select id="area"></select>
       <span class="sub" id="area-note"></span>
     </div>
-  </section>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <span class="lens" aria-hidden="true"></span>
+    <button class="tab" role="tab" id="tab-outlook" aria-controls="outlook" type="button">Outlook</button>
+    <button class="tab" role="tab" id="tab-best-time" aria-controls="best-time" type="button">Best time</button>
+    <button class="tab" role="tab" id="tab-method" aria-controls="method" type="button">How it was done</button>
+  </nav>
 
   <!-- ===================== TAB 1: OUTLOOK ===================== -->
   <div class="panel" id="outlook" role="tabpanel" aria-labelledby="tab-outlook">
     <div class="banner" id="recent" hidden></div>
     <section class="card">
       <h2 id="out-title">The next three months</h2>
-      <p class="sub">What a normal day is expected to be like, based on what happened in the same months of past years.</p>
+      <p class="sub">A typical day, based on the same months in past years.</p>
       <div class="months" id="months3"></div>
     </section>
 
     <section class="card">
       <h2>The year ahead</h2>
-      <p class="sub">The usual air in each month. Winter is the dirty season. The rainy months are the cleanest.</p>
+      <p class="sub">Winter is the worst. The monsoon months are the cleanest.</p>
       <div class="tiles" id="tiles"></div>
     </section>
 
     <section class="card">
       <h2>How sure is this?</h2>
-      <p>This is a seasonal outlook. It is like saying "January is cold". It tells you what a month is usually like. It cannot tell you about one exact day, so check a live air reading before a long time outside.</p>
+      <p>It shows what a month is usually like, not what tomorrow will be. Check a live reading before spending long outside.</p>
       <p id="sure-text"></p>
-      <p class="sub">The details are in the "How it was done" tab.</p>
     </section>
 
     <section class="card">
@@ -292,7 +299,7 @@ footer { font-size: 12px; color: var(--ink-3); display: flex; flex-direction: co
     <section class="card">
       <h2>What the colours mean</h2>
       <div class="scale" id="scale"></div>
-      <p class="sub">The levels follow the US air quality index for fine dust in the air (called PM2.5). This is general information, not medical advice.</p>
+      <p class="sub">Based on the US air quality index for PM2.5. Not medical advice.</p>
     </section>
   </div>
 
@@ -322,7 +329,7 @@ footer { font-size: 12px; color: var(--ink-3); display: flex; flex-direction: co
     </section>
     <section class="card">
       <h2 id="year-title">The whole year</h2>
-      <p class="sub">Each row is a month, each column an hour. Tap a row to switch month.</p>
+      <p class="sub">Rows are months, columns are hours. Tap a row to switch month.</p>
       <div id="year-chart"></div>
       <div class="readout num" id="year-readout">Tap or hover a square to see that month and hour.</div>
     </section>
@@ -337,106 +344,53 @@ footer { font-size: 12px; color: var(--ink-3); display: flex; flex-direction: co
   <div class="panel" id="method" role="tabpanel" aria-labelledby="tab-method" hidden>
     <section class="card">
       <h2>In short</h2>
-      <p>Hourly air readings from seven Dhaka monitors (2019 to 2024) were cleaned with SQL and analysed with Python. The forecast says each month and hour will be like the same month and hour in past years. It was tested by forecasting years that had already happened.</p>
+      <p>Hourly readings from seven Dhaka monitors (2019 to 2024), cleaned in SQL and analysed in Python. The forecast for a month and hour is the median of that month and hour in past years.</p>
       <div class="stats num" id="m-stats"></div>
     </section>
 
     <section class="card">
-      <h3 class="step">The data</h3>
-      <ul>
-        <li>Baridhara's readings come from the US Embassy monitor, published by AirNow (US State Department and EPA).</li>
-        <li>The other six monitors are Department of Environment stations. Their data comes from the CAMS-BD dataset (Ansari and Rafi, 2026, Mendeley Data, CC BY 4.0), in the quality-checked copy published by Al Muttaki et al.</li>
-        <li>Temperature comes from ERA5 weather data via Open-Meteo.</li>
-      </ul>
+      <h3 class="step">Data</h3>
+      <p>Baridhara is the US Embassy monitor (AirNow). The other six are Department of Environment stations from the CAMS-BD dataset (Ansari and Rafi, 2026, CC BY 4.0). Temperature is ERA5 via Open-Meteo.</p>
       <div class="scroll num" id="m-monitors"></div>
-      <p class="sub">"Full years" counts years with at least half of their hours recorded.</p>
+      <p class="sub">Full years: years with at least half their hours recorded.</p>
     </section>
 
     <section class="card">
-      <h3 class="step">Cleaning (SQL)</h3>
-      <ul>
-        <li>Kept only readings marked valid, above 0 and below 900 µg/m³. This removes error codes such as -999 and 985.</li>
-        <li>Kept only days with at least 18 of 24 hours, so half-empty days do not distort the daily pattern.</li>
-        <li>Ignored any month-and-hour with fewer than 20 readings.</li>
-      </ul>
+      <h3 class="step">Cleaning and analysis</h3>
+      <p>Readings outside 0 to 900 µg/m³ were dropped, along with days missing more than 6 hours and month-hours with fewer than 20 readings. Medians are used instead of averages so a few extreme hours can't skew the result.</p>
+      <p id="findings"></p>
     </section>
 
     <section class="card">
-      <h3 class="step">The analysis (SQL and Python)</h3>
-      <ul>
-        <li>SQL groups the readings by monitor, month and hour, and counts how often the air was acceptable.</li>
-        <li>Python adds the median (the middle value), which a few extreme hours cannot pull up the way they pull an average.</li>
-        <li>For every day, SQL compares the morning (6am to 9am) with the afternoon (2pm to 5pm).</li>
-      </ul>
-      <ul id="findings"></ul>
-    </section>
-
-    <section class="card">
-      <h3 class="step">The forecast model</h3>
-      <p>The model is deliberately simple. For each monitor, month and hour, the forecast is the median of all past readings for that month and hour. The likely range runs from the 7.5th to the 92.5th percentile of those readings, the width that tests showed is needed to hold 80% of real hours. "Days out of 10" is the share of past days in each air quality level.</p>
-      <p>A simple model was chosen because pollution in Dhaka follows the seasons very strongly, and because there are only six years of data, too few to train a complex model.</p>
-    </section>
-
-    <section class="card">
-      <h3 class="step">Testing the forecast</h3>
-      <p>The test pretends to be in the past. To test 2022, the model sees only 2019 to 2021, forecasts each month of 2022, and is then compared with what really happened. The same is done for 2023 and 2024.</p>
+      <h3 class="step">Testing</h3>
+      <p>Each year from 2022 to 2024 was forecast using only the years before it, then compared with what happened.</p>
       <div class="scroll num" id="m-backtest"></div>
-      <ul id="m-read"></ul>
-    </section>
-
-    <section class="card">
-      <h3 class="step">More tests</h3>
+      <p class="sub" id="m-read"></p>
       <div class="scroll num" id="m-more"></div>
-      <ul id="m-more-read"></ul>
     </section>
 
     <section class="card">
       <h3 class="step">Checked against 2025 and 2026</h3>
-      <p>The strongest test uses readings from after the model's data ends. Baridhara's own monitor kept reporting until March 2025. A separate low-cost sensor in Uttara, read through OpenAQ, covers December 2025 to May 2026.</p>
+      <p>Readings the model never saw: Baridhara until March 2025, then a low-cost OpenAQ sensor in Uttara from December 2025.</p>
       <div class="scroll num" id="m-score"></div>
-      <p class="sub">"Extra pollution" is how much dirtier the forecast's best three hours were than the real best three hours that month.</p>
+      <p class="sub">Extra pollution: how much dirtier the forecast's best three hours were than the real best three hours.</p>
     </section>
 
     <section class="card">
-      <h3 class="step">Ideas tried to improve the model</h3>
+      <h3 class="step">Changes tried</h3>
       <div class="scroll num" id="m-ideas"></div>
-      <p class="sub">Each idea was scored by forecasting 2022 to 2024 from earlier years. Only changes that clearly helped were kept.</p>
     </section>
 
     <section class="card">
-      <h3 class="step">Keeping it up to date</h3>
-      <p>The project includes an update script. It downloads new hourly readings from nine live sensors across Dhaka (OpenAQ), scores every finished month against the forecast, and rebuilds this page. Run on a schedule, it keeps the scorecard current.</p>
-      <p>Modelled data such as the CAMS global model was rejected for checking: another Dhaka project found it read 48% lower than the embassy monitor.</p>
-    </section>
-
-    <section class="card">
-      <h3 class="step">How far ahead does it hold?</h3>
-      <p>Baridhara has a longer record (2016 to 2024), so the forecast could be tested one to six years ahead. The bars show the typical error in a month's pollution level.</p>
+      <h3 class="step">How far ahead it holds</h3>
       <div id="m-horizon"></div>
       <div class="scroll num" id="m-horizon-table"></div>
       <p id="m-horizon-text"></p>
     </section>
 
     <section class="card">
-      <h3 class="step">What this cannot do</h3>
-      <ul>
-        <li>It cannot forecast a single day. Wind, rain and fog change the air from day to day, and the model only knows the season and the hour.</li>
-        <li>The likely range is a guide. It is built to hold 80% of hours and held <span id="m-inside"></span>% in the tests.</li>
-        <li>Farmgate is the least reliable monitor. In late 2023 its readings were far lower than in every earlier year, and the forecast missed by 70 to 90% in those months. The monitor may have been changed or moved.</li>
-        <li>The data ends in December 2024, so a new policy, a new road or an unusual winter after that is not in the model.</li>
-        <li>Each area uses one monitor, often a few kilometres away. Air beside a busy road is worse than the monitor shows.</li>
-        <li>Only Baridhara is nearly complete. Agargaon has two years of data and Savar has three full years.</li>
-        <li>The two sources may differ by up to one hour in how they label an hour.</li>
-      </ul>
-    </section>
-
-    <section class="card">
-      <h3 class="step">Is the data real?</h3>
-      <ul>
-        <li>Three independent copies of the embassy files were compared and were identical.</li>
-        <li>The embassy and government monitors are run by different organisations, yet their daily levels rise and fall together (correlation 0.47 to 0.95).</li>
-        <li>The data could not be compared with the official AirNow site, which no longer publishes embassy readings.</li>
-      </ul>
+      <h3 class="step">Limits</h3>
+      <p>It describes a typical day in a month, not a specific date, and the data stops at December 2024. Each area borrows its nearest monitor, often a few kilometres away. Farmgate is the weakest: its late-2023 readings dropped sharply, possibly after the monitor was moved.</p>
     </section>
   </div>
 
@@ -585,21 +539,17 @@ function setup() {
 
   const W = FC.winter, A = FC.all, F = DATA.findings;
   const S = SC.summary, L = MORE.leave_one_year_out;
-  $("sure-text").innerHTML = "We tested it " + L.tests + " times on past years. It named the right air quality level " + L.right_level + " times in 100, and it was never more than one level off. For November to January it was right " + W.same_category_percent + " times in 100. A forecast that ignores the seasons was right only " + L.flat_right_level + " times in 100. The outlook has been tested up to three years ahead, which covers the period to the end of 2027.";
-  $("score-sub").textContent = "The forecast only knows 2019 to 2024. Here it is checked against real readings from 2025 and 2026 that it had never seen.";
+  $("sure-text").innerHTML = "In " + L.tests + " tests on past years it picked the right level " + L.right_level + "% of the time (" + W.same_category_percent + "% for November to January) and was never more than one level off. Ignoring the seasons gets " + L.flat_right_level + "%.";
+  $("score-sub").textContent = "The model only knows 2019 to 2024. These are later months it never saw.";
   $("score-list").innerHTML = SC.rows.slice().reverse().map(r => {
     const d = new Date(r.month + "-01"), ok = r.levels_apart === 0;
     return '<div class="srow"><b>' + MONTHS[d.getMonth()] + " " + d.getFullYear() + '</b><span class="badge ' + (ok ? "ok" : "near") + '">' + (ok ? "Right level" : r.levels_apart + " level off") + "</span>" +
       '<span class="who">' + r.source + ". Forecast: " + plainOf(r.forecast_level) + ". Happened: " + plainOf(r.happened_level) + ".</span></div>";
   }).join("");
-  $("score-note").textContent = "Right level in " + S.right_level + " of " + S.checks + " months, and never more than one level off. The Uttara sensor is a different kind of device, several kilometres from the monitor the forecast is built on, so some gap is expected.";
-  $("updated").textContent = "Last updated " + S.updated + ". Newest real reading used for checking: " + S.newest_reading + ".";
+  $("score-note").textContent = "Right level in " + S.right_level + " of " + S.checks + " months, never more than one level off. Uttara uses a different sensor several kilometres away, so some gap is expected.";
+  $("updated").textContent = "Updated " + S.updated + ". Latest reading checked: " + S.newest_reading + ".";
   if (SC.recent) { $("recent").hidden = false; $("recent").innerHTML = "Over the two weeks to " + SC.recent.until + ", live sensors read " + Math.abs(SC.recent.percent_vs_usual) + "% " + (SC.recent.percent_vs_usual >= 0 ? "dirtier" : "cleaner") + " than usual for this month."; }
-  $("findings").innerHTML =
-    "<li>At the six long-running monitors, the cleanest daytime hour started between " + hr(F.cleanest_first) + " and " + hr(F.cleanest_last) + " in every year with enough data.</li>" +
-    "<li>In November, 2pm to 5pm was cleaner than 6am to 9am on " + F.nov_low + " to " + F.nov_high + "% of days, depending on the monitor. Morning walks are badly timed in the dry season.</li>" +
-    "<li>In January no hour is clean. Even the cleanest three hours have a typical PM2.5 of " + F.jan_low + " to " + F.jan_high + " µg/m³.</li>" +
-    "<li>From June to August timing matters little. At Farmgate and Narayanganj the afternoon was not reliably cleaner than the morning.</li>";
+  $("findings").textContent = "The cleanest daytime hour started between " + hr(F.cleanest_first) + " and " + hr(F.cleanest_last) + " every year. In November, 2pm to 5pm beat 6am to 9am on " + F.nov_low + " to " + F.nov_high + "% of days, so morning walks are the wrong call in the dry season. In January even the best three hours average " + F.jan_low + " to " + F.jan_high + " µg/m³. From June to August the time of day barely matters.";
 
   const total = DATA.monitors.reduce((x, m) => x + m.total_hours, 0);
   $("m-stats").innerHTML =
@@ -612,23 +562,12 @@ function setup() {
   const row = (name, r) => "<tr><td>" + name + "</td><td>" + r.tests + "</td><td>" + r.typical_error_percent + "%</td><td>" + r.same_category_percent + "%</td><td>" + r.inside_range_percent + "%</td><td>" + r.best_time_within_1h_percent + "%</td></tr>";
   $("m-backtest").innerHTML = "<table><thead><tr><th>Monitor</th><th>Tests</th><th>Typical error</th><th>Right level</th><th>Inside range</th><th>Best time within 1h</th></tr></thead><tbody>" +
     FC.by_monitor.map(r => row(r.monitor, r)).join("") + row("<b>All monitors</b>", A) + row("<b>Nov to Jan only</b>", W) + "</tbody></table>";
-  $("m-read").innerHTML =
-    "<li>Typical error is how far the forecast for a month was from the real level. Half of the tests were closer than this.</li>" +
-    "<li>Right level is how often the forecast and the real month fell in the same air quality level. It is lower across all months (" + A.same_category_percent + "%) than in winter (" + W.same_category_percent + "%), because spring and autumn months sit close to the line between two levels.</li>" +
-    "<li>Inside range is the share of real hours that fell inside the likely range. The target is 80%.</li>" +
-    "<li>Best time within 1h is how often the forecast's cleanest three hours started within an hour of the real cleanest three hours. When it missed, the chosen time was typically only " + A.extra_pollution_percent + "% dirtier than the real best time.</li>" +
-    "<li>Agargaon has too little data to be tested.</li>";
-  $("m-inside").textContent = A.inside_range_percent;
+  $("m-read").textContent = "Typical error: median gap between forecast and real monthly level. Inside range: share of real hours inside the likely range (target 80%). Best time within 1h: how often the forecast's best three hours started within an hour of the real ones; misses were only " + A.extra_pollution_percent + "% dirtier.";
   const H = MORE.hour_by_hour, D = MORE.days_out_of_10, I = MORE.ideas;
   $("m-more").innerHTML = "<table><thead><tr><th>Test</th><th>Tests</th><th>Typical error</th><th>Right level</th><th>Within one level</th></tr></thead><tbody>" +
     "<tr><td>Hide one year, forecast it from the others</td><td>" + L.tests + "</td><td>" + L.model_error + "%</td><td>" + L.right_level + "%</td><td>" + L.within_one_level + "%</td></tr>" +
     "<tr><td>Same test, but guessing one number all year</td><td>" + L.tests + "</td><td>" + L.flat_error + "%</td><td>" + L.flat_right_level + "%</td><td></td></tr>" +
     "<tr><td>Every month and hour, 2022 to 2024</td><td>" + H.tests.toLocaleString() + "</td><td>" + H.model_error + "%</td><td>" + H.right_level + "%</td><td>" + H.within_one_level + "%</td></tr></tbody></table>";
-  $("m-more-read").innerHTML =
-    "<li>Guessing one number for the whole year is off by " + L.flat_error + "%. The seasonal model is off by " + L.model_error + "%.</li>" +
-    "<li>Copying the same month from the year before is off by " + L.last_year_error + "%, against " + L.model_error_same_tests + "% for the model on the same tests.</li>" +
-    "<li>Across " + D.tests + " tests, the forecast number of unhealthy days out of 10 was typically " + D.typical_days_off + " days off, and within 2 days " + D.within_2_days + "% of the time.</li>" +
-    "<li>The hardest months are August (" + L.error_by_month[7] + "% error), April (" + L.error_by_month[3] + "%) and June (" + L.error_by_month[5] + "%). November is the easiest (" + L.error_by_month[10] + "%).</li>";
   $("m-score").innerHTML = "<table><thead><tr><th>Month</th><th>Source</th><th>Forecast</th><th>Happened</th><th>Error</th><th>Level</th><th>Extra pollution</th></tr></thead><tbody>" +
     SC.rows.map(r => "<tr><td>" + r.month + "</td><td>" + r.source + "</td><td>" + r.forecast + "</td><td>" + r.happened + "</td><td>" + r.error_percent + "%</td><td>" + (r.levels_apart === 0 ? "right" : r.levels_apart + " off") + "</td><td>" + (r.extra_pollution_percent == null ? "" : r.extra_pollution_percent + "%") + "</td></tr>").join("") + "</tbody></table>";
   $("m-ideas").innerHTML = "<table><thead><tr><th>Idea</th><th>Before</th><th>After</th><th>Decision</th></tr></thead><tbody>" +
@@ -639,7 +578,7 @@ function setup() {
   $("m-horizon-table").innerHTML = "<table><thead><tr><th>Years ahead</th><th>Tests</th><th>Typical error</th><th>Using last year only</th><th>Right level</th></tr></thead><tbody>" +
     FC.horizon.map(h => "<tr><td>" + h.years_ahead + "</td><td>" + h.tests + "</td><td>" + h.typical_error_percent + "%</td><td>" + h.last_year_only_error + "%</td><td>" + h.same_category_percent + "%</td></tr>").join("") + "</tbody></table>";
   const h1 = FC.horizon[0], h3 = FC.horizon[2];
-  $("m-horizon-text").innerHTML = "The error grows slowly, from " + h1.typical_error_percent + "% one year ahead to " + h3.typical_error_percent + "% three years ahead. Using all past years is as good as, or better than, using only the most recent year. The data ends in 2024, so three years ahead means to the end of 2027. Four to six years ahead rest on few tests, so this page should be rebuilt with new data before 2028.";
+  $("m-horizon-text").innerHTML = "Error grows from " + h1.typical_error_percent + "% one year ahead to " + h3.typical_error_percent + "% at three years, so the outlook is good to the end of 2027.";
 }
 
 function render() {
